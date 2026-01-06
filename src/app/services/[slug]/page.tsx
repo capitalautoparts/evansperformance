@@ -8,181 +8,26 @@ import {
   Clock,
   Shield,
   Award,
+  MapPin,
 } from "lucide-react";
-import { Hero } from "@/components/common/Hero";
 import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/Button";
 import { Card, CardContent } from "@/components/ui/Card";
 import { ContactForm } from "@/components/features/contact/ContactForm";
+import { FAQSection } from "@/components/common/FAQSection";
+import { ServiceSchema } from "@/components/seo/ServiceSchema";
+import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 import { siteConfig } from "@/lib/constants/site";
-
-// Static service data (would come from Sanity in production)
-const servicesData: Record<
-  string,
-  {
-    title: string;
-    category: string;
-    shortDescription: string;
-    content: string;
-    features: string[];
-    faqs: { question: string; answer: string }[];
-  }
-> = {
-  "furnace-repair": {
-    title: "Furnace Repair",
-    category: "heating",
-    shortDescription:
-      "Fast, reliable furnace repair services in North Dundas and South Dundas. We fix all makes and models.",
-    content: `
-      <p>When your furnace breaks down in the middle of a Canadian winter, you need fast, reliable service. Alpine Air provides emergency furnace repair services throughout North Dundas and South Dundas, with technicians available 24/7.</p>
-
-      <h3>Common Furnace Problems We Fix</h3>
-      <p>Our certified technicians diagnose and repair all types of furnace issues, including:</p>
-      <ul>
-        <li>Furnace not heating or producing cold air</li>
-        <li>Strange noises (banging, squealing, rattling)</li>
-        <li>Frequent cycling on and off</li>
-        <li>Pilot light or ignition problems</li>
-        <li>Thermostat malfunctions</li>
-        <li>Blower motor issues</li>
-        <li>Heat exchanger cracks</li>
-      </ul>
-
-      <h3>All Makes and Models</h3>
-      <p>We service all major furnace brands including Carrier, Lennox, Trane, Goodman, Bryant, and more. Our technicians are trained and certified to work on gas, electric, and oil furnaces.</p>
-    `,
-    features: [
-      "24/7 emergency service available",
-      "All makes and models serviced",
-      "Upfront, transparent pricing",
-      "Licensed and insured technicians",
-      "Same-day service in most cases",
-      "Parts warranty included",
-    ],
-    faqs: [
-      {
-        question: "How quickly can you respond to emergency furnace repairs?",
-        answer:
-          "We offer 24/7 emergency service and typically respond within 1-2 hours for urgent heating issues in our service area.",
-      },
-      {
-        question: "Do you provide free estimates for furnace repairs?",
-        answer:
-          "We charge a diagnostic fee to assess your furnace, which is waived if you proceed with the repair. We always provide upfront pricing before any work begins.",
-      },
-      {
-        question: "Should I repair or replace my furnace?",
-        answer:
-          "Generally, if your furnace is over 15 years old and repair costs exceed 50% of replacement cost, replacement is often the better investment. We'll help you make the right decision for your situation.",
-      },
-    ],
-  },
-  "air-conditioning-installation": {
-    title: "Air Conditioning Installation",
-    category: "cooling",
-    shortDescription:
-      "Professional AC installation services in North Dundas and South Dundas. Energy-efficient systems for optimal comfort.",
-    content: `
-      <p>Stay cool during hot Ontario summers with a professionally installed air conditioning system from Alpine Air. We help you select the right system for your home and budget, ensuring optimal comfort and energy efficiency.</p>
-
-      <h3>Why Professional AC Installation Matters</h3>
-      <p>Proper installation is critical for your AC system's performance, efficiency, and lifespan. Our certified technicians follow manufacturer guidelines and industry best practices to ensure your system operates at peak performance.</p>
-
-      <h3>AC Systems We Install</h3>
-      <ul>
-        <li>Central air conditioning systems</li>
-        <li>Ductless mini-split systems</li>
-        <li>Heat pumps (heating & cooling)</li>
-        <li>High-efficiency SEER units</li>
-      </ul>
-
-      <h3>The Installation Process</h3>
-      <p>Our installation process includes a thorough assessment of your home, proper sizing calculations, professional installation, and comprehensive testing to ensure everything works perfectly.</p>
-    `,
-    features: [
-      "Free in-home consultations",
-      "Proper load calculations",
-      "Energy-efficient system options",
-      "Manufacturer warranty protection",
-      "Financing options available",
-      "Post-installation support",
-    ],
-    faqs: [
-      {
-        question: "How long does AC installation take?",
-        answer:
-          "Most central AC installations are completed in one day. Ductless mini-split installations may take 1-2 days depending on the number of units.",
-      },
-      {
-        question: "What size AC system do I need?",
-        answer:
-          "Proper sizing depends on your home's square footage, insulation, windows, and other factors. We perform detailed load calculations to recommend the right size system.",
-      },
-      {
-        question: "Do you offer financing for AC installation?",
-        answer:
-          "Yes, we offer flexible financing options to make your new AC system affordable. Contact us to learn about current promotions and payment plans.",
-      },
-    ],
-  },
-  "heat-pumps": {
-    title: "Heat Pump Services",
-    category: "heating",
-    shortDescription:
-      "Energy-efficient heat pump installation, repair, and maintenance in North Dundas and South Dundas.",
-    content: `
-      <p>Heat pumps offer an energy-efficient solution for both heating and cooling your home. Alpine Air provides comprehensive heat pump services including installation, repair, and maintenance throughout Dundas County.</p>
-
-      <h3>Benefits of Heat Pumps</h3>
-      <p>Heat pumps are becoming increasingly popular in Ontario due to their energy efficiency and environmental benefits:</p>
-      <ul>
-        <li>Up to 300% more efficient than traditional heating</li>
-        <li>Both heating and cooling in one system</li>
-        <li>Lower operating costs</li>
-        <li>Reduced carbon footprint</li>
-        <li>Eligible for rebates and incentives</li>
-      </ul>
-
-      <h3>Types of Heat Pumps</h3>
-      <p>We install and service various types of heat pumps to suit different homes and needs:</p>
-      <ul>
-        <li>Air-source heat pumps</li>
-        <li>Cold-climate heat pumps</li>
-        <li>Ductless mini-split heat pumps</li>
-        <li>Geothermal heat pumps</li>
-      </ul>
-    `,
-    features: [
-      "Expert installation and sizing",
-      "All major brands serviced",
-      "Cold-climate rated systems",
-      "Rebate assistance available",
-      "Annual maintenance plans",
-      "24/7 repair service",
-    ],
-    faqs: [
-      {
-        question: "Do heat pumps work in cold Canadian winters?",
-        answer:
-          "Yes! Modern cold-climate heat pumps are designed to operate efficiently even at -25°C or colder. We recommend cold-climate rated units for Ontario homes.",
-      },
-      {
-        question: "Are there rebates available for heat pumps?",
-        answer:
-          "Yes, there are federal and provincial rebates available for heat pump installations. We can help you navigate the available incentives and rebate programs.",
-      },
-      {
-        question: "How much can I save with a heat pump?",
-        answer:
-          "Savings vary depending on your current heating system, but many homeowners save 30-50% on heating costs after switching to a heat pump.",
-      },
-    ],
-  },
-};
+import {
+  services,
+  getServiceBySlug,
+  getAllServices,
+} from "@/data/services";
+import { getAllLocations } from "@/data/locations";
 
 // Generate static params for all service pages
 export async function generateStaticParams() {
-  return Object.keys(servicesData).map((slug) => ({ slug }));
+  return Object.keys(services).map((slug) => ({ slug }));
 }
 
 // Generate metadata for each service page
@@ -192,15 +37,20 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const service = servicesData[slug];
+  const service = getServiceBySlug(slug);
 
   if (!service) {
     return { title: "Service Not Found" };
   }
 
   return {
-    title: `${service.title} in North Dundas & South Dundas`,
-    description: service.shortDescription,
+    title: service.metaTitle,
+    description: service.metaDescription,
+    openGraph: {
+      title: service.metaTitle,
+      description: service.metaDescription,
+      type: "website",
+    },
   };
 }
 
@@ -210,70 +60,217 @@ export default async function ServicePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const service = servicesData[slug];
+  const service = getServiceBySlug(slug);
 
   if (!service) {
     notFound();
   }
 
+  const allServices = getAllServices();
+  const relatedServices = service.relatedServices
+    .map((relSlug) => allServices.find((s) => s.slug === relSlug))
+    .filter(Boolean)
+    .slice(0, 4);
+
+  const locations = getAllLocations();
+
+  const breadcrumbs = [
+    { name: "Home", url: siteConfig.url },
+    { name: "Services", url: `${siteConfig.url}/services` },
+    { name: service.title, url: `${siteConfig.url}/services/${service.slug}` },
+  ];
+
   return (
     <>
-      <Hero
-        title={service.title}
-        description={service.shortDescription}
-        size="md"
+      <ServiceSchema
+        name={service.title}
+        description={service.metaDescription}
+        url={`/services/${service.slug}`}
       />
+      <BreadcrumbSchema items={breadcrumbs} />
+
+      {/* Hero Section with H1 */}
+      <section className="bg-gradient-to-br from-alpine-green-800 to-alpine-green-900 text-white py-16 md:py-20">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl">
+            <nav className="text-alpine-green-200 text-sm mb-4">
+              <Link href="/" className="hover:text-white">
+                Home
+              </Link>
+              <span className="mx-2">/</span>
+              <Link href="/services" className="hover:text-white">
+                Services
+              </Link>
+              <span className="mx-2">/</span>
+              <span className="text-white">{service.title}</span>
+            </nav>
+            <h1 className="text-4xl md:text-5xl font-bold mb-6">
+              {service.h1}
+            </h1>
+            <p className="text-xl text-alpine-green-100 leading-relaxed">
+              {service.intro}
+            </p>
+            <div className="mt-8 flex flex-col sm:flex-row gap-4">
+              <Button variant="cta" size="lg" asChild>
+                <a href="#quote">Get a Free Quote</a>
+              </Button>
+              <Button
+                variant="outline"
+                size="lg"
+                className="border-white text-white hover:bg-white/10"
+                asChild
+              >
+                <a href={`tel:${siteConfig.phone}`}>
+                  <Phone className="w-5 h-5 mr-2" />
+                  Call Now
+                </a>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <Section background="white" padding="lg">
         <div className="grid lg:grid-cols-3 gap-12">
           {/* Main Content */}
-          <div className="lg:col-span-2">
-            <div
-              className="prose prose-lg max-w-none"
-              dangerouslySetInnerHTML={{ __html: service.content }}
+          <div className="lg:col-span-2 space-y-12">
+            {/* Benefits Section */}
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                Why Choose Alpine Air for {service.title}?
+              </h2>
+              <div className="space-y-6">
+                {service.benefits.map((benefit, index) => (
+                  <div key={index} className="flex gap-4">
+                    <div className="flex-shrink-0">
+                      <div className="w-10 h-10 rounded-full bg-alpine-green-100 flex items-center justify-center">
+                        <CheckCircle className="w-5 h-5 text-alpine-green-700" />
+                      </div>
+                    </div>
+                    <div>
+                      <h3 className="text-lg font-semibold text-gray-900 mb-2">
+                        {benefit.title}
+                      </h3>
+                      <p className="text-gray-600 leading-relaxed">
+                        {benefit.description}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Process Section */}
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                Our {service.title} Process
+              </h2>
+              <div className="space-y-4">
+                {service.process.map((step) => (
+                  <div
+                    key={step.step}
+                    className="flex gap-4 p-4 bg-gray-50 rounded-lg"
+                  >
+                    <div className="flex-shrink-0">
+                      <div className="w-8 h-8 rounded-full bg-alpine-green-700 text-white flex items-center justify-center font-bold text-sm">
+                        {step.step}
+                      </div>
+                    </div>
+                    <div>
+                      <h3 className="font-semibold text-gray-900 mb-1">
+                        {step.title}
+                      </h3>
+                      <p className="text-gray-600 text-sm">{step.description}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Common Issues Section */}
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                Common {service.title} Issues We Address
+              </h2>
+              <div className="grid sm:grid-cols-2 gap-4">
+                {service.commonIssues.map((item, index) => (
+                  <div
+                    key={index}
+                    className="border border-gray-200 rounded-lg p-4"
+                  >
+                    <h3 className="font-semibold text-gray-900 mb-2">
+                      {item.issue}
+                    </h3>
+                    <p className="text-gray-600 text-sm">{item.description}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Service Areas Section */}
+            <div>
+              <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                Service Areas
+              </h2>
+              <p className="text-gray-600 mb-4">
+                We provide {service.title.toLowerCase()} services throughout
+                North Dundas and South Dundas, including:
+              </p>
+              <div className="flex flex-wrap gap-3">
+                {locations.map((location) => (
+                  <Link
+                    key={location.slug}
+                    href={`/service-areas/${location.slug}`}
+                    className="inline-flex items-center gap-2 px-4 py-2 bg-alpine-green-50 text-alpine-green-700 rounded-full hover:bg-alpine-green-100 transition-colors"
+                  >
+                    <MapPin className="w-4 h-4" />
+                    {location.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
+
+            {/* FAQ Section */}
+            <FAQSection
+              faqs={service.faqs}
+              title={`${service.title} FAQ`}
+              description={`Common questions about our ${service.title.toLowerCase()} services.`}
             />
 
-            {/* Features */}
-            <div className="mt-12">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                Why Choose Alpine Air for {service.title}?
-              </h3>
-              <div className="grid sm:grid-cols-2 gap-4">
-                {service.features.map((feature) => (
-                  <div key={feature} className="flex items-start gap-3">
-                    <CheckCircle className="w-6 h-6 text-alpine-green-600 flex-shrink-0 mt-0.5" />
-                    <span className="text-gray-700">{feature}</span>
-                  </div>
-                ))}
+            {/* Related Services */}
+            {relatedServices.length > 0 && (
+              <div>
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                  Related Services
+                </h2>
+                <div className="grid sm:grid-cols-2 gap-4">
+                  {relatedServices.map((related) => (
+                    <Link
+                      key={related!.slug}
+                      href={`/services/${related!.slug}`}
+                      className="group p-4 border border-gray-200 rounded-lg hover:border-alpine-green-500 hover:bg-alpine-green-50 transition-colors"
+                    >
+                      <div className="flex items-center justify-between">
+                        <h3 className="font-semibold text-gray-900 group-hover:text-alpine-green-700">
+                          {related!.title}
+                        </h3>
+                        <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-green-600" />
+                      </div>
+                    </Link>
+                  ))}
+                </div>
               </div>
-            </div>
-
-            {/* FAQs */}
-            <div className="mt-12">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">
-                Frequently Asked Questions
-              </h3>
-              <div className="space-y-6">
-                {service.faqs.map((faq, index) => (
-                  <div key={index}>
-                    <h4 className="text-lg font-semibold text-gray-900 mb-2">
-                      {faq.question}
-                    </h4>
-                    <p className="text-gray-600">{faq.answer}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
+            )}
           </div>
 
           {/* Sidebar */}
           <div className="space-y-6">
             {/* Contact Card */}
-            <Card variant="elevated" className="sticky top-24">
+            <Card variant="elevated" className="sticky top-24" id="quote">
               <CardContent className="p-6">
-                <h3 className="text-xl font-bold text-gray-900 mb-4">
-                  Get a Free Quote
-                </h3>
+                <h2 className="text-xl font-bold text-gray-900 mb-4">
+                  Request a Free Quote
+                </h2>
                 <ContactForm variant="compact" defaultService={slug} />
               </CardContent>
             </Card>
@@ -281,9 +278,9 @@ export default async function ServicePage({
             {/* Quick Contact */}
             <Card variant="bordered">
               <CardContent className="p-6">
-                <h4 className="font-bold text-gray-900 mb-4">
+                <h3 className="font-bold text-gray-900 mb-4">
                   Need Immediate Help?
-                </h4>
+                </h3>
                 <a
                   href={`tel:${siteConfig.phone}`}
                   className="flex items-center gap-3 text-alpine-green-700 font-semibold text-lg hover:text-alpine-green-800"
@@ -318,23 +315,32 @@ export default async function ServicePage({
         </div>
       </Section>
 
-      {/* Related Services CTA */}
-      <Section background="muted" padding="md">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          <div>
-            <h3 className="text-2xl font-bold text-gray-900">
-              Explore More Services
-            </h3>
-            <p className="text-gray-600 mt-1">
-              We offer a full range of HVAC services for your home.
-            </p>
+      {/* CTA Section */}
+      <Section background="primary" padding="lg">
+        <div className="text-center">
+          <h2 className="text-3xl font-bold text-white mb-4">
+            Ready to Get Started?
+          </h2>
+          <p className="text-alpine-green-100 text-lg mb-8 max-w-2xl mx-auto">
+            Contact Alpine Air today for professional {service.title.toLowerCase()} services
+            in North Dundas and South Dundas.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button variant="cta" size="lg" asChild>
+              <Link href="/contact">Request Service</Link>
+            </Button>
+            <Button
+              variant="outline"
+              size="lg"
+              className="border-white text-white hover:bg-white/10"
+              asChild
+            >
+              <Link href="/services">
+                View All Services
+                <ArrowRight className="w-5 h-5 ml-2" />
+              </Link>
+            </Button>
           </div>
-          <Button variant="primary" size="lg" asChild>
-            <Link href="/services">
-              View All Services
-              <ArrowRight className="w-5 h-5 ml-2" />
-            </Link>
-          </Button>
         </div>
       </Section>
     </>

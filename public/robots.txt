@@ -2,8 +2,5 @@
 User-agent: *
 Allow: /
 
-# Disallow admin/studio
-Disallow: /studio
-
 # Sitemap
 Sitemap: https://alpineair.ca/sitemap.xml
