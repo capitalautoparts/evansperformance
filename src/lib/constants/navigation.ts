@@ -21,8 +21,8 @@ export const serviceNavigation = [
   {
     category: "Cooling",
     items: [
-      { name: "AC Installation", href: "/services/air-conditioning-installation" },
-      { name: "AC Repair", href: "/services/air-conditioning-repair" },
+      { name: "AC Installation", href: "/services/ac-installation" },
+      { name: "AC Repair", href: "/services/ac-repair" },
       { name: "AC Maintenance", href: "/services/ac-maintenance" },
       { name: "Ductless Mini-Splits", href: "/services/ductless-mini-splits" },
     ],
@@ -33,7 +33,7 @@ export const serviceNavigation = [
       { name: "Indoor Air Quality", href: "/services/indoor-air-quality" },
       { name: "Duct Cleaning", href: "/services/duct-cleaning" },
       { name: "Thermostat Installation", href: "/services/thermostat-installation" },
-      { name: "Maintenance Plans", href: "/services/hvac-maintenance-plans" },
+      { name: "Maintenance Plans", href: "/services/maintenance-plans" },
     ],
   },
 ];
@@ -62,10 +62,10 @@ export const serviceAreas = {
 export const footerNavigation = {
   services: [
     { name: "Furnace Repair", href: "/services/furnace-repair" },
-    { name: "AC Installation", href: "/services/air-conditioning-installation" },
+    { name: "AC Installation", href: "/services/ac-installation" },
     { name: "Heat Pumps", href: "/services/heat-pumps" },
     { name: "Duct Cleaning", href: "/services/duct-cleaning" },
-    { name: "Maintenance Plans", href: "/services/hvac-maintenance-plans" },
+    { name: "Maintenance Plans", href: "/services/maintenance-plans" },
   ],
   company: [
     { name: "About Us", href: "/about" },
