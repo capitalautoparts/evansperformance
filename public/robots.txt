@@ -1,0 +1,9 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Disallow admin/studio
+Disallow: /studio
+
+# Sitemap
+Sitemap: https://alpineair.ca/sitemap.xml
