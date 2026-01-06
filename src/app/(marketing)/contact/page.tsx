@@ -1,0 +1,153 @@
+import type { Metadata } from "next";
+import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { Hero } from "@/components/common/Hero";
+import { Section } from "@/components/layout/Section";
+import { Card, CardContent } from "@/components/ui/Card";
+import { ContactForm } from "@/components/features/contact/ContactForm";
+import { siteConfig } from "@/lib/constants/site";
+
+export const metadata: Metadata = {
+  title: "Contact Us",
+  description:
+    "Contact Alpine Air Heating and Cooling for HVAC services in North Dundas and South Dundas. Get a free quote or schedule service today.",
+};
+
+export default function ContactPage() {
+  return (
+    <>
+      <Hero
+        title="Contact Us"
+        description="Get in touch for a free quote or to schedule HVAC service. We're here to help keep your home comfortable."
+        size="sm"
+        showCTA={false}
+      />
+
+      <Section background="white" padding="lg">
+        <div className="grid lg:grid-cols-2 gap-12">
+          {/* Contact Info */}
+          <div>
+            <h2 className="text-3xl font-bold text-gray-900 mb-6">
+              Get In Touch
+            </h2>
+            <p className="text-lg text-gray-600 mb-8">
+              Have questions about our services? Need an estimate for a new
+              installation? We&apos;re here to help. Contact us today and one of our
+              friendly team members will get back to you promptly.
+            </p>
+
+            <div className="space-y-6 mb-8">
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Phone className="w-6 h-6 text-alpine-green-700" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-gray-900 mb-1">Phone</h3>
+                  <a
+                    href={`tel:${siteConfig.phone}`}
+                    className="text-lg text-alpine-green-700 hover:underline font-semibold"
+                  >
+                    {siteConfig.phone}
+                  </a>
+                  <p className="text-sm text-gray-600 mt-1">
+                    Emergency:{" "}
+                    <a
+                      href={`tel:${siteConfig.emergencyPhone}`}
+                      className="text-alpine-green-700 hover:underline"
+                    >
+                      {siteConfig.emergencyPhone}
+                    </a>
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Mail className="w-6 h-6 text-alpine-green-700" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-gray-900 mb-1">Email</h3>
+                  <a
+                    href={`mailto:${siteConfig.email}`}
+                    className="text-lg text-alpine-green-700 hover:underline"
+                  >
+                    {siteConfig.email}
+                  </a>
+                  <p className="text-sm text-gray-600 mt-1">
+                    We respond within 24 hours
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <MapPin className="w-6 h-6 text-alpine-green-700" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-gray-900 mb-1">Service Area</h3>
+                  <p className="text-gray-700">
+                    North Dundas & South Dundas, Ontario
+                  </p>
+                  <p className="text-sm text-gray-600 mt-1">
+                    Winchester, Morrisburg, Chesterville, Iroquois & more
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Clock className="w-6 h-6 text-alpine-green-700" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-gray-900 mb-1">Business Hours</h3>
+                  <div className="text-gray-700">
+                    <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                    <p>Saturday: 9:00 AM - 2:00 PM</p>
+                    <p>Sunday: Closed</p>
+                  </div>
+                  <p className="text-sm text-alpine-green-700 font-medium mt-2">
+                    24/7 Emergency Service Available
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Map Placeholder */}
+            <div className="bg-gray-200 rounded-xl h-[250px] flex items-center justify-center">
+              <div className="text-center text-gray-500">
+                <MapPin className="w-8 h-8 mx-auto mb-2" />
+                <p>Google Map</p>
+                <p className="text-sm">(Map embed goes here)</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Contact Form */}
+          <Card variant="elevated" padding="lg">
+            <h2 className="text-2xl font-bold text-gray-900 mb-6">
+              Request a Free Quote
+            </h2>
+            <ContactForm />
+          </Card>
+        </div>
+      </Section>
+
+      {/* Emergency CTA */}
+      <Section background="primary" padding="md">
+        <div className="text-center">
+          <h2 className="text-2xl font-bold mb-4">Need Emergency Service?</h2>
+          <p className="text-alpine-green-100 mb-6 max-w-xl mx-auto">
+            Our technicians are available 24/7 for heating and cooling
+            emergencies. Don&apos;t wait – call now!
+          </p>
+          <a
+            href={`tel:${siteConfig.emergencyPhone}`}
+            className="inline-flex items-center gap-3 bg-white text-alpine-green-700 px-8 py-4 rounded-xl font-bold text-xl hover:bg-alpine-cream-100 transition-colors"
+          >
+            <Phone className="w-6 h-6" />
+            {siteConfig.emergencyPhone}
+          </a>
+        </div>
+      </Section>
+    </>
+  );
+}

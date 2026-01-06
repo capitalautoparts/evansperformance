@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/* Alpine Air Brand Colors */
+@theme inline {
+  /* Primary - Forest Green */
+  --color-alpine-green-50: oklch(0.97 0.02 160);
+  --color-alpine-green-100: oklch(0.93 0.04 160);
+  --color-alpine-green-200: oklch(0.86 0.07 160);
+  --color-alpine-green-300: oklch(0.76 0.10 160);
+  --color-alpine-green-400: oklch(0.64 0.12 160);
+  --color-alpine-green-500: oklch(0.52 0.12 160);
+  --color-alpine-green-600: oklch(0.44 0.10 160);
+  --color-alpine-green-700: oklch(0.36 0.09 160);
+  --color-alpine-green-800: oklch(0.30 0.07 160);
+  --color-alpine-green-900: oklch(0.25 0.06 160);
+  --color-alpine-green-950: oklch(0.15 0.04 160);
+
+  /* Secondary - Cream/Beige */
+  --color-alpine-cream-50: oklch(0.99 0.01 90);
+  --color-alpine-cream-100: oklch(0.98 0.02 90);
+  --color-alpine-cream-200: oklch(0.96 0.03 90);
+  --color-alpine-cream-300: oklch(0.93 0.05 85);
+  --color-alpine-cream-400: oklch(0.88 0.08 80);
+  --color-alpine-cream-500: oklch(0.82 0.10 75);
+
+  /* Semantic Colors */
+  --color-primary: var(--color-alpine-green-700);
+  --color-primary-dark: var(--color-alpine-green-800);
+  --color-primary-light: var(--color-alpine-green-600);
+  --color-secondary: var(--color-alpine-cream-300);
+  --color-secondary-dark: var(--color-alpine-cream-400);
+
+  /* Background & Text */
+  --color-background: #ffffff;
+  --color-foreground: #1a1a1a;
+  --color-muted: oklch(0.95 0.01 260);
+  --color-muted-foreground: oklch(0.55 0.02 260);
+
+  /* Fonts */
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-montserrat), system-ui, sans-serif;
+}
+
+/* Base styles */
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+/* Typography plugin base */
+@plugin "@tailwindcss/typography";
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus styles for accessibility */
+*:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-muted);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-alpine-green-400);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-alpine-green-500);
+}

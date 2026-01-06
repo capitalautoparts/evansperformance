@@ -1,0 +1,394 @@
+import Link from "next/link";
+import {
+  Phone,
+  Shield,
+  Clock,
+  Award,
+  MapPin,
+  ArrowRight,
+  CheckCircle,
+} from "lucide-react";
+import { Hero } from "@/components/common/Hero";
+import { Section } from "@/components/layout/Section";
+import { Container } from "@/components/layout/Container";
+import { Button } from "@/components/ui/Button";
+import { Card, CardContent } from "@/components/ui/Card";
+import { ServiceGrid } from "@/components/features/services/ServiceGrid";
+import { TestimonialCard } from "@/components/features/testimonials/TestimonialCard";
+import { ContactForm } from "@/components/features/contact/ContactForm";
+import { siteConfig } from "@/lib/constants/site";
+
+// Featured services for homepage
+const featuredServices = [
+  {
+    title: "Furnace Repair",
+    description:
+      "Fast, reliable furnace repair services. We fix all makes and models to keep your home warm.",
+    href: "/services/furnace-repair",
+    icon: "Flame",
+    category: "heating" as const,
+  },
+  {
+    title: "AC Installation",
+    description:
+      "Professional air conditioning installation with energy-efficient systems for optimal cooling.",
+    href: "/services/air-conditioning-installation",
+    icon: "Snowflake",
+    category: "cooling" as const,
+  },
+  {
+    title: "Heat Pumps",
+    description:
+      "Energy-efficient heat pump solutions for year-round comfort and lower energy bills.",
+    href: "/services/heat-pumps",
+    icon: "Thermometer",
+    category: "heating" as const,
+  },
+  {
+    title: "Ductless Mini-Splits",
+    description:
+      "Flexible heating and cooling solutions for homes without ductwork.",
+    href: "/services/ductless-mini-splits",
+    icon: "Wind",
+    category: "cooling" as const,
+  },
+  {
+    title: "Maintenance Plans",
+    description:
+      "Keep your HVAC system running efficiently with our preventive maintenance programs.",
+    href: "/services/hvac-maintenance-plans",
+    icon: "Wrench",
+    category: "other" as const,
+  },
+  {
+    title: "Indoor Air Quality",
+    description:
+      "Breathe easier with our air quality solutions including filters, purifiers, and humidifiers.",
+    href: "/services/indoor-air-quality",
+    icon: "Fan",
+    category: "other" as const,
+  },
+];
+
+// Sample testimonials (these would come from Sanity in production)
+const testimonials = [
+  {
+    customerName: "Sarah M.",
+    location: "Winchester, ON",
+    rating: 5,
+    reviewText:
+      "Alpine Air responded within an hour when our furnace broke down in the middle of winter. Professional, knowledgeable, and fair pricing. Highly recommend!",
+    source: "google",
+  },
+  {
+    customerName: "David K.",
+    location: "Morrisburg, ON",
+    rating: 5,
+    reviewText:
+      "Excellent service! They installed our new air conditioning system quickly and efficiently. The team was courteous and cleaned up after themselves.",
+    source: "google",
+  },
+  {
+    customerName: "Jennifer L.",
+    location: "Chesterville, ON",
+    rating: 5,
+    reviewText:
+      "We've been using Alpine Air for years. Their maintenance plan has kept our HVAC system running perfectly. Great value and trustworthy service.",
+    source: "homestars",
+  },
+];
+
+// Service areas for the map section
+const serviceAreasList = [
+  { name: "Winchester", region: "North Dundas" },
+  { name: "Chesterville", region: "North Dundas" },
+  { name: "Morrisburg", region: "South Dundas" },
+  { name: "Iroquois", region: "South Dundas" },
+  { name: "South Mountain", region: "North Dundas" },
+  { name: "Williamsburg", region: "South Dundas" },
+];
+
+export default function HomePage() {
+  return (
+    <>
+      {/* Hero Section */}
+      <Hero
+        subtitle="Your Trusted Local HVAC Experts"
+        title="Professional Heating & Cooling Services in Dundas County"
+        description="Serving North Dundas and South Dundas with expert HVAC installation, repair, and maintenance. 24/7 emergency service available."
+        showCTA
+      />
+
+      {/* Trust Badges */}
+      <Section background="white" padding="sm">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="flex items-center gap-3">
+            <div className="w-12 h-12 bg-alpine-green-100 rounded-full flex items-center justify-center">
+              <Shield className="w-6 h-6 text-alpine-green-700" />
+            </div>
+            <div>
+              <p className="font-bold text-gray-900">Licensed & Insured</p>
+              <p className="text-sm text-gray-600">Fully certified technicians</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            <div className="w-12 h-12 bg-alpine-green-100 rounded-full flex items-center justify-center">
+              <Clock className="w-6 h-6 text-alpine-green-700" />
+            </div>
+            <div>
+              <p className="font-bold text-gray-900">24/7 Emergency</p>
+              <p className="text-sm text-gray-600">Always here when you need us</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            <div className="w-12 h-12 bg-alpine-green-100 rounded-full flex items-center justify-center">
+              <Award className="w-6 h-6 text-alpine-green-700" />
+            </div>
+            <div>
+              <p className="font-bold text-gray-900">Quality Guaranteed</p>
+              <p className="text-sm text-gray-600">100% satisfaction promise</p>
+            </div>
+          </div>
+          <div className="flex items-center gap-3">
+            <div className="w-12 h-12 bg-alpine-green-100 rounded-full flex items-center justify-center">
+              <MapPin className="w-6 h-6 text-alpine-green-700" />
+            </div>
+            <div>
+              <p className="font-bold text-gray-900">Locally Owned</p>
+              <p className="text-sm text-gray-600">Serving our community</p>
+            </div>
+          </div>
+        </div>
+      </Section>
+
+      {/* Services Section */}
+      <Section background="muted" padding="lg">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Our HVAC Services
+          </h2>
+          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            From emergency repairs to new installations, we provide comprehensive
+            heating and cooling solutions for homes and businesses.
+          </p>
+        </div>
+
+        <ServiceGrid services={featuredServices} columns={3} />
+
+        <div className="text-center mt-10">
+          <Button variant="outline" size="lg" asChild>
+            <Link href="/services">
+              View All Services
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </Link>
+          </Button>
+        </div>
+      </Section>
+
+      {/* Why Choose Us */}
+      <Section background="primary" padding="lg">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">
+              Why Choose Alpine Air?
+            </h2>
+            <p className="text-alpine-green-100 text-lg mb-8">
+              We&apos;re not just another HVAC company. We&apos;re your neighbors,
+              committed to keeping Dundas County homes comfortable year-round.
+            </p>
+
+            <ul className="space-y-4">
+              {[
+                "Experienced, certified technicians",
+                "Transparent, upfront pricing",
+                "Same-day service available",
+                "All major brands serviced",
+                "Financing options available",
+                "Satisfaction guaranteed",
+              ].map((item) => (
+                <li key={item} className="flex items-center gap-3">
+                  <CheckCircle className="w-6 h-6 text-alpine-cream-300 flex-shrink-0" />
+                  <span className="text-lg">{item}</span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-8">
+              <Button variant="secondary" size="lg" asChild>
+                <Link href="/about">Learn More About Us</Link>
+              </Button>
+            </div>
+          </div>
+
+          <div className="bg-alpine-green-800 rounded-2xl p-8">
+            <h3 className="text-2xl font-bold mb-4">Need Emergency Service?</h3>
+            <p className="text-alpine-green-100 mb-6">
+              Our team is available 24/7 for heating and cooling emergencies.
+              Don&apos;t suffer through extreme temperatures - call us now!
+            </p>
+            <a
+              href={`tel:${siteConfig.emergencyPhone}`}
+              className="inline-flex items-center gap-3 bg-white text-alpine-green-700 px-6 py-4 rounded-xl font-bold text-xl hover:bg-alpine-cream-100 transition-colors"
+            >
+              <Phone className="w-6 h-6" />
+              {siteConfig.emergencyPhone}
+            </a>
+          </div>
+        </div>
+      </Section>
+
+      {/* Service Areas */}
+      <Section background="white" padding="lg">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Serving North & South Dundas
+          </h2>
+          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            Proudly providing HVAC services throughout Dundas County, Ontario.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-8 mb-10">
+          <Card variant="bordered">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-bold text-alpine-green-700 mb-4">
+                North Dundas
+              </h3>
+              <ul className="grid grid-cols-2 gap-2">
+                {serviceAreasList
+                  .filter((a) => a.region === "North Dundas")
+                  .map((area) => (
+                    <li key={area.name}>
+                      <Link
+                        href={`/service-areas/${area.name.toLowerCase().replace(" ", "-")}`}
+                        className="text-gray-700 hover:text-alpine-green-700 transition-colors"
+                      >
+                        {area.name}
+                      </Link>
+                    </li>
+                  ))}
+              </ul>
+            </CardContent>
+          </Card>
+
+          <Card variant="bordered">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-bold text-alpine-green-700 mb-4">
+                South Dundas
+              </h3>
+              <ul className="grid grid-cols-2 gap-2">
+                {serviceAreasList
+                  .filter((a) => a.region === "South Dundas")
+                  .map((area) => (
+                    <li key={area.name}>
+                      <Link
+                        href={`/service-areas/${area.name.toLowerCase().replace(" ", "-")}`}
+                        className="text-gray-700 hover:text-alpine-green-700 transition-colors"
+                      >
+                        {area.name}
+                      </Link>
+                    </li>
+                  ))}
+              </ul>
+            </CardContent>
+          </Card>
+        </div>
+
+        <div className="text-center">
+          <Button variant="primary" size="lg" asChild>
+            <Link href="/service-areas">
+              View All Service Areas
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </Link>
+          </Button>
+        </div>
+      </Section>
+
+      {/* Testimonials */}
+      <Section background="cream" padding="lg">
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            What Our Customers Say
+          </h2>
+          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+            Don&apos;t just take our word for it - hear from homeowners across Dundas County.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-6">
+          {testimonials.map((testimonial, i) => (
+            <TestimonialCard key={i} {...testimonial} />
+          ))}
+        </div>
+
+        <div className="text-center mt-10">
+          <Button variant="outline" asChild>
+            <Link href="/testimonials">Read More Reviews</Link>
+          </Button>
+        </div>
+      </Section>
+
+      {/* Contact Section */}
+      <Section background="white" padding="lg">
+        <div className="grid lg:grid-cols-2 gap-12">
+          <div>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Get a Free Quote
+            </h2>
+            <p className="text-xl text-gray-600 mb-8">
+              Ready to improve your home&apos;s comfort? Contact us today for a free,
+              no-obligation quote on any of our services.
+            </p>
+
+            <div className="space-y-6">
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Phone className="w-6 h-6 text-alpine-green-700" />
+                </div>
+                <div>
+                  <p className="font-bold text-gray-900">Call Us</p>
+                  <a
+                    href={`tel:${siteConfig.phone}`}
+                    className="text-lg text-alpine-green-700 hover:underline"
+                  >
+                    {siteConfig.phone}
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Clock className="w-6 h-6 text-alpine-green-700" />
+                </div>
+                <div>
+                  <p className="font-bold text-gray-900">Business Hours</p>
+                  <p className="text-gray-600">Mon-Fri: 8am-6pm</p>
+                  <p className="text-gray-600">Sat: 9am-2pm</p>
+                  <p className="text-sm text-alpine-green-700 font-medium mt-1">
+                    24/7 Emergency Service Available
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <MapPin className="w-6 h-6 text-alpine-green-700" />
+                </div>
+                <div>
+                  <p className="font-bold text-gray-900">Service Area</p>
+                  <p className="text-gray-600">
+                    North Dundas & South Dundas, Ontario
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <Card variant="elevated" padding="lg">
+            <ContactForm variant="compact" />
+          </Card>
+        </div>
+      </Section>
+    </>
+  );
+}
