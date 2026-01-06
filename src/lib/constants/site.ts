@@ -4,19 +4,19 @@ export const siteConfig = {
   description:
     "Trusted HVAC contractor serving North Dundas & South Dundas, Ontario. Expert furnace repair, AC installation, and heating services.",
   url: "https://alpineair.ca",
-  phone: "[PHONE]",
-  emergencyPhone: "[EMERGENCY_PHONE]",
-  email: "[EMAIL]",
+  phone: "(613) 363-9011",
+  emergencyPhone: "(613) 363-9011",
+  email: "Alpineairhvacservices@gmail.com",
   address: {
-    street: "[ADDRESS]",
-    city: "Winchester",
+    street: "",
+    city: "Williamsburg",
     province: "ON",
-    postalCode: "[POSTAL]",
+    postalCode: "",
     country: "Canada",
   },
   coordinates: {
-    latitude: 45.0833,
-    longitude: -75.35,
+    latitude: 44.9833,
+    longitude: -75.2167,
   },
   businessHours: [
     { day: "Monday", open: "8:00 AM", close: "6:00 PM" },
