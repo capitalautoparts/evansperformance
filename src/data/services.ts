@@ -33,7 +33,7 @@ export const services: Record<string, ServiceData> = {
     slug: "furnace-installation",
     title: "Furnace Installation",
     category: "heating",
-    metaTitle: "Furnace Installation in North & South Dundas | Alpine Air",
+    metaTitle: "Furnace Installation in North & South Dundas",
     metaDescription:
       "Professional furnace installation services in Winchester, Morrisburg, and surrounding areas. Energy-efficient heating systems with expert installation. Free quotes available.",
     h1: "Professional Furnace Installation Services",
@@ -154,7 +154,7 @@ export const services: Record<string, ServiceData> = {
     slug: "furnace-repair",
     title: "Furnace Repair",
     category: "heating",
-    metaTitle: "Furnace Repair in Winchester & Morrisburg | Alpine Air",
+    metaTitle: "Furnace Repair in Winchester & Morrisburg",
     metaDescription:
       "Fast, reliable furnace repair services in North Dundas and South Dundas. 24/7 emergency heating repair available. Experienced technicians, upfront pricing.",
     h1: "Expert Furnace Repair Services",
@@ -280,7 +280,7 @@ export const services: Record<string, ServiceData> = {
     slug: "furnace-maintenance",
     title: "Furnace Maintenance",
     category: "heating",
-    metaTitle: "Furnace Maintenance & Tune-Up | North Dundas | Alpine Air",
+    metaTitle: "Furnace Maintenance & Tune-Up | North Dundas",
     metaDescription:
       "Annual furnace maintenance and tune-up services in Winchester, Morrisburg, and surrounding areas. Prevent breakdowns, improve efficiency, extend furnace life.",
     h1: "Annual Furnace Maintenance Services",
@@ -401,7 +401,7 @@ export const services: Record<string, ServiceData> = {
     slug: "heat-pumps",
     title: "Heat Pumps",
     category: "heating",
-    metaTitle: "Heat Pump Installation & Repair | Winchester | Alpine Air",
+    metaTitle: "Heat Pump Installation & Repair | Winchester",
     metaDescription:
       "Heat pump installation, repair, and maintenance in North Dundas and South Dundas. Energy-efficient heating and cooling solutions. Expert service, free quotes.",
     h1: "Heat Pump Installation and Service",
@@ -522,7 +522,7 @@ export const services: Record<string, ServiceData> = {
     slug: "boiler-services",
     title: "Boiler Services",
     category: "heating",
-    metaTitle: "Boiler Repair & Installation | North Dundas | Alpine Air",
+    metaTitle: "Boiler Repair & Installation | North Dundas",
     metaDescription:
       "Professional boiler installation, repair, and maintenance in Winchester, Morrisburg, and surrounding areas. Hydronic heating experts serving North and South Dundas.",
     h1: "Boiler Installation, Repair, and Maintenance",
@@ -643,7 +643,7 @@ export const services: Record<string, ServiceData> = {
     slug: "ac-installation",
     title: "Air Conditioning Installation",
     category: "cooling",
-    metaTitle: "AC Installation in Winchester & Morrisburg | Alpine Air",
+    metaTitle: "AC Installation in Winchester & Morrisburg",
     metaDescription:
       "Professional air conditioning installation in North Dundas and South Dundas. Energy-efficient central AC systems. Expert sizing, quality installation, free quotes.",
     h1: "Professional Air Conditioning Installation",
@@ -764,7 +764,7 @@ export const services: Record<string, ServiceData> = {
     slug: "ac-repair",
     title: "Air Conditioning Repair",
     category: "cooling",
-    metaTitle: "AC Repair in North Dundas & South Dundas | Alpine Air",
+    metaTitle: "AC Repair in North Dundas & South Dundas",
     metaDescription:
       "Fast, reliable AC repair in Winchester, Morrisburg, and surrounding areas. Expert diagnosis, quality repairs, all brands serviced. Beat the heat with Alpine Air.",
     h1: "Expert Air Conditioning Repair Services",
@@ -890,7 +890,7 @@ export const services: Record<string, ServiceData> = {
     slug: "ac-maintenance",
     title: "Air Conditioning Maintenance",
     category: "cooling",
-    metaTitle: "AC Maintenance & Tune-Up | Winchester Area | Alpine Air",
+    metaTitle: "AC Maintenance & Tune-Up | Winchester Area",
     metaDescription:
       "Annual AC maintenance and tune-up services in North Dundas and South Dundas. Prevent breakdowns, improve efficiency, and extend AC lifespan. Schedule today.",
     h1: "Annual Air Conditioning Maintenance",
@@ -1011,7 +1011,7 @@ export const services: Record<string, ServiceData> = {
     slug: "ductless-mini-splits",
     title: "Ductless Mini-Splits",
     category: "cooling",
-    metaTitle: "Ductless Mini-Split Installation | North Dundas | Alpine Air",
+    metaTitle: "Ductless Mini-Split Installation | North Dundas",
     metaDescription:
       "Ductless mini-split AC and heat pump installation in Winchester, Morrisburg, and area. Efficient zoned comfort without ducts. Expert installation, free quotes.",
     h1: "Ductless Mini-Split Installation and Service",
@@ -1132,7 +1132,7 @@ export const services: Record<string, ServiceData> = {
     slug: "indoor-air-quality",
     title: "Indoor Air Quality",
     category: "other",
-    metaTitle: "Indoor Air Quality Solutions | Winchester | Alpine Air",
+    metaTitle: "Indoor Air Quality Solutions | Winchester",
     metaDescription:
       "Improve your home's air quality with air purifiers, humidifiers, and ventilation solutions. Serving North Dundas and South Dundas. Breathe easier at home.",
     h1: "Indoor Air Quality Solutions",
@@ -1253,7 +1253,7 @@ export const services: Record<string, ServiceData> = {
     slug: "duct-cleaning",
     title: "Duct Cleaning",
     category: "other",
-    metaTitle: "Air Duct Cleaning | North Dundas | Alpine Air",
+    metaTitle: "Air Duct Cleaning | North Dundas",
     metaDescription:
       "Professional air duct cleaning in Winchester, Morrisburg, and surrounding areas. Remove dust, allergens, and debris. Improve air quality and HVAC efficiency.",
     h1: "Professional Air Duct Cleaning Services",
@@ -1374,7 +1374,7 @@ export const services: Record<string, ServiceData> = {
     slug: "thermostat-installation",
     title: "Thermostat Installation",
     category: "other",
-    metaTitle: "Smart Thermostat Installation | Winchester | Alpine Air",
+    metaTitle: "Smart Thermostat Installation | Winchester",
     metaDescription:
       "Smart thermostat installation in North Dundas and South Dundas. Nest, Ecobee, Honeywell. Save energy, gain control. Professional installation ensures compatibility.",
     h1: "Smart Thermostat Installation Services",
@@ -1495,7 +1495,7 @@ export const services: Record<string, ServiceData> = {
     slug: "maintenance-plans",
     title: "Maintenance Plans",
     category: "other",
-    metaTitle: "HVAC Maintenance Plans | North Dundas | Alpine Air",
+    metaTitle: "HVAC Maintenance Plans | North Dundas",
     metaDescription:
       "Annual HVAC maintenance plans for worry-free heating and cooling. Priority service, repair discounts, scheduled tune-ups. Serving Winchester, Morrisburg, and area.",
     h1: "HVAC Maintenance Plans",

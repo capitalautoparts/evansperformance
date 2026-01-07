@@ -8,8 +8,6 @@ import {
   ArrowRight,
   Flame,
   Snowflake,
-  Wind,
-  Wrench,
   Clock,
   Shield,
   Award,
@@ -23,15 +21,19 @@ import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 import { siteConfig } from "@/lib/constants/site";
 import {
   locations,
+  secondaryLocations,
   getLocationBySlug,
+  getSecondaryLocationBySlug,
   getAllLocations,
-  additionalCommunities,
+  getAllLocationSlugs,
+  type LocationData,
+  type SecondaryLocationData,
 } from "@/data/locations";
-import { getAllServices, getServicesByCategory } from "@/data/services";
+import { getServicesByCategory } from "@/data/services";
 
-// Generate static params for all location pages
+// Generate static params for all location pages (primary + secondary)
 export async function generateStaticParams() {
-  return Object.keys(locations).map((slug) => ({ location: slug }));
+  return getAllLocationSlugs().map((slug) => ({ location: slug }));
 }
 
 // Generate metadata
@@ -41,7 +43,9 @@ export async function generateMetadata({
   params: Promise<{ location: string }>;
 }): Promise<Metadata> {
   const { location: slug } = await params;
-  const location = getLocationBySlug(slug);
+  const primaryLocation = getLocationBySlug(slug);
+  const secondaryLocation = getSecondaryLocationBySlug(slug);
+  const location = primaryLocation || secondaryLocation;
 
   if (!location) {
     return { title: "Location Not Found" };
@@ -64,7 +68,12 @@ export default async function LocationPage({
   params: Promise<{ location: string }>;
 }) {
   const { location: slug } = await params;
-  const location = getLocationBySlug(slug);
+  const primaryLocation = getLocationBySlug(slug);
+  const secondaryLocation = getSecondaryLocationBySlug(slug);
+
+  // Determine if this is a primary or secondary location
+  const isPrimary = !!primaryLocation;
+  const location = primaryLocation || secondaryLocation;
 
   if (!location) {
     notFound();
@@ -74,6 +83,11 @@ export default async function LocationPage({
   const coolingServices = getServicesByCategory("cooling").slice(0, 3);
   const otherLocations = getAllLocations().filter((l) => l.slug !== slug);
 
+  // For secondary locations, get the nearest primary location for linking
+  const nearestPrimary = !isPrimary && secondaryLocation
+    ? getLocationBySlug(secondaryLocation.nearestPrimary)
+    : null;
+
   const breadcrumbs = [
     { name: "Home", url: siteConfig.url },
     { name: "Service Areas", url: `${siteConfig.url}/service-areas` },
@@ -82,6 +96,16 @@ export default async function LocationPage({
       url: `${siteConfig.url}/service-areas/${location.slug}`,
     },
   ];
+
+  // Type guard to check if location is primary (has full content)
+  const isPrimaryLocation = (loc: LocationData | SecondaryLocationData): loc is LocationData => {
+    return 'localContent' in loc;
+  };
+
+  // Type guard to check if location is secondary (has localDescription and services)
+  const isSecondaryLocation = (loc: LocationData | SecondaryLocationData): loc is SecondaryLocationData => {
+    return 'localDescription' in loc && 'services' in loc;
+  };
 
   return (
     <>
@@ -136,48 +160,83 @@ export default async function LocationPage({
         <div className="grid lg:grid-cols-3 gap-12">
           {/* Main Content */}
           <div className="lg:col-span-2 space-y-12">
-            {/* Local Content */}
-            <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                About {location.name}
-              </h2>
-              <p className="text-gray-600 leading-relaxed text-lg">
-                {location.localContent}
-              </p>
-            </div>
+            {/* Local Content - Only for primary locations */}
+            {isPrimaryLocation(location) && (
+              <div>
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                  About {location.name}
+                </h2>
+                <p className="text-gray-600 leading-relaxed text-lg">
+                  {location.localContent}
+                </p>
+              </div>
+            )}
 
-            {/* Why Choose Us */}
-            <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                Why {location.name} Homeowners Choose Alpine Air
-              </h2>
-              <div className="space-y-6">
-                {location.whyChooseUs.map((reason, index) => (
-                  <div key={index} className="flex gap-4">
-                    <div className="flex-shrink-0">
-                      <div className="w-10 h-10 rounded-full bg-alpine-green-100 flex items-center justify-center">
-                        <CheckCircle className="w-5 h-5 text-alpine-green-700" />
+            {/* Local Description - Only for secondary locations */}
+            {isSecondaryLocation(location) && (
+              <div>
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                  About {location.name}
+                </h2>
+                <p className="text-gray-600 leading-relaxed text-lg">
+                  {location.localDescription}
+                </p>
+              </div>
+            )}
+
+            {/* Services List - Only for secondary locations */}
+            {isSecondaryLocation(location) && (
+              <div>
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                  Services Available in {location.name}
+                </h2>
+                <ul className="space-y-3">
+                  {location.services.map((service, index) => (
+                    <li key={index} className="flex items-start gap-3">
+                      <CheckCircle className="w-5 h-5 text-alpine-green-600 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700">{service}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {/* Why Choose Us - Only for primary locations */}
+            {isPrimaryLocation(location) && (
+              <div>
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                  Why {location.name} Homeowners Choose Alpine Air
+                </h2>
+                <div className="space-y-6">
+                  {location.whyChooseUs.map((reason, index) => (
+                    <div key={index} className="flex gap-4">
+                      <div className="flex-shrink-0">
+                        <div className="w-10 h-10 rounded-full bg-alpine-green-100 flex items-center justify-center">
+                          <CheckCircle className="w-5 h-5 text-alpine-green-700" />
+                        </div>
+                      </div>
+                      <div>
+                        <h3 className="text-lg font-semibold text-gray-900 mb-2">
+                          {reason.title}
+                        </h3>
+                        <p className="text-gray-600 leading-relaxed">
+                          {reason.description}
+                        </p>
                       </div>
                     </div>
-                    <div>
-                      <h3 className="text-lg font-semibold text-gray-900 mb-2">
-                        {reason.title}
-                      </h3>
-                      <p className="text-gray-600 leading-relaxed">
-                        {reason.description}
-                      </p>
-                    </div>
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
 
             {/* Services Available */}
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">
                 HVAC Services in {location.name}
               </h2>
-              <p className="text-gray-600 mb-6">{location.servicesHighlight}</p>
+              {isPrimaryLocation(location) && (
+                <p className="text-gray-600 mb-6">{location.servicesHighlight}</p>
+              )}
 
               <div className="grid md:grid-cols-2 gap-6">
                 {/* Heating Services */}
@@ -238,26 +297,49 @@ export default async function LocationPage({
               </div>
             </div>
 
-            {/* Nearby Communities */}
-            <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                Also Serving Nearby Communities
-              </h2>
-              <p className="text-gray-600 mb-4">
-                In addition to {location.name}, we provide HVAC services to
-                these nearby {location.region} communities:
-              </p>
-              <div className="flex flex-wrap gap-3">
-                {location.nearbyCommunities.map((community) => (
-                  <span
-                    key={community}
-                    className="px-4 py-2 bg-gray-100 rounded-full text-gray-700"
-                  >
-                    {community}
-                  </span>
-                ))}
+            {/* Nearby Communities - Only for primary locations */}
+            {isPrimaryLocation(location) && (
+              <div>
+                <h2 className="text-3xl font-bold text-gray-900 mb-6">
+                  Also Serving Nearby Communities
+                </h2>
+                <p className="text-gray-600 mb-4">
+                  In addition to {location.name}, we provide HVAC services to
+                  these nearby {location.region} communities:
+                </p>
+                <div className="flex flex-wrap gap-3">
+                  {location.nearbyCommunities.map((community) => (
+                    <span
+                      key={community}
+                      className="px-4 py-2 bg-gray-100 rounded-full text-gray-700"
+                    >
+                      {community}
+                    </span>
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
+
+            {/* Link to nearest primary location - for secondary locations */}
+            {!isPrimary && nearestPrimary && (
+              <div className="bg-alpine-green-50 rounded-xl p-6">
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
+                  Nearby Service Hub
+                </h2>
+                <p className="text-gray-600 mb-4">
+                  {location.name} is part of our {location.region} service area.
+                  For more detailed information about services in your area, visit our main {nearestPrimary.name} service page.
+                </p>
+                <Link
+                  href={`/service-areas/${nearestPrimary.slug}`}
+                  className="inline-flex items-center gap-2 text-alpine-green-700 font-semibold hover:underline"
+                >
+                  <MapPin className="w-4 h-4" />
+                  View {nearestPrimary.name} Services
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
+            )}
 
             {/* FAQ Section */}
             <FAQSection
@@ -272,7 +354,7 @@ export default async function LocationPage({
                 Other Service Areas
               </h2>
               <div className="grid sm:grid-cols-3 gap-4">
-                {otherLocations.map((loc) => (
+                {otherLocations.slice(0, 6).map((loc) => (
                   <Link
                     key={loc.slug}
                     href={`/service-areas/${loc.slug}`}
@@ -287,6 +369,15 @@ export default async function LocationPage({
                     </div>
                   </Link>
                 ))}
+              </div>
+              <div className="mt-4 text-center">
+                <Link
+                  href="/service-areas"
+                  className="inline-flex items-center gap-2 text-alpine-green-700 font-semibold hover:underline"
+                >
+                  View All Service Areas
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
               </div>
             </div>
           </div>

@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
-import { serviceAreas } from "@/lib/constants/navigation";
+import { getAllLocationSlugs } from "@/data/locations";
+import { getAllLocationServiceCombinations } from "@/data/location-services";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://alpineair.ca";
@@ -12,6 +13,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/contact",
     "/testimonials",
+    "/blog",
+    "/privacy",
+    "/terms",
     "/faq",
   ].map((route) => ({
     url: `${baseUrl}${route}`,
@@ -20,21 +24,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === "" ? 1 : 0.8,
   }));
 
-  // Service pages
+  // Service pages (using correct slugs that match actual routes)
   const servicePages = [
     "furnace-repair",
     "furnace-installation",
     "furnace-maintenance",
     "heat-pumps",
     "boiler-services",
-    "air-conditioning-installation",
-    "air-conditioning-repair",
+    "ac-installation",
+    "ac-repair",
     "ac-maintenance",
     "ductless-mini-splits",
     "indoor-air-quality",
     "duct-cleaning",
     "thermostat-installation",
-    "hvac-maintenance-plans",
+    "maintenance-plans",
   ].map((slug) => ({
     url: `${baseUrl}/services/${slug}`,
     lastModified: new Date(),
@@ -42,14 +46,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  // Location pages
-  const allAreas = [...serviceAreas.northDundas, ...serviceAreas.southDundas];
-  const locationPages = allAreas.map((area) => ({
-    url: `${baseUrl}/service-areas/${area.slug}`,
+  // Location pages - all 19 locations (Tier 1 and Tier 2)
+  const locationSlugs = getAllLocationSlugs();
+  const locationPages = locationSlugs.map((slug) => ({
+    url: `${baseUrl}/service-areas/${slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
 
-  return [...staticPages, ...servicePages, ...locationPages];
+  // Location-specific service pages (24 priority combinations)
+  const locationServiceCombinations = getAllLocationServiceCombinations();
+  const locationServicePages = locationServiceCombinations.map(
+    ({ serviceSlug, locationSlug }) => ({
+      url: `${baseUrl}/services/${serviceSlug}/${locationSlug}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })
+  );
+
+  return [
+    ...staticPages,
+    ...servicePages,
+    ...locationPages,
+    ...locationServicePages,
+  ];
 }

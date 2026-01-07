@@ -4,6 +4,7 @@ import { Star, Quote, Phone } from "lucide-react";
 import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/Button";
 import { Card, CardContent } from "@/components/ui/Card";
+import { ReviewSchema } from "@/components/seo/ReviewSchema";
 import { siteConfig } from "@/lib/constants/site";
 
 export const metadata: Metadata = {
@@ -114,8 +115,23 @@ export default function TestimonialsPage() {
   const averageRating =
     testimonials.reduce((sum, t) => sum + t.rating, 0) / testimonials.length;
 
+  // Prepare reviews for schema
+  const schemaReviews = testimonials.map((t) => ({
+    author: t.name,
+    rating: t.rating,
+    reviewBody: t.text,
+  }));
+
   return (
     <>
+      <ReviewSchema
+        reviews={schemaReviews}
+        aggregateRating={{
+          ratingValue: Math.round(averageRating * 10) / 10,
+          reviewCount: testimonials.length,
+        }}
+      />
+
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-alpine-green-800 to-alpine-green-900 text-white py-16">
         <div className="container mx-auto px-4 text-center">

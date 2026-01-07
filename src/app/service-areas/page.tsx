@@ -6,9 +6,8 @@ import { Card, CardContent } from "@/components/ui/Card";
 import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/lib/constants/site";
 import {
-  getAllLocations,
   getLocationsByRegion,
-  additionalCommunities,
+  getSecondaryLocationsByRegion,
 } from "@/data/locations";
 
 export const metadata: Metadata = {
@@ -18,14 +17,10 @@ export const metadata: Metadata = {
 };
 
 export default function ServiceAreasPage() {
-  const northDundasLocations = getLocationsByRegion("North Dundas");
-  const southDundasLocations = getLocationsByRegion("South Dundas");
-  const northDundasCommunities = additionalCommunities.filter(
-    (c) => c.region === "North Dundas"
-  );
-  const southDundasCommunities = additionalCommunities.filter(
-    (c) => c.region === "South Dundas"
-  );
+  const northDundasPrimary = getLocationsByRegion("North Dundas");
+  const southDundasPrimary = getLocationsByRegion("South Dundas");
+  const northDundasSecondary = getSecondaryLocationsByRegion("North Dundas");
+  const southDundasSecondary = getSecondaryLocationsByRegion("South Dundas");
 
   return (
     <>
@@ -148,9 +143,9 @@ export default function ServiceAreasPage() {
           Serving Winchester, Chesterville, and surrounding North Dundas areas
         </p>
 
-        {/* Priority Locations with Full Content */}
+        {/* Primary Locations with Full Content */}
         <div className="grid md:grid-cols-2 gap-6 mb-8">
-          {northDundasLocations.map((location) => (
+          {northDundasPrimary.map((location) => (
             <Link key={location.slug} href={`/service-areas/${location.slug}`}>
               <Card
                 variant="elevated"
@@ -182,20 +177,21 @@ export default function ServiceAreasPage() {
           ))}
         </div>
 
-        {/* Additional Communities */}
-        {northDundasCommunities.length > 0 && (
+        {/* Secondary Communities */}
+        {northDundasSecondary.length > 0 && (
           <div>
             <h3 className="font-semibold text-gray-900 mb-4">
               Also serving these North Dundas communities:
             </h3>
             <div className="flex flex-wrap gap-3">
-              {northDundasCommunities.map((community) => (
-                <span
-                  key={community.name}
-                  className="px-4 py-2 bg-white rounded-full text-gray-700 border border-gray-200"
+              {northDundasSecondary.map((location) => (
+                <Link
+                  key={location.slug}
+                  href={`/service-areas/${location.slug}`}
+                  className="px-4 py-2 bg-white rounded-full text-gray-700 border border-gray-200 hover:border-alpine-green-500 hover:text-alpine-green-700 transition-colors"
                 >
-                  {community.name}
-                </span>
+                  {location.name}
+                </Link>
               ))}
             </div>
           </div>
@@ -211,9 +207,9 @@ export default function ServiceAreasPage() {
           Serving Morrisburg, Iroquois, and surrounding South Dundas areas
         </p>
 
-        {/* Priority Locations with Full Content */}
+        {/* Primary Locations with Full Content */}
         <div className="grid md:grid-cols-2 gap-6 mb-8">
-          {southDundasLocations.map((location) => (
+          {southDundasPrimary.map((location) => (
             <Link key={location.slug} href={`/service-areas/${location.slug}`}>
               <Card
                 variant="elevated"
@@ -245,20 +241,21 @@ export default function ServiceAreasPage() {
           ))}
         </div>
 
-        {/* Additional Communities */}
-        {southDundasCommunities.length > 0 && (
+        {/* Secondary Communities */}
+        {southDundasSecondary.length > 0 && (
           <div>
             <h3 className="font-semibold text-gray-900 mb-4">
               Also serving these South Dundas communities:
             </h3>
             <div className="flex flex-wrap gap-3">
-              {southDundasCommunities.map((community) => (
-                <span
-                  key={community.name}
-                  className="px-4 py-2 bg-gray-50 rounded-full text-gray-700 border border-gray-200"
+              {southDundasSecondary.map((location) => (
+                <Link
+                  key={location.slug}
+                  href={`/service-areas/${location.slug}`}
+                  className="px-4 py-2 bg-gray-50 rounded-full text-gray-700 border border-gray-200 hover:border-alpine-green-500 hover:text-alpine-green-700 transition-colors"
                 >
-                  {community.name}
-                </span>
+                  {location.name}
+                </Link>
               ))}
             </div>
           </div>

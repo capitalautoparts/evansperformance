@@ -40,22 +40,31 @@ export const serviceNavigation = [
 
 export const serviceAreas = {
   northDundas: [
+    // Primary
     { name: "Winchester", slug: "winchester" },
     { name: "Chesterville", slug: "chesterville" },
     { name: "Mountain", slug: "mountain" },
     { name: "South Mountain", slug: "south-mountain" },
+    // Secondary
     { name: "Inkerman", slug: "inkerman" },
     { name: "Hallville", slug: "hallville" },
     { name: "Morewood", slug: "morewood" },
+    { name: "Marionville", slug: "marionville" },
+    { name: "Finch", slug: "finch" },
+    { name: "Crysler", slug: "crysler" },
+    { name: "Berwick", slug: "berwick" },
   ],
   southDundas: [
+    // Primary
     { name: "Morrisburg", slug: "morrisburg" },
     { name: "Iroquois", slug: "iroquois" },
     { name: "Williamsburg", slug: "williamsburg" },
     { name: "Brinston", slug: "brinston" },
-    { name: "Dixons Corners", slug: "dixons-corners" },
-    { name: "Winchester Springs", slug: "winchester-springs" },
+    // Secondary
     { name: "Riverside Heights", slug: "riverside-heights" },
+    { name: "Dixon Corners", slug: "dixon-corners" },
+    { name: "Cardinal", slug: "cardinal" },
+    { name: "Mariatown", slug: "mariatown" },
   ],
 };
 

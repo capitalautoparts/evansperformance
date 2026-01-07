@@ -1,18 +1,27 @@
 import { JsonLd } from "./JsonLd";
 import { siteConfig } from "@/lib/constants/site";
 
+interface AggregateRating {
+  ratingValue: number;
+  reviewCount: number;
+  bestRating?: number;
+  worstRating?: number;
+}
+
 interface LocalBusinessSchemaProps {
   name?: string;
   description?: string;
   image?: string;
+  aggregateRating?: AggregateRating;
 }
 
 export function LocalBusinessSchema({
   name = siteConfig.name,
   description = siteConfig.description,
   image,
+  aggregateRating,
 }: LocalBusinessSchemaProps) {
-  const schema = {
+  const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "HVACBusiness",
     "@id": `${siteConfig.url}#business`,
@@ -135,6 +144,17 @@ export function LocalBusinessSchema({
       ],
     },
   };
+
+  // Add aggregate rating if provided
+  if (aggregateRating) {
+    schema.aggregateRating = {
+      "@type": "AggregateRating",
+      ratingValue: aggregateRating.ratingValue,
+      reviewCount: aggregateRating.reviewCount,
+      bestRating: aggregateRating.bestRating || 5,
+      worstRating: aggregateRating.worstRating || 1,
+    };
+  }
 
   return <JsonLd data={schema} />;
 }

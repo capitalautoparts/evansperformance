@@ -51,11 +51,20 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: seoConfig.defaultTitle,
     description: seoConfig.defaultDescription,
+    images: [
+      {
+        url: `${siteConfig.url}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: "Alpine Air Heating and Cooling - HVAC Services in North & South Dundas",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: seoConfig.defaultTitle,
     description: seoConfig.defaultDescription,
+    images: [`${siteConfig.url}/og-image.jpg`],
   },
   robots: {
     index: true,
@@ -85,7 +94,12 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${montserrat.variable}`}>
       <head>
-        <LocalBusinessSchema />
+        <LocalBusinessSchema
+          aggregateRating={{
+            ratingValue: 4.9,
+            reviewCount: 10,
+          }}
+        />
       </head>
       <body className="antialiased min-h-screen flex flex-col">
         <Header />

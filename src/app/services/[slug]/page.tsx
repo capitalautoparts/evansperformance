@@ -23,7 +23,8 @@ import {
   getServiceBySlug,
   getAllServices,
 } from "@/data/services";
-import { getAllLocations } from "@/data/locations";
+import { getAllLocations, getAllSecondaryLocations } from "@/data/locations";
+import { isValidLocationServiceCombination, priorityLocations } from "@/data/location-services";
 
 // Generate static params for all service pages
 export async function generateStaticParams() {
@@ -73,6 +74,7 @@ export default async function ServicePage({
     .slice(0, 4);
 
   const locations = getAllLocations();
+  const secondaryLocations = getAllSecondaryLocations();
 
   const breadcrumbs = [
     { name: "Home", url: siteConfig.url },
@@ -212,22 +214,94 @@ export default async function ServicePage({
               <h2 className="text-3xl font-bold text-gray-900 mb-6">
                 Service Areas
               </h2>
-              <p className="text-gray-600 mb-4">
+              <p className="text-gray-600 mb-6">
                 We provide {service.title.toLowerCase()} services throughout
                 North Dundas and South Dundas, including:
               </p>
-              <div className="flex flex-wrap gap-3">
-                {locations.map((location) => (
-                  <Link
-                    key={location.slug}
-                    href={`/service-areas/${location.slug}`}
-                    className="inline-flex items-center gap-2 px-4 py-2 bg-alpine-green-50 text-alpine-green-700 rounded-full hover:bg-alpine-green-100 transition-colors"
-                  >
-                    <MapPin className="w-4 h-4" />
-                    {location.name}
-                  </Link>
-                ))}
+
+              {/* North Dundas */}
+              <div className="mb-6">
+                <h3 className="text-lg font-semibold text-gray-800 mb-3">North Dundas</h3>
+                <div className="flex flex-wrap gap-2">
+                  {/* Primary locations first */}
+                  {locations
+                    .filter((loc) => loc.region === "North Dundas")
+                    .map((location) => {
+                      const hasLocationPage = isValidLocationServiceCombination(slug, location.slug);
+                      return (
+                        <Link
+                          key={location.slug}
+                          href={hasLocationPage
+                            ? `/services/${slug}/${location.slug}`
+                            : `/service-areas/${location.slug}`
+                          }
+                          className="inline-flex items-center gap-2 px-4 py-2 bg-alpine-green-100 text-alpine-green-800 rounded-full hover:bg-alpine-green-200 transition-colors font-medium"
+                        >
+                          <MapPin className="w-4 h-4" />
+                          {location.name}
+                        </Link>
+                      );
+                    })}
+                  {/* Secondary locations */}
+                  {secondaryLocations
+                    .filter((loc) => loc.region === "North Dundas")
+                    .map((location) => (
+                      <Link
+                        key={location.slug}
+                        href={`/service-areas/${location.slug}`}
+                        className="inline-flex items-center gap-2 px-4 py-2 bg-gray-100 text-gray-700 rounded-full hover:bg-gray-200 transition-colors"
+                      >
+                        <MapPin className="w-4 h-4" />
+                        {location.name}
+                      </Link>
+                    ))}
+                </div>
               </div>
+
+              {/* South Dundas */}
+              <div className="mb-4">
+                <h3 className="text-lg font-semibold text-gray-800 mb-3">South Dundas</h3>
+                <div className="flex flex-wrap gap-2">
+                  {/* Primary locations first */}
+                  {locations
+                    .filter((loc) => loc.region === "South Dundas")
+                    .map((location) => {
+                      const hasLocationPage = isValidLocationServiceCombination(slug, location.slug);
+                      return (
+                        <Link
+                          key={location.slug}
+                          href={hasLocationPage
+                            ? `/services/${slug}/${location.slug}`
+                            : `/service-areas/${location.slug}`
+                          }
+                          className="inline-flex items-center gap-2 px-4 py-2 bg-alpine-green-100 text-alpine-green-800 rounded-full hover:bg-alpine-green-200 transition-colors font-medium"
+                        >
+                          <MapPin className="w-4 h-4" />
+                          {location.name}
+                        </Link>
+                      );
+                    })}
+                  {/* Secondary locations */}
+                  {secondaryLocations
+                    .filter((loc) => loc.region === "South Dundas")
+                    .map((location) => (
+                      <Link
+                        key={location.slug}
+                        href={`/service-areas/${location.slug}`}
+                        className="inline-flex items-center gap-2 px-4 py-2 bg-gray-100 text-gray-700 rounded-full hover:bg-gray-200 transition-colors"
+                      >
+                        <MapPin className="w-4 h-4" />
+                        {location.name}
+                      </Link>
+                    ))}
+                </div>
+              </div>
+
+              <p className="text-gray-500 text-sm">
+                <Link href="/service-areas" className="text-alpine-green-700 hover:underline">
+                  View all service areas →
+                </Link>
+              </p>
             </div>
 
             {/* FAQ Section */}

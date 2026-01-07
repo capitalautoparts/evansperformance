@@ -26,9 +26,9 @@ export const locations: Record<string, LocationData> = {
     slug: "winchester",
     name: "Winchester",
     region: "North Dundas",
-    metaTitle: "HVAC Services in Winchester, Ontario | Alpine Air Heating & Cooling",
+    metaTitle: "HVAC Services in Winchester, Ontario | Alpine Air",
     metaDescription:
-      "Professional heating and cooling services in Winchester, Ontario. Furnace repair, AC installation, heat pumps, and more. Local HVAC experts serving North Dundas.",
+      "Winchester's trusted HVAC company. Same-day furnace repair, AC installation & heat pumps for North Dundas homes. Family-owned, locally operated. (613) 363-9011.",
     h1: "HVAC Services in Winchester, Ontario",
     intro:
       "Alpine Air Heating and Cooling proudly serves Winchester and the surrounding North Dundas community with comprehensive heating and cooling services. As a locally-owned HVAC company, we understand the unique climate challenges of Eastern Ontario and provide solutions designed for our cold winters and humid summers. Whether you need emergency furnace repair, a new air conditioning system, or regular maintenance to keep your equipment running efficiently, our certified technicians deliver prompt, professional service to Winchester homeowners.",
@@ -100,9 +100,9 @@ export const locations: Record<string, LocationData> = {
     slug: "morrisburg",
     name: "Morrisburg",
     region: "South Dundas",
-    metaTitle: "HVAC Services in Morrisburg, Ontario | Alpine Air Heating & Cooling",
+    metaTitle: "HVAC Services in Morrisburg, Ontario | Alpine Air",
     metaDescription:
-      "Expert heating and cooling services in Morrisburg, Ontario. Furnace repair, AC installation, and HVAC maintenance. Serving South Dundas with reliable service.",
+      "Morrisburg heating & cooling experts. Emergency furnace service, AC installs, oil-to-heat-pump conversions. Serving South Dundas waterfront communities since day one.",
     h1: "HVAC Services in Morrisburg, Ontario",
     intro:
       "Alpine Air Heating and Cooling provides professional HVAC services to Morrisburg and the South Dundas community. Located along the scenic St. Lawrence River, Morrisburg experiences the full range of Eastern Ontario weather, from frigid winters to humid summers. Our team delivers reliable heating and cooling solutions tailored to local conditions, helping Morrisburg homeowners stay comfortable year-round while managing energy costs. From routine maintenance to complete system installations, we're your local HVAC experts.",
@@ -174,9 +174,9 @@ export const locations: Record<string, LocationData> = {
     slug: "chesterville",
     name: "Chesterville",
     region: "North Dundas",
-    metaTitle: "HVAC Services in Chesterville, Ontario | Alpine Air Heating & Cooling",
+    metaTitle: "HVAC Services in Chesterville, Ontario | Alpine Air",
     metaDescription:
-      "Reliable heating and cooling services in Chesterville, Ontario. Furnace repair, AC installation, maintenance plans. Local HVAC contractor serving North Dundas.",
+      "Chesterville HVAC services you can count on. Furnace tune-ups, central AC, ductless mini-splits & more. Quick response times for North Dundas village and rural homes.",
     h1: "HVAC Services in Chesterville, Ontario",
     intro:
       "Alpine Air Heating and Cooling delivers quality HVAC services to Chesterville and the North Dundas area. This welcoming community deserves reliable heating and cooling from technicians who understand local needs. Whether you're dealing with a furnace that won't start, an air conditioner that's not cooling properly, or you're ready to upgrade to more efficient equipment, our team provides the expertise and service Chesterville homeowners depend on. We're committed to honest pricing, quality work, and building lasting relationships with our customers.",
@@ -248,9 +248,9 @@ export const locations: Record<string, LocationData> = {
     slug: "iroquois",
     name: "Iroquois",
     region: "South Dundas",
-    metaTitle: "HVAC Services in Iroquois, Ontario | Alpine Air Heating & Cooling",
+    metaTitle: "HVAC Services in Iroquois, Ontario | Alpine Air",
     metaDescription:
-      "Professional heating and cooling services in Iroquois, Ontario. Furnace repair, AC installation, heat pumps. HVAC experts serving South Dundas homeowners.",
+      "Iroquois HVAC specialists for Seaway Valley homes. Humidity control, efficient heating options & 24/7 emergency repairs. Understand mid-century homes like yours.",
     h1: "HVAC Services in Iroquois, Ontario",
     intro:
       "Alpine Air Heating and Cooling serves Iroquois with professional heating and cooling services designed for South Dundas residents. This historic village along the St. Lawrence River needs reliable HVAC solutions to handle Eastern Ontario's demanding climate. Our certified technicians provide installation, repair, and maintenance services for all types of heating and cooling equipment. From emergency furnace repairs to planned AC installations, we're the HVAC company Iroquois homeowners trust for quality work and honest service.",
@@ -317,33 +317,876 @@ export const locations: Record<string, LocationData> = {
       },
     ],
   },
+
+  mountain: {
+    slug: "mountain",
+    name: "Mountain",
+    region: "North Dundas",
+    metaTitle: "HVAC Services in Mountain, Ontario | Alpine Air",
+    metaDescription:
+      "Mountain, ON heating and cooling for rural properties. Propane, oil & heat pump service. Faster response than Ottawa contractors. Farmhouse HVAC specialists.",
+    h1: "HVAC Services in Mountain, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides reliable HVAC services to Mountain and the surrounding North Dundas area. This rural community deserves professional heating and cooling service from technicians who understand the unique needs of country properties. Whether you need emergency furnace repair, a new air conditioning system, or regular maintenance to keep your equipment running efficiently, our certified team delivers prompt, quality service to Mountain homeowners.",
+    localContent:
+      "Mountain is a rural community in North Dundas Township, characterized by its agricultural heritage and peaceful countryside setting. The area features a mix of historic farmhouses, rural properties, and newer country homes spread across the rolling landscape. Many Mountain properties are larger than typical village lots, with homes that may have additions built over generations. Heating challenges in the area include longer response times from Ottawa-based contractors and homes that weren't originally designed for modern HVAC systems. As a local company, we provide faster service to Mountain residents and understand the specific needs of rural Eastern Ontario homes, from sizing equipment for larger spaces to working with properties that rely on propane, oil, or electric heat.",
+    whyChooseUs: [
+      {
+        title: "Rural Property Expertise",
+        description:
+          "Mountain's country homes and farmhouses have different HVAC needs than village properties. We understand these challenges and provide practical solutions for larger, rural properties.",
+      },
+      {
+        title: "Faster Local Response",
+        description:
+          "Being based nearby means we can reach Mountain faster than contractors dispatching from Ottawa. When your heat goes out in winter, response time matters.",
+      },
+      {
+        title: "All Heating Fuel Types",
+        description:
+          "We service propane, oil, and electric heating systems common in rural areas. We also install heat pumps for homeowners looking to reduce fuel costs.",
+      },
+      {
+        title: "Honest Country Service",
+        description:
+          "We provide straightforward recommendations and fair pricing. No unnecessary upselling—just honest advice about what your home needs.",
+      },
+    ],
+    servicesHighlight:
+      "Mountain homeowners trust Alpine Air for furnace installation and repair, air conditioning services, heat pump systems, propane and oil heating service, duct cleaning, smart thermostats, and maintenance plans that keep rural homes comfortable year-round.",
+    nearbyCommunities: [
+      "South Mountain",
+      "Inkerman",
+      "Hallville",
+      "Winchester",
+      "Kemptville",
+      "Oxford Mills",
+      "Burritts Rapids",
+    ],
+    faqs: [
+      {
+        question: "Do you service rural properties in Mountain?",
+        answer:
+          "Yes, we regularly service rural homes and farms throughout the Mountain area. We understand the unique needs of country properties including larger heating requirements and various fuel types.",
+      },
+      {
+        question: "What heating options work best for Mountain homes?",
+        answer:
+          "Many Mountain homes use propane or oil heat. We also install cold-climate heat pumps that work efficiently in our winters and can reduce dependence on delivered fuels. The best option depends on your specific property and preferences.",
+      },
+      {
+        question: "How quickly can you respond to emergencies in Mountain?",
+        answer:
+          "As a local company, we can typically respond to Mountain emergencies faster than Ottawa-based contractors. We prioritize heating emergencies, especially during cold weather.",
+      },
+      {
+        question: "Can you install central air in older Mountain farmhouses?",
+        answer:
+          "Yes, we've added air conditioning to many older rural homes. Depending on your existing setup, we may recommend central AC with new ductwork or ductless mini-splits that don't require ducts.",
+      },
+      {
+        question: "Do you offer maintenance plans for Mountain residents?",
+        answer:
+          "Yes, our maintenance plans include scheduled seasonal tune-ups with priority service and repair discounts. Regular maintenance is especially important for rural properties to prevent inconvenient breakdowns.",
+      },
+    ],
+  },
+
+  "south-mountain": {
+    slug: "south-mountain",
+    name: "South Mountain",
+    region: "North Dundas",
+    metaTitle: "HVAC Services in South Mountain, Ontario | Alpine Air",
+    metaDescription:
+      "South Mountain's local HVAC team. Gas, propane & oil heating service plus AC and heat pumps. Honest quotes, responsive service. North Dundas comfort specialists.",
+    h1: "HVAC Services in South Mountain, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling delivers professional HVAC services to South Mountain and the North Dundas community. This charming village and surrounding area needs dependable heating and cooling solutions to handle Eastern Ontario's demanding climate. Our certified technicians provide installation, repair, and maintenance for all types of heating and cooling equipment. From emergency furnace repairs to planned system upgrades, we're the HVAC company South Mountain residents trust for quality workmanship and honest service.",
+    localContent:
+      "South Mountain is a small village in North Dundas Township with a welcoming rural character. The community serves as a hub for the surrounding agricultural area, with local businesses and services supporting nearby farms and rural residents. Housing in South Mountain ranges from village homes along the main streets to country properties on the outskirts. Many homes in the area were built decades ago and have been updated over time, sometimes with HVAC systems added after original construction. The area's mix of natural gas, propane, and oil heating means homeowners benefit from a contractor experienced with all fuel types. Our familiarity with South Mountain homes helps us recommend practical heating and cooling solutions that fit both the properties and the budgets of local residents.",
+    whyChooseUs: [
+      {
+        title: "Local Community Knowledge",
+        description:
+          "We know South Mountain and its mix of village and rural properties. This local knowledge helps us recommend the right solutions for each home.",
+      },
+      {
+        title: "All Fuel Types Serviced",
+        description:
+          "Whether your home uses natural gas, propane, oil, or electric heat, we service and install all types of heating equipment common in the South Mountain area.",
+      },
+      {
+        title: "Responsive Service",
+        description:
+          "Our proximity to South Mountain means faster response times than waiting for contractors from larger centers. We prioritize local customers.",
+      },
+      {
+        title: "Fair, Transparent Pricing",
+        description:
+          "We provide honest quotes and explain your options clearly. No pressure tactics—just straightforward information to help you make good decisions.",
+      },
+    ],
+    servicesHighlight:
+      "South Mountain residents count on Alpine Air for furnace repair and installation, central air conditioning, cold-climate heat pumps, ductless mini-splits, boiler service, duct cleaning, indoor air quality solutions, and comprehensive maintenance plans.",
+    nearbyCommunities: [
+      "Mountain",
+      "Inkerman",
+      "Hallville",
+      "Winchester",
+      "Kemptville",
+      "Spencerville",
+      "Shanly",
+    ],
+    faqs: [
+      {
+        question: "What HVAC services do you offer in South Mountain?",
+        answer:
+          "We provide complete heating and cooling services including furnace and AC installation, repair, and maintenance. We also install heat pumps, service boilers, clean ducts, and offer indoor air quality solutions.",
+      },
+      {
+        question: "Do you service propane and oil heating in South Mountain?",
+        answer:
+          "Yes, we service all heating fuel types common in the South Mountain area including natural gas, propane, and oil systems. We can also help you evaluate switching to more efficient options.",
+      },
+      {
+        question: "How can I improve my home's energy efficiency?",
+        answer:
+          "Options include upgrading to high-efficiency heating equipment, installing a heat pump for heating and cooling, adding a smart thermostat, and ensuring regular maintenance. We can assess your specific situation and recommend practical improvements.",
+      },
+      {
+        question: "Do you provide emergency HVAC service to South Mountain?",
+        answer:
+          "Yes, we offer emergency heating and cooling service throughout the South Mountain area. Heating emergencies receive priority response, especially during cold weather.",
+      },
+      {
+        question: "Can you add air conditioning to my South Mountain home?",
+        answer:
+          "Yes, we install central air conditioning and ductless mini-split systems. The best option depends on whether your home has existing ductwork and your specific cooling needs.",
+      },
+    ],
+  },
+
+  williamsburg: {
+    slug: "williamsburg",
+    name: "Williamsburg",
+    region: "South Dundas",
+    metaTitle: "HVAC Services in Williamsburg, Ontario | Alpine Air",
+    metaDescription:
+      "Based in Williamsburg, serving our neighbors with honest HVAC work. Furnace repair, cooling installs & heat pump experts. Your local heating contractor. Call today.",
+    h1: "HVAC Services in Williamsburg, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling proudly serves Williamsburg with comprehensive heating and cooling services. Based in the Williamsburg area, we understand the needs of South Dundas homeowners and provide reliable HVAC solutions for our harsh winters and humid summers. Our certified technicians deliver professional installation, repair, and maintenance services for all types of heating and cooling equipment. When you need HVAC service in Williamsburg, you're calling your local experts.",
+    localContent:
+      "Williamsburg is a historic community in South Dundas Township with roots dating back to the Loyalist settlement era. Today, this village along Highway 31 serves residents with local businesses and community services while maintaining its rural character. Williamsburg's housing stock includes historic homes, mid-century family residences, and newer construction. Many properties in the area rely on propane or oil heat due to limited natural gas infrastructure, making heating fuel costs a significant consideration for homeowners. The community's location between Ottawa and the St. Lawrence means residents experience both the region's harsh winters and summer humidity. Our experience with Williamsburg homes helps us recommend heating and cooling solutions that address these local conditions while managing energy costs.",
+    whyChooseUs: [
+      {
+        title: "Your Local HVAC Company",
+        description:
+          "We're based in the Williamsburg area and committed to serving our neighbors with professional, reliable HVAC service.",
+      },
+      {
+        title: "Understanding of Local Conditions",
+        description:
+          "We know the heating challenges of South Dundas, from cold winters to limited natural gas availability. We help homeowners find practical solutions.",
+      },
+      {
+        title: "Heat Pump Specialists",
+        description:
+          "For homes using propane or oil, we specialize in cold-climate heat pumps that can significantly reduce heating costs while providing air conditioning.",
+      },
+      {
+        title: "Complete HVAC Services",
+        description:
+          "From installation to repair to maintenance, we handle all your heating and cooling needs with one trusted local provider.",
+      },
+    ],
+    servicesHighlight:
+      "Williamsburg homeowners rely on Alpine Air for furnace installation and repair, air conditioning services, cold-climate heat pumps, propane and oil system service, boiler maintenance, duct cleaning, indoor air quality solutions, and maintenance plans that keep homes comfortable year-round.",
+    nearbyCommunities: [
+      "Morrisburg",
+      "Chesterville",
+      "Winchester",
+      "Elma",
+      "Dunbar",
+      "Grantley",
+      "Boucks Hill",
+    ],
+    faqs: [
+      {
+        question: "Are you really based in Williamsburg?",
+        answer:
+          "Yes, Alpine Air Heating and Cooling is based in the Williamsburg area. We're your local HVAC company, committed to serving South Dundas and North Dundas communities.",
+      },
+      {
+        question: "What heating options do you recommend for Williamsburg homes?",
+        answer:
+          "For homes without natural gas, we often recommend cold-climate heat pumps that provide efficient heating and cooling. We also service and install propane and oil heating systems. The best choice depends on your specific situation.",
+      },
+      {
+        question: "Can heat pumps really handle Williamsburg winters?",
+        answer:
+          "Yes, modern cold-climate heat pumps are designed to work efficiently in temperatures well below freezing. Many Williamsburg homeowners have successfully switched from oil or propane to heat pumps as their primary heating source.",
+      },
+      {
+        question: "Do you offer emergency service in Williamsburg?",
+        answer:
+          "Absolutely. Being local means we can respond quickly to Williamsburg heating and cooling emergencies. We prioritize emergency calls, especially during extreme weather.",
+      },
+      {
+        question: "How can I reduce my heating costs in Williamsburg?",
+        answer:
+          "Options include upgrading to more efficient equipment, installing a heat pump, adding a smart thermostat, and maintaining your system properly. We can assess your home and recommend the most cost-effective improvements.",
+      },
+    ],
+  },
+
+  brinston: {
+    slug: "brinston",
+    name: "Brinston",
+    region: "South Dundas",
+    metaTitle: "HVAC Services in Brinston, Ontario | Alpine Air",
+    metaDescription:
+      "Brinston area farms and country homes deserve reliable HVAC. We service all fuel types, respond faster than city contractors. South Dundas rural heating pros.",
+    h1: "HVAC Services in Brinston, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides reliable HVAC services to Brinston and the surrounding South Dundas area. This rural community deserves professional heating and cooling service from technicians who understand country properties and respond quickly when needed. Whether you're dealing with a heating emergency, planning a system upgrade, or need routine maintenance, our certified team delivers quality service to Brinston homeowners.",
+    localContent:
+      "Brinston is a small rural community in South Dundas Township, situated in the agricultural heartland between Morrisburg and Iroquois. The area is characterized by farmland, country properties, and a close-knit community atmosphere. Housing in Brinston ranges from historic farmhouses to more modern rural homes, with many properties on larger lots than typical village homes. Like much of rural South Dundas, many Brinston homes rely on propane or oil heating, and properties may have been built before central air conditioning was common. Our experience with rural South Dundas properties means we understand these unique circumstances and can recommend practical heating and cooling solutions that work for country homes and budgets.",
+    whyChooseUs: [
+      {
+        title: "Rural Property Experience",
+        description:
+          "We regularly service farms and country homes throughout South Dundas. We understand the unique HVAC needs of rural properties.",
+      },
+      {
+        title: "Quick Local Response",
+        description:
+          "As a nearby contractor, we can reach Brinston faster than companies dispatching from Ottawa. When your heat fails in January, that matters.",
+      },
+      {
+        title: "All Fuel Types",
+        description:
+          "We service propane, oil, and electric heating systems common in rural areas. We also install efficient heat pumps for homeowners looking for alternatives.",
+      },
+      {
+        title: "Practical Solutions",
+        description:
+          "We focus on what works for your property and budget. Honest recommendations without pressure to buy more than you need.",
+      },
+    ],
+    servicesHighlight:
+      "Brinston residents depend on Alpine Air for furnace repair and installation, air conditioning services, heat pump systems for rural properties, propane and oil heating service, duct cleaning, and maintenance plans designed for country homes.",
+    nearbyCommunities: [
+      "Iroquois",
+      "Morrisburg",
+      "Williamsburg",
+      "Dixon Corners",
+      "Dundela",
+      "Rainsville",
+      "Stampville",
+    ],
+    faqs: [
+      {
+        question: "Do you service farms and rural properties in Brinston?",
+        answer:
+          "Yes, we regularly work on farms and country properties throughout the Brinston area. We understand the unique heating and cooling needs of rural homes.",
+      },
+      {
+        question: "What heating systems do you recommend for Brinston homes?",
+        answer:
+          "The best system depends on your specific situation. We work with propane, oil, and electric heating. Many rural homeowners are also considering heat pumps as an efficient alternative to delivered fuels.",
+      },
+      {
+        question: "How fast can you respond to heating emergencies in Brinston?",
+        answer:
+          "Being local, we can typically respond to Brinston emergencies faster than Ottawa-based contractors. We prioritize heating emergencies, especially during cold weather.",
+      },
+      {
+        question: "Can you add air conditioning to older Brinston homes?",
+        answer:
+          "Yes, we install central air conditioning and ductless mini-splits. For homes without existing ductwork, mini-splits often provide the best combination of efficiency and ease of installation.",
+      },
+      {
+        question: "Do you offer maintenance plans for Brinston residents?",
+        answer:
+          "Yes, our maintenance plans include scheduled seasonal service with priority response and repair discounts. Regular maintenance is especially valuable for rural properties where unexpected breakdowns are particularly inconvenient.",
+      },
+    ],
+  },
 };
 
-// Additional communities served (for service area page listing)
-export const additionalCommunities = [
-  { name: "Mountain", region: "North Dundas" },
-  { name: "South Mountain", region: "North Dundas" },
-  { name: "Inkerman", region: "North Dundas" },
-  { name: "Hallville", region: "North Dundas" },
-  { name: "Morewood", region: "North Dundas" },
-  { name: "Marionville", region: "North Dundas" },
-  { name: "Finch", region: "North Dundas" },
-  { name: "Crysler", region: "North Dundas" },
-  { name: "Berwick", region: "North Dundas" },
-  { name: "Williamsburg", region: "South Dundas" },
-  { name: "Riverside Heights", region: "South Dundas" },
-  { name: "Brinston", region: "South Dundas" },
-  { name: "Dixon Corners", region: "South Dundas" },
-  { name: "Cardinal", region: "South Dundas" },
-  { name: "Mariatown", region: "South Dundas" },
-];
+// Secondary locations - lighter content pages for smaller communities
+export interface SecondaryLocationData {
+  slug: string;
+  name: string;
+  region: "North Dundas" | "South Dundas";
+  nearestPrimary: string;
+  metaTitle: string;
+  metaDescription: string;
+  h1: string;
+  intro: string;
+  localDescription: string;
+  services: string[];
+  faqs: LocationFAQ[];
+}
+
+export const secondaryLocations: Record<string, SecondaryLocationData> = {
+  inkerman: {
+    slug: "inkerman",
+    name: "Inkerman",
+    region: "North Dundas",
+    nearestPrimary: "winchester",
+    metaTitle: "HVAC Services in Inkerman, Ontario | Alpine Air",
+    metaDescription:
+      "Inkerman heating service from a nearby team. Furnace repairs, AC installs & heat pumps for rural North Dundas. Quick response, fair pricing. Book your appointment.",
+    h1: "HVAC Services in Inkerman, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling proudly serves Inkerman and the surrounding North Dundas area with professional heating and cooling services. This rural community between Winchester and South Mountain deserves reliable HVAC service from a local company that responds quickly and understands country properties. Whether you need furnace repair, air conditioning installation, or regular maintenance, our certified technicians provide quality service to Inkerman homeowners. We work with all heating fuel types common in the area and help homeowners find practical solutions for their comfort needs.",
+    localDescription:
+      "Inkerman is a small crossroads community in North Dundas Township, located along County Road 31 between Winchester and South Mountain. The area is characterized by productive farmland and rural residential properties. Many Inkerman homes rely on propane or oil heating due to limited natural gas infrastructure, making efficient heating choices particularly important for managing energy costs through our cold winters.",
+    services: [
+      "Emergency furnace repair with fast rural response times",
+      "Central air conditioning installation and service",
+      "Cold-climate heat pumps to reduce propane/oil dependence",
+      "Duct cleaning for country homes with dusty conditions",
+      "Annual maintenance plans with priority scheduling",
+    ],
+    faqs: [
+      {
+        question: "Do you provide HVAC service to Inkerman?",
+        answer:
+          "Yes, Inkerman is within our regular service area. We provide furnace repair, AC installation, heat pump service, and maintenance to homes throughout the Inkerman area.",
+      },
+      {
+        question: "How quickly can you respond to Inkerman?",
+        answer:
+          "As a local company, we can typically reach Inkerman faster than Ottawa-based contractors. We prioritize heating emergencies and often provide same-day service.",
+      },
+      {
+        question: "What heating systems do you service in Inkerman?",
+        answer:
+          "We service all heating types including propane, oil, electric, and natural gas systems. We also install efficient heat pumps for homeowners looking to reduce fuel costs.",
+      },
+      {
+        question: "Can you help reduce my heating costs in Inkerman?",
+        answer:
+          "Yes, we help many rural homeowners reduce heating costs through high-efficiency equipment upgrades, heat pump installations, smart thermostats, and regular maintenance that keeps systems running efficiently.",
+      },
+      {
+        question: "Do you work on older farmhouses in the Inkerman area?",
+        answer:
+          "Absolutely. We have extensive experience with older rural homes and understand their unique heating challenges. We can recommend solutions that work with your home's characteristics and your budget.",
+      },
+    ],
+  },
+
+  hallville: {
+    slug: "hallville",
+    name: "Hallville",
+    region: "North Dundas",
+    nearestPrimary: "mountain",
+    metaTitle: "HVAC Services in Hallville, Ontario | Alpine Air",
+    metaDescription:
+      "Hallville HVAC help when you need it. Furnace diagnostics, cooling systems & boiler service for homes near Mountain and Kemptville. Certified local technicians.",
+    h1: "HVAC Services in Hallville, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides professional HVAC services to Hallville and the surrounding North Dundas community. Located in the rural area between Mountain and Kemptville, Hallville residents benefit from our local presence and quick response times. We service all types of heating and cooling equipment, from furnaces and air conditioners to heat pumps and boilers. Our experienced technicians understand the needs of rural properties and provide honest, reliable service to Hallville homeowners.",
+    localDescription:
+      "Hallville is a quiet rural hamlet in North Dundas Township, situated in the rolling farmland between Mountain and Kemptville. The community features a mix of century-old farmsteads and newer rural homes on larger properties. Its location near the border of North Grenville means residents sometimes find it challenging to get timely service from contractors based in more distant areas—which is where our local presence makes a real difference.",
+    services: [
+      "Furnace repair and installation for all fuel types",
+      "Central and ductless air conditioning systems",
+      "Heat pump installation for energy-efficient heating and cooling",
+      "Boiler service and maintenance",
+      "Indoor air quality solutions including filtration and humidity control",
+    ],
+    faqs: [
+      {
+        question: "Do you service the Hallville area?",
+        answer:
+          "Yes, Hallville is within our service area. We regularly provide heating and cooling services to homes in and around Hallville.",
+      },
+      {
+        question: "What services do you offer in Hallville?",
+        answer:
+          "We offer complete HVAC services including furnace and AC installation, repair, and maintenance. We also install heat pumps, service boilers, and provide indoor air quality solutions.",
+      },
+      {
+        question: "Can you help reduce heating costs for Hallville homes?",
+        answer:
+          "Yes, we help homeowners evaluate options including high-efficiency equipment, heat pumps, smart thermostats, and proper maintenance to reduce energy costs.",
+      },
+      {
+        question: "Do you service boilers in the Hallville area?",
+        answer:
+          "Yes, we service hot water and steam boilers. Whether you need maintenance, repair, or are considering upgrading to a more efficient system, we can help.",
+      },
+      {
+        question: "How far is Hallville from your service base?",
+        answer:
+          "Hallville is well within our regular service area. Being based locally means we can respond to Hallville calls much faster than contractors coming from Ottawa or other distant locations.",
+      },
+    ],
+  },
+
+  morewood: {
+    slug: "morewood",
+    name: "Morewood",
+    region: "North Dundas",
+    nearestPrimary: "chesterville",
+    metaTitle: "HVAC Services in Morewood, Ontario | Alpine Air",
+    metaDescription:
+      "Morewood residents: get heating and cooling service from a local company. Emergency furnace repair, AC installation, propane system service. We're just down the road.",
+    h1: "HVAC Services in Morewood, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Morewood with reliable heating and cooling services. This small North Dundas community near Chesterville and Winchester deserves professional HVAC service from technicians who respond quickly and do quality work. We handle furnace repair, air conditioning installation, heat pump systems, and regular maintenance for Morewood homeowners. As a local company, we understand the heating challenges of rural Eastern Ontario and provide practical solutions that work.",
+    localDescription:
+      "Morewood is a small village in North Dundas Township, located a short drive from both Chesterville and Winchester. Known for its close-knit community character, Morewood features mostly single-family homes on rural lots. Like many small Eastern Ontario communities, natural gas service is limited, so many residents heat with propane or oil—making furnace efficiency and alternative heating options especially relevant for local homeowners.",
+    services: [
+      "24/7 emergency furnace repair service",
+      "Air conditioning installation and repair",
+      "Propane and oil furnace specialists",
+      "Heat pump systems for efficient heating and cooling",
+      "Smart thermostat installation and setup",
+    ],
+    faqs: [
+      {
+        question: "Is Morewood in your service area?",
+        answer:
+          "Yes, we regularly serve Morewood and surrounding areas. Our proximity means faster response times than contractors from Ottawa.",
+      },
+      {
+        question: "What heating options work best for Morewood homes?",
+        answer:
+          "Many Morewood homes use propane or oil heat. We service these systems and also install cold-climate heat pumps as an efficient alternative.",
+      },
+      {
+        question: "Do you offer emergency service to Morewood?",
+        answer:
+          "Yes, we provide emergency heating and cooling service to Morewood. We prioritize urgent calls, especially during extreme weather.",
+      },
+      {
+        question: "Can you convert my Morewood home from oil to another heating system?",
+        answer:
+          "Yes, we help homeowners evaluate conversion options. Heat pumps are increasingly popular as they can significantly reduce fuel costs while providing both heating and air conditioning.",
+      },
+      {
+        question: "Do you service propane furnaces in Morewood?",
+        answer:
+          "Absolutely. Propane furnaces are common in Morewood and throughout rural North Dundas. We're experienced with propane system installation, repair, and maintenance.",
+      },
+    ],
+  },
+
+  marionville: {
+    slug: "marionville",
+    name: "Marionville",
+    region: "North Dundas",
+    nearestPrimary: "winchester",
+    metaTitle: "HVAC Services in Marionville, Ontario | Alpine Air",
+    metaDescription:
+      "Marionville heating & cooling from your North Dundas neighbors. All fuel types serviced, heat pump specialists. Reliable HVAC for country homes. Free estimates.",
+    h1: "HVAC Services in Marionville, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides HVAC services to Marionville and the North Dundas area. This rural community near Winchester needs reliable heating and cooling service from a local company that understands country properties. We offer furnace repair, air conditioning installation, heat pump systems, and maintenance services. Our technicians are experienced with all heating fuel types and help Marionville homeowners stay comfortable year-round.",
+    localDescription:
+      "Marionville is a small rural community in North Dundas Township, located between Winchester and Embrun. The area is predominantly agricultural with farmhouses, hobby farms, and rural residential properties. Residents appreciate having access to HVAC contractors who understand rural properties and can work with the mix of propane, oil, and electric heating systems common in the area.",
+    services: [
+      "Furnace repair for gas, propane, oil, and electric systems",
+      "Central air conditioning installation",
+      "Cold-climate heat pump systems",
+      "Duct cleaning for dusty rural environments",
+      "Annual maintenance programs with priority service",
+    ],
+    faqs: [
+      {
+        question: "Do you service Marionville?",
+        answer:
+          "Yes, Marionville is within our regular service area. We provide complete HVAC services to homes in and around the community.",
+      },
+      {
+        question: "How fast can you respond to Marionville?",
+        answer:
+          "As a local company, we typically reach Marionville faster than contractors from larger centers. Emergency calls receive priority response.",
+      },
+      {
+        question: "What HVAC services do you offer?",
+        answer:
+          "We offer furnace and AC installation, repair, and maintenance. We also install heat pumps, clean ducts, and provide indoor air quality solutions.",
+      },
+      {
+        question: "Do you service older farmhouses in Marionville?",
+        answer:
+          "Yes, we have extensive experience with older rural homes. We can recommend heating and cooling solutions that work with your home's unique characteristics.",
+      },
+      {
+        question: "Are heat pumps a good option for Marionville?",
+        answer:
+          "Heat pumps work well in Marionville, especially for homeowners looking to reduce propane or oil costs. Modern cold-climate units perform efficiently even in our coldest winter temperatures.",
+      },
+    ],
+  },
+
+  finch: {
+    slug: "finch",
+    name: "Finch",
+    region: "North Dundas",
+    nearestPrimary: "chesterville",
+    metaTitle: "HVAC Services in Finch, Ontario | Alpine Air",
+    metaDescription:
+      "Finch area HVAC services: furnaces, air conditioning & heat pumps. Same-day emergency repairs available. Serving the community near Chesterville and Crysler.",
+    h1: "HVAC Services in Finch, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Finch with professional heating and cooling services. This North Dundas community near Chesterville and Crysler deserves reliable HVAC service from technicians who know the area. We provide furnace repair, air conditioning installation, heat pump systems, and regular maintenance to Finch homeowners. Whether you're dealing with an emergency repair or planning a system upgrade, we deliver quality service and honest advice.",
+    localDescription:
+      "Finch is a village in North Dundas near the Stormont county line, known for its agricultural heritage and small-town atmosphere. The community includes village homes along with surrounding farms and rural properties. As a crossroads community, Finch residents benefit from our local service area coverage and typically receive faster response times than waiting for contractors from Cornwall or Ottawa.",
+    services: [
+      "Emergency furnace repair with same-day service",
+      "Central and ductless air conditioning",
+      "Heat pump installation and service",
+      "Oil and propane system specialists",
+      "Preventive maintenance programs",
+    ],
+    faqs: [
+      {
+        question: "Do you provide service to Finch?",
+        answer:
+          "Yes, Finch is within our service area. We regularly serve homes in Finch and the surrounding North Dundas area.",
+      },
+      {
+        question: "What heating systems do you work on in Finch?",
+        answer:
+          "We service all heating types including gas, propane, oil, and electric systems. We also install and service heat pumps.",
+      },
+      {
+        question: "Can you add air conditioning to my Finch home?",
+        answer:
+          "Yes, we install central air conditioning and ductless mini-splits. We can assess your home and recommend the best option.",
+      },
+      {
+        question: "How do your response times compare to Cornwall or Ottawa contractors?",
+        answer:
+          "Being based locally, we can typically reach Finch faster than contractors from larger cities. This is especially important for heating emergencies in winter.",
+      },
+      {
+        question: "Do you offer financing for new equipment in Finch?",
+        answer:
+          "Yes, we offer financing options to help make new furnace, AC, or heat pump installations more affordable. Ask us about current programs.",
+      },
+    ],
+  },
+
+  crysler: {
+    slug: "crysler",
+    name: "Crysler",
+    region: "North Dundas",
+    nearestPrimary: "chesterville",
+    metaTitle: "HVAC Services in Crysler, Ontario | Alpine Air",
+    metaDescription:
+      "Crysler furnace and AC service you can trust. Maintenance plans, repairs & new installations. Agricultural community heating specialists. Call for a quote today.",
+    h1: "HVAC Services in Crysler, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides reliable HVAC services to Crysler and the North Dundas area. This agricultural community near Finch and Chesterville needs dependable heating and cooling service from a local company. We handle furnace repair, air conditioning installation, heat pump systems, and maintenance for Crysler homeowners. Our technicians are experienced with rural properties and all heating fuel types common in the area.",
+    localDescription:
+      "Crysler is a small farming community in North Dundas Township, situated along Highway 43 between Casselman and Chesterville. The area is characterized by active dairy farms, cash crop operations, and rural homes. Many properties in Crysler have outbuildings, shops, and barns that may require heating considerations beyond just the main residence. Our experience with rural Eastern Ontario properties makes us well-suited to serve this agricultural community.",
+    services: [
+      "Furnace installation and repair for all fuel types",
+      "Air conditioning systems for homes and farm buildings",
+      "Heat pump solutions for efficient heating and cooling",
+      "Boiler service and hot water heating systems",
+      "Maintenance plans with scheduled seasonal service",
+    ],
+    faqs: [
+      {
+        question: "Is Crysler in your service area?",
+        answer:
+          "Yes, we regularly serve Crysler and surrounding communities in North Dundas. Our local presence means faster response times.",
+      },
+      {
+        question: "What services do you offer in Crysler?",
+        answer:
+          "We offer complete HVAC services including installation, repair, and maintenance for furnaces, air conditioners, heat pumps, and boilers.",
+      },
+      {
+        question: "Do you offer maintenance plans for Crysler residents?",
+        answer:
+          "Yes, our maintenance plans include scheduled seasonal tune-ups with priority service and repair discounts.",
+      },
+      {
+        question: "Can you service heating in farm buildings and shops?",
+        answer:
+          "Yes, we service heating systems in various building types, not just residences. We can help with shops, barns, and other farm buildings that need heating.",
+      },
+      {
+        question: "What's the advantage of using a local company for Crysler HVAC?",
+        answer:
+          "Local service means faster response times, especially for emergencies. We also understand the unique needs of rural properties and the heating fuel types common in the area.",
+      },
+    ],
+  },
+
+  berwick: {
+    slug: "berwick",
+    name: "Berwick",
+    region: "North Dundas",
+    nearestPrimary: "chesterville",
+    metaTitle: "HVAC Services in Berwick, Ontario | Alpine Air",
+    metaDescription:
+      "Berwick heating and cooling from professionals who respond fast. Oil, propane & electric system service. Heat pump conversions available. North Dundas coverage.",
+    h1: "HVAC Services in Berwick, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Berwick with professional heating and cooling services. This North Dundas community near Finch and Chesterville deserves reliable HVAC service from technicians who respond quickly. We provide furnace repair, air conditioning installation, heat pump systems, and maintenance to Berwick homeowners. As a local company serving Eastern Ontario, we understand the climate challenges and heating needs of the area.",
+    localDescription:
+      "Berwick is a small rural hamlet in North Dundas Township, located north of Finch and Chesterville. The community is surrounded by farmland and features a mix of century-old farmhouses and newer rural properties. Like many communities in this part of Eastern Ontario, Berwick residents often rely on propane or oil heating, making efficiency and fuel options important considerations for local homeowners.",
+    services: [
+      "Furnace repair and replacement for all fuel types",
+      "Central air conditioning installation",
+      "Heat pump systems as fuel-saving alternatives",
+      "Oil to heat pump conversion specialists",
+      "24/7 emergency heating service",
+    ],
+    faqs: [
+      {
+        question: "Do you service Berwick?",
+        answer:
+          "Yes, Berwick is within our service area. We provide heating and cooling services to homes throughout the community.",
+      },
+      {
+        question: "How quickly can you reach Berwick for emergencies?",
+        answer:
+          "As a local company, we can typically respond to Berwick faster than Ottawa-based contractors. Heating emergencies receive priority.",
+      },
+      {
+        question: "What heating options do you recommend?",
+        answer:
+          "The best option depends on your home and preferences. We service all fuel types and also install efficient heat pumps as an alternative to oil or propane.",
+      },
+      {
+        question: "Can you help me switch from oil heating to something more efficient?",
+        answer:
+          "Yes, we specialize in oil-to-heat-pump conversions. A cold-climate heat pump can significantly reduce heating costs while also providing air conditioning in summer.",
+      },
+      {
+        question: "Do you service century-old homes in Berwick?",
+        answer:
+          "Absolutely. We have experience working with older homes and can recommend solutions that work with your home's characteristics and layout.",
+      },
+    ],
+  },
+
+  "riverside-heights": {
+    slug: "riverside-heights",
+    name: "Riverside Heights",
+    region: "South Dundas",
+    nearestPrimary: "morrisburg",
+    metaTitle: "HVAC Services in Riverside Heights, Ontario | Alpine Air",
+    metaDescription:
+      "Riverside Heights HVAC for waterfront homes. Humidity control, furnace service & cooling systems. Near Morrisburg, serving St. Lawrence area properties.",
+    h1: "HVAC Services in Riverside Heights, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides HVAC services to Riverside Heights and the South Dundas area. This community near Morrisburg along the St. Lawrence benefits from our local expertise and quick response times. We service all types of heating and cooling equipment and understand the unique considerations of waterfront-area homes, including humidity management. Our technicians provide professional service for furnace repair, AC installation, heat pumps, and regular maintenance.",
+    localDescription:
+      "Riverside Heights is a residential community in South Dundas along the St. Lawrence River, developed after the Seaway project. The neighborhood features homes built primarily in the 1950s-60s, many with scenic river views. Proximity to the St. Lawrence creates unique humidity challenges, making proper HVAC sizing and dehumidification important considerations for maintaining comfort and protecting homes from moisture damage.",
+    services: [
+      "Furnace repair and installation for gas and propane systems",
+      "Air conditioning with proper sizing for humidity control",
+      "Whole-home dehumidification solutions",
+      "Heat pump systems for efficient year-round comfort",
+      "Seasonal maintenance to prevent moisture-related issues",
+    ],
+    faqs: [
+      {
+        question: "Do you service Riverside Heights?",
+        answer:
+          "Yes, Riverside Heights is within our service area. We provide complete HVAC services to homes in the community.",
+      },
+      {
+        question: "What about humidity issues near the river?",
+        answer:
+          "We understand the humidity challenges of St. Lawrence-area homes. We offer dehumidification solutions and proper AC sizing to manage moisture.",
+      },
+      {
+        question: "What heating options work well for Riverside Heights?",
+        answer:
+          "Many homes use propane or oil heat. We service these systems and also install heat pumps that provide efficient heating and cooling.",
+      },
+      {
+        question: "Can you help with moisture problems in my Riverside Heights home?",
+        answer:
+          "Yes, we offer whole-home dehumidification systems that work with your HVAC to control moisture levels. Proper humidity control protects your home and improves comfort.",
+      },
+      {
+        question: "Are Riverside Heights homes from the 1950s-60s suitable for modern HVAC?",
+        answer:
+          "Absolutely. We regularly upgrade heating and cooling in mid-century homes. We can assess your current system and recommend efficient modern solutions that work with your home.",
+      },
+    ],
+  },
+
+  "dixon-corners": {
+    slug: "dixon-corners",
+    name: "Dixon Corners",
+    region: "South Dundas",
+    nearestPrimary: "brinston",
+    metaTitle: "HVAC Services in Dixon Corners, Ontario | Alpine Air",
+    metaDescription:
+      "Dixon Corners rural heating experts. Furnace repair, AC for country homes, all fuel types. Serving farms and properties between Brinston and Iroquois.",
+    h1: "HVAC Services in Dixon Corners, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Dixon Corners with reliable heating and cooling services. This rural South Dundas community near Brinston and Iroquois needs professional HVAC service from a local company that understands country properties. We provide furnace repair, air conditioning installation, heat pump systems, and maintenance. Our technicians are experienced with the heating challenges of rural Eastern Ontario.",
+    localDescription:
+      "Dixon Corners is a rural crossroads community in South Dundas Township, located in the agricultural heartland between Brinston and Iroquois. The area is characterized by working farms, rural estates, and country homes on larger acreages. Properties in Dixon Corners often have unique heating needs, including multiple buildings, workshops, and the challenge of heating older farmhouses that were built before modern insulation standards.",
+    services: [
+      "Furnace repair for propane, oil, and other fuel types",
+      "Air conditioning for farmhouses and country homes",
+      "Heat pump systems for efficient rural heating",
+      "Service for workshops, barns, and outbuildings",
+      "Emergency heating service for rural properties",
+    ],
+    faqs: [
+      {
+        question: "Is Dixon Corners in your service area?",
+        answer:
+          "Yes, we serve Dixon Corners and surrounding South Dundas communities. Our local presence means faster response times.",
+      },
+      {
+        question: "Do you work on rural properties?",
+        answer:
+          "Yes, we regularly service farms and rural homes. We understand the unique HVAC needs of country properties.",
+      },
+      {
+        question: "What heating systems do you service?",
+        answer:
+          "We service all heating types including propane, oil, electric, and natural gas. We also install heat pumps.",
+      },
+      {
+        question: "Can you heat my workshop or barn in Dixon Corners?",
+        answer:
+          "Yes, we install and service heating for various building types beyond just residences. We can recommend appropriate solutions for workshops, barns, and other outbuildings.",
+      },
+      {
+        question: "What are the best heating options for older farmhouses?",
+        answer:
+          "It depends on your home and fuel availability. We can assess your property and recommend options—many rural homeowners are finding heat pumps to be a cost-effective alternative to oil or propane.",
+      },
+    ],
+  },
+
+  cardinal: {
+    slug: "cardinal",
+    name: "Cardinal",
+    region: "South Dundas",
+    nearestPrimary: "iroquois",
+    metaTitle: "HVAC Services in Cardinal, Ontario | Alpine Air",
+    metaDescription:
+      "Cardinal heating & cooling near the St. Lawrence. Furnace repairs, AC installs, dehumidification. Quick service for river-area homes. South Dundas HVAC pros.",
+    h1: "HVAC Services in Cardinal, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides HVAC services to Cardinal and the South Dundas area. This St. Lawrence River community near Iroquois needs reliable heating and cooling service. We offer furnace repair, air conditioning installation, heat pump systems, and maintenance to Cardinal homeowners. Our technicians understand the climate considerations of river-area homes and provide professional, dependable service.",
+    localDescription:
+      "Cardinal is a village in South Dundas along the St. Lawrence River, known for its historic charm and proximity to the International Bridge to the United States. The community features a mix of older village homes, waterfront properties, and newer residential areas. Being situated along the river, Cardinal homes experience higher humidity levels in summer and benefit from proper HVAC sizing and humidity control solutions.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning with humidity control features",
+      "Dehumidification systems for river-area homes",
+      "Heat pump installation and service",
+      "Indoor air quality solutions",
+    ],
+    faqs: [
+      {
+        question: "Do you service Cardinal?",
+        answer:
+          "Yes, Cardinal is within our service area. We provide heating and cooling services to homes throughout the community.",
+      },
+      {
+        question: "What services do you offer?",
+        answer:
+          "We offer complete HVAC services including furnace and AC installation, repair, and maintenance. We also install heat pumps and provide indoor air quality solutions.",
+      },
+      {
+        question: "Can you help with humidity issues?",
+        answer:
+          "Yes, we offer dehumidification solutions and proper equipment sizing to manage humidity in St. Lawrence-area homes.",
+      },
+      {
+        question: "How do you handle the humidity challenges of Cardinal's river location?",
+        answer:
+          "We properly size air conditioning systems and can install whole-home dehumidifiers that work with your HVAC to maintain comfortable humidity levels throughout your home.",
+      },
+      {
+        question: "Do you service older homes in Cardinal's historic areas?",
+        answer:
+          "Yes, we have experience with older homes and can recommend HVAC solutions that work with their unique characteristics while maintaining their historic character.",
+      },
+    ],
+  },
+
+  mariatown: {
+    slug: "mariatown",
+    name: "Mariatown",
+    region: "South Dundas",
+    nearestPrimary: "morrisburg",
+    metaTitle: "HVAC Services in Mariatown, Ontario | Alpine Air",
+    metaDescription:
+      "Mariatown HVAC from a company that knows South Dundas. Furnace tune-ups, AC repairs & efficient heat pump options. Local service, honest pricing. Contact us today.",
+    h1: "HVAC Services in Mariatown, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Mariatown with professional heating and cooling services. This South Dundas community near Morrisburg deserves reliable HVAC service from a local company. We provide furnace repair, air conditioning installation, heat pump systems, and maintenance to Mariatown homeowners. As a local contractor, we respond quickly and provide honest, quality service.",
+    localDescription:
+      "Mariatown is a small community in South Dundas Township, located near Morrisburg. The area includes rural residential properties and some agricultural land, with a mix of older and newer homes. Residents of Mariatown appreciate having access to local HVAC contractors who can provide prompt service without the long wait times often associated with contractors from larger urban centers.",
+    services: [
+      "Furnace repair and annual tune-ups",
+      "Air conditioning installation and repair",
+      "Heat pump systems for efficient heating and cooling",
+      "Propane and oil heating service",
+      "Maintenance plans with priority scheduling",
+    ],
+    faqs: [
+      {
+        question: "Is Mariatown in your service area?",
+        answer:
+          "Yes, we serve Mariatown and surrounding South Dundas communities with complete HVAC services.",
+      },
+      {
+        question: "How fast can you respond?",
+        answer:
+          "As a local company, we typically respond faster than contractors from Ottawa. Emergency heating calls receive priority.",
+      },
+      {
+        question: "What heating options do you recommend?",
+        answer:
+          "The best option depends on your situation. We service all fuel types and can help you evaluate efficient alternatives like heat pumps.",
+      },
+      {
+        question: "Do you offer maintenance plans for Mariatown homeowners?",
+        answer:
+          "Yes, our maintenance plans include seasonal tune-ups for your heating and cooling equipment, plus priority service and repair discounts.",
+      },
+      {
+        question: "Can you help lower my heating costs in Mariatown?",
+        answer:
+          "Yes, we can assess your current system and recommend efficiency improvements. Options include high-efficiency furnace upgrades, heat pumps, smart thermostats, and proper maintenance.",
+      },
+    ],
+  },
+};
 
 export function getLocationBySlug(slug: string): LocationData | undefined {
   return locations[slug];
 }
 
+export function getSecondaryLocationBySlug(
+  slug: string
+): SecondaryLocationData | undefined {
+  return secondaryLocations[slug];
+}
+
 export function getAllLocations(): LocationData[] {
   return Object.values(locations);
+}
+
+export function getAllSecondaryLocations(): SecondaryLocationData[] {
+  return Object.values(secondaryLocations);
 }
 
 export function getLocationsByRegion(
@@ -352,6 +1195,20 @@ export function getLocationsByRegion(
   return Object.values(locations).filter((loc) => loc.region === region);
 }
 
+export function getSecondaryLocationsByRegion(
+  region: "North Dundas" | "South Dundas"
+): SecondaryLocationData[] {
+  return Object.values(secondaryLocations).filter((loc) => loc.region === region);
+}
+
 export function getPriorityLocationSlugs(): string[] {
   return Object.keys(locations);
+}
+
+export function getSecondaryLocationSlugs(): string[] {
+  return Object.keys(secondaryLocations);
+}
+
+export function getAllLocationSlugs(): string[] {
+  return [...Object.keys(locations), ...Object.keys(secondaryLocations)];
 }

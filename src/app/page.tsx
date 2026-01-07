@@ -32,7 +32,7 @@ const featuredServices = [
     title: "AC Installation",
     description:
       "Professional air conditioning installation with energy-efficient systems for optimal cooling.",
-    href: "/services/air-conditioning-installation",
+    href: "/services/ac-installation",
     icon: "Snowflake",
     category: "cooling" as const,
   },
@@ -56,7 +56,7 @@ const featuredServices = [
     title: "Maintenance Plans",
     description:
       "Keep your HVAC system running efficiently with our preventive maintenance programs.",
-    href: "/services/hvac-maintenance-plans",
+    href: "/services/maintenance-plans",
     icon: "Wrench",
     category: "other" as const,
   },
@@ -100,12 +100,29 @@ const testimonials = [
 
 // Service areas for the map section
 const serviceAreasList = [
+  // North Dundas - Primary
   { name: "Winchester", region: "North Dundas" },
   { name: "Chesterville", region: "North Dundas" },
+  { name: "Mountain", region: "North Dundas" },
+  { name: "South Mountain", region: "North Dundas" },
+  // North Dundas - Secondary
+  { name: "Inkerman", region: "North Dundas" },
+  { name: "Hallville", region: "North Dundas" },
+  { name: "Morewood", region: "North Dundas" },
+  { name: "Marionville", region: "North Dundas" },
+  { name: "Finch", region: "North Dundas" },
+  { name: "Crysler", region: "North Dundas" },
+  { name: "Berwick", region: "North Dundas" },
+  // South Dundas - Primary
   { name: "Morrisburg", region: "South Dundas" },
   { name: "Iroquois", region: "South Dundas" },
-  { name: "South Mountain", region: "North Dundas" },
   { name: "Williamsburg", region: "South Dundas" },
+  { name: "Brinston", region: "South Dundas" },
+  // South Dundas - Secondary
+  { name: "Riverside Heights", region: "South Dundas" },
+  { name: "Dixon Corners", region: "South Dundas" },
+  { name: "Cardinal", region: "South Dundas" },
+  { name: "Mariatown", region: "South Dundas" },
 ];
 
 export default function HomePage() {
