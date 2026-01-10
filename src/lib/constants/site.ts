@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: "Alpine Air",
   description:
     "Trusted HVAC contractor serving the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario. Expert furnace repair, AC installation, and heating services.",
-  url: "https://alpineair.ca",
+  url: "https://alpineairhvac.ca",
   phone: "(613) 363-9011",
   emergencyPhone: "(613) 363-9011",
   email: "Alpineairhvacservices@gmail.com",
