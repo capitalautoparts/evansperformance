@@ -45,23 +45,21 @@ export async function POST(request: NextRequest) {
       });
     }
 
+    // Build FormData for Web3Forms (more reliable than JSON)
+    const formData = new FormData();
+    formData.append("access_key", web3formsKey);
+    formData.append("subject", `New Quote Request: ${service} - Alpine Air HVAC`);
+    formData.append("from_name", "Alpine Air Website");
+    formData.append("name", name);
+    formData.append("email", email);
+    formData.append("phone", phone);
+    formData.append("service", service);
+    formData.append("location", location || "Not specified");
+    formData.append("message", message);
+
     const web3formsResponse = await fetch("https://api.web3forms.com/submit", {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
-      body: JSON.stringify({
-        access_key: web3formsKey,
-        subject: `New Quote Request: ${service} - Alpine Air HVAC`,
-        from_name: "Alpine Air Website",
-        name,
-        email,
-        phone,
-        service,
-        location: location || "Not specified",
-        message,
-      }),
+      body: formData,
     });
 
     const web3formsData = await web3formsResponse.json();
