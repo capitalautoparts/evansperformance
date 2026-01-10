@@ -11,29 +11,40 @@ import {
 } from "@/data/locations";
 
 export const metadata: Metadata = {
-  title: "Service Areas | HVAC in North & South Dundas | Alpine Air",
+  title: "Service Areas | HVAC in Stormont, Dundas & Glengarry | Alpine Air",
   description:
-    "Alpine Air serves North Dundas and South Dundas, Ontario with professional HVAC services. Find heating and cooling services in Winchester, Morrisburg, Chesterville, Iroquois and surrounding areas.",
+    "Alpine Air serves the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario with professional HVAC services. Find heating and cooling services in Winchester, Morrisburg, Alexandria, Long Sault, Lancaster and surrounding areas.",
 };
 
 export default function ServiceAreasPage() {
+  // Dundas
   const northDundasPrimary = getLocationsByRegion("North Dundas");
   const southDundasPrimary = getLocationsByRegion("South Dundas");
   const northDundasSecondary = getSecondaryLocationsByRegion("North Dundas");
   const southDundasSecondary = getSecondaryLocationsByRegion("South Dundas");
+  // Stormont
+  const northStormontPrimary = getLocationsByRegion("North Stormont");
+  const southStormontPrimary = getLocationsByRegion("South Stormont");
+  const northStormontSecondary = getSecondaryLocationsByRegion("North Stormont");
+  const southStormontSecondary = getSecondaryLocationsByRegion("South Stormont");
+  // Glengarry
+  const northGlengarryPrimary = getLocationsByRegion("North Glengarry");
+  const southGlengarryPrimary = getLocationsByRegion("South Glengarry");
+  const northGlengarrySecondary = getSecondaryLocationsByRegion("North Glengarry");
+  const southGlengarrySecondary = getSecondaryLocationsByRegion("South Glengarry");
 
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-alpine-green-800 to-alpine-green-900 text-white py-16 md:py-20">
+      <section className="bg-gradient-to-br from-alpine-navy-800 to-alpine-navy-950 text-white py-16 md:py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              HVAC Service Areas in Dundas County
+              HVAC Service Areas in Stormont, Dundas & Glengarry
             </h1>
-            <p className="text-xl text-alpine-green-100 leading-relaxed mb-8">
+            <p className="text-xl text-alpine-navy-100 leading-relaxed mb-8">
               Alpine Air Heating and Cooling proudly serves homeowners and
-              businesses throughout North Dundas and South Dundas, Ontario. Our
+              businesses throughout the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario. Our
               local team provides fast, reliable HVAC services to communities
               across the region.
             </p>
@@ -66,13 +77,13 @@ export default function ServiceAreasPage() {
             </h2>
             <p className="text-lg text-gray-600 mb-6">
               As a locally-owned HVAC company, Alpine Air understands the unique
-              heating and cooling needs of Dundas County homes. From heritage
+              heating and cooling needs of SD&G homes. From heritage
               properties in village centres to rural farmhouses, we have the
               expertise to keep every home comfortable year-round.
             </p>
             <div className="space-y-4 mb-8">
               <div className="flex items-start gap-3">
-                <CheckCircle className="w-6 h-6 text-alpine-green-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle className="w-6 h-6 text-alpine-navy-600 flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-semibold text-gray-900">
                     Fast Local Response
@@ -83,7 +94,7 @@ export default function ServiceAreasPage() {
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <CheckCircle className="w-6 h-6 text-alpine-green-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle className="w-6 h-6 text-alpine-navy-600 flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-semibold text-gray-900">
                     Knowledge of Local Homes
@@ -95,7 +106,7 @@ export default function ServiceAreasPage() {
                 </div>
               </div>
               <div className="flex items-start gap-3">
-                <CheckCircle className="w-6 h-6 text-alpine-green-600 flex-shrink-0 mt-0.5" />
+                <CheckCircle className="w-6 h-6 text-alpine-navy-600 flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-semibold text-gray-900">
                     Community Reputation
@@ -106,16 +117,16 @@ export default function ServiceAreasPage() {
                 </div>
               </div>
             </div>
-            <div className="bg-alpine-green-50 rounded-xl p-6">
-              <h3 className="font-bold text-alpine-green-800 mb-2">
+            <div className="bg-alpine-navy-50 rounded-xl p-6">
+              <h3 className="font-bold text-alpine-navy-800 mb-2">
                 Need Service Today?
               </h3>
               <p className="text-gray-700 mb-4">
-                Call us for fast, reliable HVAC service anywhere in Dundas County.
+                Call us for fast, reliable HVAC service anywhere in SD&G.
               </p>
               <a
                 href={`tel:${siteConfig.phone}`}
-                className="inline-flex items-center gap-2 text-alpine-green-700 font-semibold text-lg hover:text-alpine-green-800"
+                className="inline-flex items-center gap-2 text-alpine-navy-900 font-semibold text-lg hover:text-alpine-navy-800"
               >
                 <Phone className="w-5 h-5" />
                 {siteConfig.phone}
@@ -149,16 +160,16 @@ export default function ServiceAreasPage() {
             <Link key={location.slug} href={`/service-areas/${location.slug}`}>
               <Card
                 variant="elevated"
-                className="h-full hover:border-alpine-green-500 transition-colors group"
+                className="h-full hover:border-alpine-navy-500 transition-colors group"
               >
                 <CardContent className="p-6">
                   <div className="flex items-start justify-between mb-4">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-alpine-green-100 rounded-lg flex items-center justify-center">
-                        <MapPin className="w-5 h-5 text-alpine-green-600" />
+                      <div className="w-10 h-10 bg-alpine-navy-100 rounded-lg flex items-center justify-center">
+                        <MapPin className="w-5 h-5 text-alpine-navy-600" />
                       </div>
                       <div>
-                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-alpine-green-700">
+                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-alpine-navy-900">
                           {location.name}
                         </h3>
                         <p className="text-sm text-gray-500">
@@ -166,7 +177,7 @@ export default function ServiceAreasPage() {
                         </p>
                       </div>
                     </div>
-                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-green-600" />
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
                   </div>
                   <p className="text-gray-600 text-sm line-clamp-2">
                     {location.metaDescription}
@@ -188,7 +199,7 @@ export default function ServiceAreasPage() {
                 <Link
                   key={location.slug}
                   href={`/service-areas/${location.slug}`}
-                  className="px-4 py-2 bg-white rounded-full text-gray-700 border border-gray-200 hover:border-alpine-green-500 hover:text-alpine-green-700 transition-colors"
+                  className="px-4 py-2 bg-white rounded-full text-gray-700 border border-gray-200 hover:border-alpine-navy-500 hover:text-alpine-navy-900 transition-colors"
                 >
                   {location.name}
                 </Link>
@@ -213,16 +224,16 @@ export default function ServiceAreasPage() {
             <Link key={location.slug} href={`/service-areas/${location.slug}`}>
               <Card
                 variant="elevated"
-                className="h-full hover:border-alpine-green-500 transition-colors group"
+                className="h-full hover:border-alpine-navy-500 transition-colors group"
               >
                 <CardContent className="p-6">
                   <div className="flex items-start justify-between mb-4">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 bg-alpine-green-100 rounded-lg flex items-center justify-center">
-                        <MapPin className="w-5 h-5 text-alpine-green-600" />
+                      <div className="w-10 h-10 bg-alpine-navy-100 rounded-lg flex items-center justify-center">
+                        <MapPin className="w-5 h-5 text-alpine-navy-600" />
                       </div>
                       <div>
-                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-alpine-green-700">
+                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-alpine-navy-900">
                           {location.name}
                         </h3>
                         <p className="text-sm text-gray-500">
@@ -230,7 +241,7 @@ export default function ServiceAreasPage() {
                         </p>
                       </div>
                     </div>
-                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-green-600" />
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
                   </div>
                   <p className="text-gray-600 text-sm line-clamp-2">
                     {location.metaDescription}
@@ -252,7 +263,263 @@ export default function ServiceAreasPage() {
                 <Link
                   key={location.slug}
                   href={`/service-areas/${location.slug}`}
-                  className="px-4 py-2 bg-gray-50 rounded-full text-gray-700 border border-gray-200 hover:border-alpine-green-500 hover:text-alpine-green-700 transition-colors"
+                  className="px-4 py-2 bg-gray-50 rounded-full text-gray-700 border border-gray-200 hover:border-alpine-navy-500 hover:text-alpine-navy-900 transition-colors"
+                >
+                  {location.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+      </Section>
+
+      {/* North Stormont */}
+      <Section background="muted" padding="lg">
+        <h2 className="text-3xl font-bold text-gray-900 mb-2">
+          North Stormont Communities
+        </h2>
+        <p className="text-gray-600 mb-8">
+          Serving Finch, Avonmore, Moose Creek and surrounding North Stormont areas
+        </p>
+
+        {/* Primary Locations with Full Content */}
+        <div className="grid md:grid-cols-2 gap-6 mb-8">
+          {northStormontPrimary.map((location) => (
+            <Link key={location.slug} href={`/service-areas/${location.slug}`}>
+              <Card
+                variant="elevated"
+                className="h-full hover:border-alpine-navy-500 transition-colors group"
+              >
+                <CardContent className="p-6">
+                  <div className="flex items-start justify-between mb-4">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 bg-alpine-navy-100 rounded-lg flex items-center justify-center">
+                        <MapPin className="w-5 h-5 text-alpine-navy-600" />
+                      </div>
+                      <div>
+                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-alpine-navy-900">
+                          {location.name}
+                        </h3>
+                        <p className="text-sm text-gray-500">
+                          {location.region}
+                        </p>
+                      </div>
+                    </div>
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
+                  </div>
+                  <p className="text-gray-600 text-sm line-clamp-2">
+                    {location.metaDescription}
+                  </p>
+                </CardContent>
+              </Card>
+            </Link>
+          ))}
+        </div>
+
+        {/* Secondary Communities */}
+        {northStormontSecondary.length > 0 && (
+          <div>
+            <h3 className="font-semibold text-gray-900 mb-4">
+              Also serving these North Stormont communities:
+            </h3>
+            <div className="flex flex-wrap gap-3">
+              {northStormontSecondary.map((location) => (
+                <Link
+                  key={location.slug}
+                  href={`/service-areas/${location.slug}`}
+                  className="px-4 py-2 bg-white rounded-full text-gray-700 border border-gray-200 hover:border-alpine-navy-500 hover:text-alpine-navy-900 transition-colors"
+                >
+                  {location.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+      </Section>
+
+      {/* South Stormont */}
+      <Section background="white" padding="lg">
+        <h2 className="text-3xl font-bold text-gray-900 mb-2">
+          South Stormont Communities
+        </h2>
+        <p className="text-gray-600 mb-8">
+          Serving Long Sault, Ingleside, and surrounding South Stormont areas
+        </p>
+
+        {/* Primary Locations with Full Content */}
+        <div className="grid md:grid-cols-2 gap-6 mb-8">
+          {southStormontPrimary.map((location) => (
+            <Link key={location.slug} href={`/service-areas/${location.slug}`}>
+              <Card
+                variant="elevated"
+                className="h-full hover:border-alpine-navy-500 transition-colors group"
+              >
+                <CardContent className="p-6">
+                  <div className="flex items-start justify-between mb-4">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 bg-alpine-navy-100 rounded-lg flex items-center justify-center">
+                        <MapPin className="w-5 h-5 text-alpine-navy-600" />
+                      </div>
+                      <div>
+                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-alpine-navy-900">
+                          {location.name}
+                        </h3>
+                        <p className="text-sm text-gray-500">
+                          {location.region}
+                        </p>
+                      </div>
+                    </div>
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
+                  </div>
+                  <p className="text-gray-600 text-sm line-clamp-2">
+                    {location.metaDescription}
+                  </p>
+                </CardContent>
+              </Card>
+            </Link>
+          ))}
+        </div>
+
+        {/* Secondary Communities */}
+        {southStormontSecondary.length > 0 && (
+          <div>
+            <h3 className="font-semibold text-gray-900 mb-4">
+              Also serving these South Stormont communities:
+            </h3>
+            <div className="flex flex-wrap gap-3">
+              {southStormontSecondary.map((location) => (
+                <Link
+                  key={location.slug}
+                  href={`/service-areas/${location.slug}`}
+                  className="px-4 py-2 bg-gray-50 rounded-full text-gray-700 border border-gray-200 hover:border-alpine-navy-500 hover:text-alpine-navy-900 transition-colors"
+                >
+                  {location.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+      </Section>
+
+      {/* North Glengarry */}
+      <Section background="muted" padding="lg">
+        <h2 className="text-3xl font-bold text-gray-900 mb-2">
+          North Glengarry Communities
+        </h2>
+        <p className="text-gray-600 mb-8">
+          Serving Alexandria, Maxville, and surrounding North Glengarry areas
+        </p>
+
+        {/* Primary Locations with Full Content */}
+        <div className="grid md:grid-cols-2 gap-6 mb-8">
+          {northGlengarryPrimary.map((location) => (
+            <Link key={location.slug} href={`/service-areas/${location.slug}`}>
+              <Card
+                variant="elevated"
+                className="h-full hover:border-alpine-navy-500 transition-colors group"
+              >
+                <CardContent className="p-6">
+                  <div className="flex items-start justify-between mb-4">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 bg-alpine-navy-100 rounded-lg flex items-center justify-center">
+                        <MapPin className="w-5 h-5 text-alpine-navy-600" />
+                      </div>
+                      <div>
+                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-alpine-navy-900">
+                          {location.name}
+                        </h3>
+                        <p className="text-sm text-gray-500">
+                          {location.region}
+                        </p>
+                      </div>
+                    </div>
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
+                  </div>
+                  <p className="text-gray-600 text-sm line-clamp-2">
+                    {location.metaDescription}
+                  </p>
+                </CardContent>
+              </Card>
+            </Link>
+          ))}
+        </div>
+
+        {/* Secondary Communities */}
+        {northGlengarrySecondary.length > 0 && (
+          <div>
+            <h3 className="font-semibold text-gray-900 mb-4">
+              Also serving these North Glengarry communities:
+            </h3>
+            <div className="flex flex-wrap gap-3">
+              {northGlengarrySecondary.map((location) => (
+                <Link
+                  key={location.slug}
+                  href={`/service-areas/${location.slug}`}
+                  className="px-4 py-2 bg-white rounded-full text-gray-700 border border-gray-200 hover:border-alpine-navy-500 hover:text-alpine-navy-900 transition-colors"
+                >
+                  {location.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+      </Section>
+
+      {/* South Glengarry */}
+      <Section background="white" padding="lg">
+        <h2 className="text-3xl font-bold text-gray-900 mb-2">
+          South Glengarry Communities
+        </h2>
+        <p className="text-gray-600 mb-8">
+          Serving Lancaster, Williamstown, and surrounding South Glengarry areas
+        </p>
+
+        {/* Primary Locations with Full Content */}
+        <div className="grid md:grid-cols-2 gap-6 mb-8">
+          {southGlengarryPrimary.map((location) => (
+            <Link key={location.slug} href={`/service-areas/${location.slug}`}>
+              <Card
+                variant="elevated"
+                className="h-full hover:border-alpine-navy-500 transition-colors group"
+              >
+                <CardContent className="p-6">
+                  <div className="flex items-start justify-between mb-4">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 bg-alpine-navy-100 rounded-lg flex items-center justify-center">
+                        <MapPin className="w-5 h-5 text-alpine-navy-600" />
+                      </div>
+                      <div>
+                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-alpine-navy-900">
+                          {location.name}
+                        </h3>
+                        <p className="text-sm text-gray-500">
+                          {location.region}
+                        </p>
+                      </div>
+                    </div>
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
+                  </div>
+                  <p className="text-gray-600 text-sm line-clamp-2">
+                    {location.metaDescription}
+                  </p>
+                </CardContent>
+              </Card>
+            </Link>
+          ))}
+        </div>
+
+        {/* Secondary Communities */}
+        {southGlengarrySecondary.length > 0 && (
+          <div>
+            <h3 className="font-semibold text-gray-900 mb-4">
+              Also serving these South Glengarry communities:
+            </h3>
+            <div className="flex flex-wrap gap-3">
+              {southGlengarrySecondary.map((location) => (
+                <Link
+                  key={location.slug}
+                  href={`/service-areas/${location.slug}`}
+                  className="px-4 py-2 bg-gray-50 rounded-full text-gray-700 border border-gray-200 hover:border-alpine-navy-500 hover:text-alpine-navy-900 transition-colors"
                 >
                   {location.name}
                 </Link>
@@ -268,7 +535,7 @@ export default function ServiceAreasPage() {
           <h2 className="text-3xl font-bold text-white mb-4">
             Don&apos;t See Your Area?
           </h2>
-          <p className="text-xl text-alpine-green-100 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl text-alpine-navy-100 mb-8 max-w-2xl mx-auto">
             We may still be able to help! Contact us to see if we service your
             location. We regularly travel throughout Eastern Ontario for our
             customers.

@@ -15,10 +15,10 @@ export default function TermsOfServicePage() {
   return (
     <>
       {/* Header */}
-      <section className="bg-gradient-to-br from-alpine-green-800 to-alpine-green-900 text-white py-12">
+      <section className="bg-gradient-to-br from-alpine-navy-800 to-alpine-navy-950 text-white py-12">
         <div className="container mx-auto px-4">
           <h1 className="text-4xl font-bold mb-4">Terms of Service</h1>
-          <p className="text-alpine-green-200">Last updated: {lastUpdated}</p>
+          <p className="text-alpine-navy-200">Last updated: {lastUpdated}</p>
         </div>
       </section>
 
@@ -217,7 +217,7 @@ export default function TermsOfServicePage() {
             <p className="text-gray-600 mb-4">Ready to schedule service?</p>
             <Link
               href="/contact"
-              className="text-alpine-green-700 font-semibold hover:underline"
+              className="text-alpine-navy-900 font-semibold hover:underline"
             >
               Contact us to get started →
             </Link>

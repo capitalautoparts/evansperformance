@@ -55,7 +55,7 @@ export function FAQSection({
                 </h3>
                 <ChevronDown
                   className={cn(
-                    "w-5 h-5 text-alpine-green-700 flex-shrink-0 transition-transform duration-200",
+                    "w-5 h-5 text-alpine-navy-900 flex-shrink-0 transition-transform duration-200",
                     openIndex === index && "rotate-180"
                   )}
                 />

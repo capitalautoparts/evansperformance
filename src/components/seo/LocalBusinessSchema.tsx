@@ -49,7 +49,7 @@ export function LocalBusinessSchema({
     areaServed: [
       {
         "@type": "AdministrativeArea",
-        name: "North Dundas",
+        name: "United Counties of Stormont, Dundas and Glengarry",
         containedInPlace: {
           "@type": "AdministrativeArea",
           name: "Ontario",
@@ -61,14 +61,58 @@ export function LocalBusinessSchema({
       },
       {
         "@type": "AdministrativeArea",
+        name: "North Dundas",
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: "Ontario",
+        },
+      },
+      {
+        "@type": "AdministrativeArea",
         name: "South Dundas",
         containedInPlace: {
           "@type": "AdministrativeArea",
           name: "Ontario",
-          containedInPlace: {
-            "@type": "Country",
-            name: "Canada",
-          },
+        },
+      },
+      {
+        "@type": "AdministrativeArea",
+        name: "North Stormont",
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: "Ontario",
+        },
+      },
+      {
+        "@type": "AdministrativeArea",
+        name: "South Stormont",
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: "Ontario",
+        },
+      },
+      {
+        "@type": "AdministrativeArea",
+        name: "North Glengarry",
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: "Ontario",
+        },
+      },
+      {
+        "@type": "AdministrativeArea",
+        name: "South Glengarry",
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: "Ontario",
+        },
+      },
+      {
+        "@type": "AdministrativeArea",
+        name: "Russell Township",
+        containedInPlace: {
+          "@type": "AdministrativeArea",
+          name: "Ontario",
         },
       },
     ],

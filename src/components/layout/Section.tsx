@@ -36,8 +36,8 @@ const Section = forwardRef<HTMLElement, SectionProps>(
           {
             "bg-white": background === "white",
             "bg-gray-50": background === "muted",
-            "bg-alpine-green-700 text-white": background === "primary",
-            "bg-alpine-cream-100": background === "cream",
+            "bg-alpine-navy-900 text-white": background === "primary",
+            "bg-alpine-navy-50": background === "cream",
           },
           // Padding
           {

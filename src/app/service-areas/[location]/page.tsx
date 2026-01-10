@@ -112,10 +112,10 @@ export default async function LocationPage({
       <BreadcrumbSchema items={breadcrumbs} />
 
       {/* Hero Section with H1 */}
-      <section className="bg-gradient-to-br from-alpine-green-800 to-alpine-green-900 text-white py-16 md:py-20">
+      <section className="bg-gradient-to-br from-alpine-navy-800 to-alpine-navy-950 text-white py-16 md:py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
-            <nav className="text-alpine-green-200 text-sm mb-4">
+            <nav className="text-alpine-navy-200 text-sm mb-4">
               <Link href="/" className="hover:text-white">
                 Home
               </Link>
@@ -126,14 +126,14 @@ export default async function LocationPage({
               <span className="mx-2">/</span>
               <span className="text-white">{location.name}</span>
             </nav>
-            <div className="flex items-center gap-2 text-alpine-green-200 mb-4">
+            <div className="flex items-center gap-2 text-alpine-navy-200 mb-4">
               <MapPin className="w-5 h-5" />
               <span>{location.region}, Ontario</span>
             </div>
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               {location.h1}
             </h1>
-            <p className="text-xl text-alpine-green-100 leading-relaxed">
+            <p className="text-xl text-alpine-navy-100 leading-relaxed">
               {location.intro}
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
@@ -193,7 +193,7 @@ export default async function LocationPage({
                 <ul className="space-y-3">
                   {location.services.map((service, index) => (
                     <li key={index} className="flex items-start gap-3">
-                      <CheckCircle className="w-5 h-5 text-alpine-green-600 flex-shrink-0 mt-0.5" />
+                      <CheckCircle className="w-5 h-5 text-alpine-navy-600 flex-shrink-0 mt-0.5" />
                       <span className="text-gray-700">{service}</span>
                     </li>
                   ))}
@@ -211,8 +211,8 @@ export default async function LocationPage({
                   {location.whyChooseUs.map((reason, index) => (
                     <div key={index} className="flex gap-4">
                       <div className="flex-shrink-0">
-                        <div className="w-10 h-10 rounded-full bg-alpine-green-100 flex items-center justify-center">
-                          <CheckCircle className="w-5 h-5 text-alpine-green-700" />
+                        <div className="w-10 h-10 rounded-full bg-alpine-navy-100 flex items-center justify-center">
+                          <CheckCircle className="w-5 h-5 text-alpine-navy-900" />
                         </div>
                       </div>
                       <div>
@@ -252,7 +252,7 @@ export default async function LocationPage({
                       <li key={service.slug}>
                         <Link
                           href={`/services/${service.slug}`}
-                          className="flex items-center gap-2 text-gray-700 hover:text-alpine-green-700"
+                          className="flex items-center gap-2 text-gray-700 hover:text-alpine-navy-900"
                         >
                           <ArrowRight className="w-4 h-4 flex-shrink-0" />
                           {service.title}
@@ -275,7 +275,7 @@ export default async function LocationPage({
                       <li key={service.slug}>
                         <Link
                           href={`/services/${service.slug}`}
-                          className="flex items-center gap-2 text-gray-700 hover:text-alpine-green-700"
+                          className="flex items-center gap-2 text-gray-700 hover:text-alpine-navy-900"
                         >
                           <ArrowRight className="w-4 h-4 flex-shrink-0" />
                           {service.title}
@@ -289,7 +289,7 @@ export default async function LocationPage({
               <div className="mt-6 text-center">
                 <Link
                   href="/services"
-                  className="inline-flex items-center gap-2 text-alpine-green-700 font-semibold hover:underline"
+                  className="inline-flex items-center gap-2 text-alpine-navy-900 font-semibold hover:underline"
                 >
                   View All Services
                   <ArrowRight className="w-4 h-4" />
@@ -322,7 +322,7 @@ export default async function LocationPage({
 
             {/* Link to nearest primary location - for secondary locations */}
             {!isPrimary && nearestPrimary && (
-              <div className="bg-alpine-green-50 rounded-xl p-6">
+              <div className="bg-alpine-navy-50 rounded-xl p-6">
                 <h2 className="text-2xl font-bold text-gray-900 mb-4">
                   Nearby Service Hub
                 </h2>
@@ -332,7 +332,7 @@ export default async function LocationPage({
                 </p>
                 <Link
                   href={`/service-areas/${nearestPrimary.slug}`}
-                  className="inline-flex items-center gap-2 text-alpine-green-700 font-semibold hover:underline"
+                  className="inline-flex items-center gap-2 text-alpine-navy-900 font-semibold hover:underline"
                 >
                   <MapPin className="w-4 h-4" />
                   View {nearestPrimary.name} Services
@@ -358,11 +358,11 @@ export default async function LocationPage({
                   <Link
                     key={loc.slug}
                     href={`/service-areas/${loc.slug}`}
-                    className="group flex items-center gap-3 p-4 border border-gray-200 rounded-lg hover:border-alpine-green-500 hover:bg-alpine-green-50 transition-colors"
+                    className="group flex items-center gap-3 p-4 border border-gray-200 rounded-lg hover:border-alpine-navy-500 hover:bg-alpine-navy-50 transition-colors"
                   >
-                    <MapPin className="w-5 h-5 text-alpine-green-600" />
+                    <MapPin className="w-5 h-5 text-alpine-navy-600" />
                     <div>
-                      <span className="font-semibold text-gray-900 group-hover:text-alpine-green-700">
+                      <span className="font-semibold text-gray-900 group-hover:text-alpine-navy-900">
                         {loc.name}
                       </span>
                       <p className="text-sm text-gray-500">{loc.region}</p>
@@ -373,7 +373,7 @@ export default async function LocationPage({
               <div className="mt-4 text-center">
                 <Link
                   href="/service-areas"
-                  className="inline-flex items-center gap-2 text-alpine-green-700 font-semibold hover:underline"
+                  className="inline-flex items-center gap-2 text-alpine-navy-900 font-semibold hover:underline"
                 >
                   View All Service Areas
                   <ArrowRight className="w-4 h-4" />
@@ -402,7 +402,7 @@ export default async function LocationPage({
                 </h3>
                 <a
                   href={`tel:${siteConfig.phone}`}
-                  className="flex items-center gap-3 text-alpine-green-700 font-semibold text-lg hover:text-alpine-green-800"
+                  className="flex items-center gap-3 text-alpine-navy-900 font-semibold text-lg hover:text-alpine-navy-800"
                 >
                   <Phone className="w-5 h-5" />
                   {siteConfig.phone}
@@ -417,15 +417,15 @@ export default async function LocationPage({
             <Card variant="bordered">
               <CardContent className="p-6 space-y-4">
                 <div className="flex items-center gap-3">
-                  <Shield className="w-5 h-5 text-alpine-green-600" />
+                  <Shield className="w-5 h-5 text-alpine-navy-600" />
                   <span className="text-gray-700">Licensed & Insured</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Clock className="w-5 h-5 text-alpine-green-600" />
+                  <Clock className="w-5 h-5 text-alpine-navy-600" />
                   <span className="text-gray-700">Fast Local Response</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Award className="w-5 h-5 text-alpine-green-600" />
+                  <Award className="w-5 h-5 text-alpine-navy-600" />
                   <span className="text-gray-700">Satisfaction Guaranteed</span>
                 </div>
               </CardContent>
@@ -435,7 +435,7 @@ export default async function LocationPage({
             <Card variant="bordered">
               <CardContent className="p-6">
                 <div className="flex items-center gap-3 mb-4">
-                  <MapPin className="w-5 h-5 text-alpine-green-600" />
+                  <MapPin className="w-5 h-5 text-alpine-navy-600" />
                   <span className="font-bold text-gray-900">
                     {location.region}
                   </span>
@@ -456,7 +456,7 @@ export default async function LocationPage({
           <h2 className="text-3xl font-bold text-white mb-4">
             Ready for Reliable HVAC Service in {location.name}?
           </h2>
-          <p className="text-alpine-green-100 text-lg mb-8 max-w-2xl mx-auto">
+          <p className="text-alpine-navy-100 text-lg mb-8 max-w-2xl mx-auto">
             Contact Alpine Air today for professional heating and cooling
             services. We're your local HVAC experts in {location.region}.
           </p>

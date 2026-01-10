@@ -2,29 +2,49 @@ import { MetadataRoute } from "next";
 import { getAllLocationSlugs } from "@/data/locations";
 import { getAllLocationServiceCombinations } from "@/data/location-services";
 
+// Tier 1 locations (population centers) get higher priority
+const tier1Locations = [
+  "winchester",
+  "morrisburg",
+  "alexandria",
+  "long-sault",
+  "lancaster",
+  "maxville",
+  "embrun",
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://alpineair.ca";
 
-  // Static pages
-  const staticPages = [
-    "",
-    "/services",
-    "/service-areas",
-    "/about",
-    "/contact",
-    "/testimonials",
-    "/blog",
-    "/privacy",
-    "/terms",
-    "/faq",
-  ].map((route) => ({
-    url: `${baseUrl}${route}`,
+  // Homepage - highest priority
+  const homepage = {
+    url: baseUrl,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
-    priority: route === "" ? 1 : 0.8,
-  }));
+    priority: 1,
+  };
 
-  // Service pages (using correct slugs that match actual routes)
+  // Core pages - high priority, monthly updates
+  const corePages = ["/services", "/service-areas", "/contact", "/testimonials"].map(
+    (route) => ({
+      url: `${baseUrl}${route}`,
+      lastModified: new Date(),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })
+  );
+
+  // Static pages - lower priority, yearly updates
+  const staticPages = ["/about", "/blog", "/privacy", "/terms", "/faq"].map(
+    (route) => ({
+      url: `${baseUrl}${route}`,
+      lastModified: new Date(),
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })
+  );
+
+  // Service pages - high priority for main services
   const servicePages = [
     "furnace-repair",
     "furnace-installation",
@@ -43,30 +63,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/services/${slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
-    priority: 0.7,
+    priority: 0.8,
   }));
 
-  // Location pages - all 19 locations (Tier 1 and Tier 2)
+  // Location pages - tiered priority based on population
   const locationSlugs = getAllLocationSlugs();
   const locationPages = locationSlugs.map((slug) => ({
     url: `${baseUrl}/service-areas/${slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
-    priority: 0.7,
+    priority: tier1Locations.includes(slug) ? 0.8 : 0.7,
   }));
 
-  // Location-specific service pages (24 priority combinations)
+  // Location-specific service pages - tiered priority
   const locationServiceCombinations = getAllLocationServiceCombinations();
   const locationServicePages = locationServiceCombinations.map(
     ({ serviceSlug, locationSlug }) => ({
       url: `${baseUrl}/services/${serviceSlug}/${locationSlug}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
-      priority: 0.6,
+      priority: tier1Locations.includes(locationSlug) ? 0.7 : 0.6,
     })
   );
 
   return [
+    homepage,
+    ...corePages,
     ...staticPages,
     ...servicePages,
     ...locationPages,

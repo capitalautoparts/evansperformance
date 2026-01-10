@@ -35,15 +35,15 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
           "inline-flex items-center justify-center font-semibold rounded-lg transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed",
           // Variants
           {
-            "bg-alpine-green-700 text-white hover:bg-alpine-green-800 focus-visible:ring-alpine-green-500":
+            "bg-alpine-blue-500 text-white hover:bg-alpine-blue-600 focus-visible:ring-alpine-blue-400":
               variant === "primary",
-            "bg-alpine-cream-300 text-alpine-green-800 hover:bg-alpine-cream-400 focus-visible:ring-alpine-cream-400":
+            "bg-alpine-navy-100 text-alpine-navy-900 hover:bg-alpine-navy-200 focus-visible:ring-alpine-navy-400":
               variant === "secondary",
-            "border-2 border-alpine-green-700 text-alpine-green-700 hover:bg-alpine-green-50 focus-visible:ring-alpine-green-500":
+            "border-2 border-alpine-navy-900 text-alpine-navy-900 hover:bg-alpine-navy-50 focus-visible:ring-alpine-navy-500":
               variant === "outline",
-            "text-alpine-green-700 hover:bg-alpine-green-50 focus-visible:ring-alpine-green-500":
+            "text-alpine-navy-900 hover:bg-alpine-navy-50 focus-visible:ring-alpine-navy-500":
               variant === "ghost",
-            "bg-orange-500 text-white hover:bg-orange-600 focus-visible:ring-orange-400 shadow-lg hover:shadow-xl":
+            "bg-alpine-blue-500 text-white hover:bg-alpine-blue-600 focus-visible:ring-alpine-blue-400 shadow-lg hover:shadow-xl":
               variant === "cta",
           },
           // Sizes

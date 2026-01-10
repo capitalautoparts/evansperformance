@@ -3,10 +3,19 @@ export interface LocationFAQ {
   answer: string;
 }
 
+export type Region =
+  | "North Dundas"
+  | "South Dundas"
+  | "North Stormont"
+  | "South Stormont"
+  | "North Glengarry"
+  | "South Glengarry"
+  | "Russell";
+
 export interface LocationData {
   slug: string;
   name: string;
-  region: "North Dundas" | "South Dundas";
+  region: Region;
   metaTitle: string;
   metaDescription: string;
   h1: string;
@@ -619,7 +628,7 @@ export const locations: Record<string, LocationData> = {
 export interface SecondaryLocationData {
   slug: string;
   name: string;
-  region: "North Dundas" | "South Dundas";
+  region: Region;
   nearestPrimary: string;
   metaTitle: string;
   metaDescription: string;
@@ -830,7 +839,7 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
   finch: {
     slug: "finch",
     name: "Finch",
-    region: "North Dundas",
+    region: "North Stormont",
     nearestPrimary: "chesterville",
     metaTitle: "HVAC Services in Finch, Ontario | Alpine Air",
     metaDescription:
@@ -879,7 +888,7 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
   crysler: {
     slug: "crysler",
     name: "Crysler",
-    region: "North Dundas",
+    region: "North Stormont",
     nearestPrimary: "chesterville",
     metaTitle: "HVAC Services in Crysler, Ontario | Alpine Air",
     metaDescription:
@@ -928,7 +937,7 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
   berwick: {
     slug: "berwick",
     name: "Berwick",
-    region: "North Dundas",
+    region: "North Stormont",
     nearestPrimary: "chesterville",
     metaTitle: "HVAC Services in Berwick, Ontario | Alpine Air",
     metaDescription:
@@ -1169,6 +1178,716 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
       },
     ],
   },
+
+  // North Stormont Communities
+  avonmore: {
+    slug: "avonmore",
+    name: "Avonmore",
+    region: "North Stormont",
+    nearestPrimary: "finch",
+    metaTitle: "HVAC Services in Avonmore, Ontario | Alpine Air",
+    metaDescription:
+      "Avonmore HVAC services from local professionals. Furnace repair, AC installation & heat pumps for North Stormont homes. Fast response, fair pricing.",
+    h1: "HVAC Services in Avonmore, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Avonmore with professional heating and cooling services. Located in North Stormont Township, this community deserves reliable HVAC service from technicians who know the area. We provide furnace repair, air conditioning installation, heat pump systems, and regular maintenance.",
+    localDescription:
+      "Avonmore is a village in North Stormont Township within the United Counties of Stormont, Dundas and Glengarry. Known for its agricultural heritage and the annual Avonmore Fair, this community features a mix of village homes and surrounding rural properties.",
+    services: [
+      "Emergency furnace repair with same-day service",
+      "Central and ductless air conditioning",
+      "Heat pump installation and service",
+      "Oil and propane system specialists",
+      "Preventive maintenance programs",
+    ],
+    faqs: [
+      {
+        question: "Do you provide service to Avonmore?",
+        answer:
+          "Yes, Avonmore is within our SD&G service area. We regularly serve homes throughout North Stormont.",
+      },
+      {
+        question: "How quickly can you respond to emergencies in Avonmore?",
+        answer:
+          "As a local company serving SD&G, we can typically respond faster than contractors from larger cities.",
+      },
+    ],
+  },
+
+  "moose-creek": {
+    slug: "moose-creek",
+    name: "Moose Creek",
+    region: "North Stormont",
+    nearestPrimary: "finch",
+    metaTitle: "HVAC Services in Moose Creek, Ontario | Alpine Air",
+    metaDescription:
+      "Moose Creek heating and cooling experts. Furnace repair, AC installation & heat pumps. Serving North Stormont with fast, reliable HVAC service.",
+    h1: "HVAC Services in Moose Creek, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides reliable HVAC services to Moose Creek and the surrounding North Stormont area. We handle furnace repair, air conditioning installation, heat pump systems, and maintenance for Moose Creek homeowners.",
+    localDescription:
+      "Moose Creek is a village in North Stormont Township, part of the United Counties of Stormont, Dundas and Glengarry. The community features a mix of residential properties and surrounding agricultural land.",
+    services: [
+      "Furnace installation and repair",
+      "Air conditioning systems",
+      "Heat pump solutions",
+      "Boiler service",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Is Moose Creek in your service area?",
+        answer:
+          "Yes, we serve Moose Creek and all of North Stormont Township as part of our SD&G coverage.",
+      },
+      {
+        question: "What heating systems do you work on?",
+        answer:
+          "We service all heating types including gas, propane, oil, and electric systems, plus heat pumps.",
+      },
+    ],
+  },
+
+  monkland: {
+    slug: "monkland",
+    name: "Monkland",
+    region: "North Stormont",
+    nearestPrimary: "finch",
+    metaTitle: "HVAC Services in Monkland, Ontario | Alpine Air",
+    metaDescription:
+      "Monkland HVAC services from local experts. Heating, cooling & heat pump installation for North Stormont homes.",
+    h1: "HVAC Services in Monkland, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Monkland with professional HVAC services. Our technicians provide furnace repair, AC installation, and heat pump systems to this North Stormont community.",
+    localDescription:
+      "Monkland is a small community in North Stormont Township, located along Highway 138. The area features rural properties and agricultural land within the United Counties of SD&G.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Emergency heating service",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service Monkland?",
+        answer:
+          "Yes, Monkland is within our North Stormont service area.",
+      },
+    ],
+  },
+
+  // South Stormont Communities
+  "long-sault": {
+    slug: "long-sault",
+    name: "Long Sault",
+    region: "South Stormont",
+    nearestPrimary: "morrisburg",
+    metaTitle: "HVAC Services in Long Sault, Ontario | Alpine Air",
+    metaDescription:
+      "Long Sault HVAC services: furnace repair, AC installation & heat pumps. Professional heating and cooling for South Stormont. Fast response, fair pricing.",
+    h1: "HVAC Services in Long Sault, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling proudly serves Long Sault with comprehensive heating and cooling services. As a growing community in South Stormont Township, Long Sault homeowners deserve reliable HVAC service from local professionals who understand the area.",
+    localDescription:
+      "Long Sault is a community in South Stormont Township, created during the St. Lawrence Seaway development. This growing community along the St. Lawrence River features modern housing developments and is part of the United Counties of Stormont, Dundas and Glengarry.",
+    services: [
+      "Furnace installation and repair",
+      "Central air conditioning",
+      "Heat pump installation",
+      "Ductless mini-splits",
+      "Maintenance programs",
+    ],
+    faqs: [
+      {
+        question: "Do you provide HVAC service to Long Sault?",
+        answer:
+          "Yes, Long Sault is within our South Stormont service area. We regularly serve this community.",
+      },
+      {
+        question: "What HVAC options work best for Long Sault homes?",
+        answer:
+          "Many Long Sault homes benefit from heat pumps for efficient heating and cooling. We can assess your home and recommend the best solution.",
+      },
+    ],
+  },
+
+  ingleside: {
+    slug: "ingleside",
+    name: "Ingleside",
+    region: "South Stormont",
+    nearestPrimary: "morrisburg",
+    metaTitle: "HVAC Services in Ingleside, Ontario | Alpine Air",
+    metaDescription:
+      "Ingleside heating and cooling services. Furnace repair, AC installation & heat pumps for South Stormont. Local HVAC professionals.",
+    h1: "HVAC Services in Ingleside, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides reliable HVAC services to Ingleside and the South Stormont area. We handle furnace repair, air conditioning installation, heat pump systems, and maintenance for Ingleside homeowners.",
+    localDescription:
+      "Ingleside is a village in South Stormont Township along the St. Lawrence River, part of the United Counties of SD&G. The community features a mix of residential areas and is known for its proximity to the Ingleside Beach.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Emergency heating service",
+      "Preventive maintenance",
+    ],
+    faqs: [
+      {
+        question: "Is Ingleside in your service area?",
+        answer:
+          "Yes, we serve Ingleside and all of South Stormont Township.",
+      },
+      {
+        question: "How fast can you respond to Ingleside service calls?",
+        answer:
+          "As a local SD&G company, we typically respond faster than contractors from Ottawa or Montreal.",
+      },
+    ],
+  },
+
+  "st-andrews-west": {
+    slug: "st-andrews-west",
+    name: "St. Andrews West",
+    region: "South Stormont",
+    nearestPrimary: "morrisburg",
+    metaTitle: "HVAC Services in St. Andrews West, Ontario | Alpine Air",
+    metaDescription:
+      "St. Andrews West HVAC services. Professional heating, cooling & heat pump installation for South Stormont homes.",
+    h1: "HVAC Services in St. Andrews West, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves St. Andrews West with professional heating and cooling services. This historic South Stormont community deserves reliable HVAC service from technicians who know the area.",
+    localDescription:
+      "St. Andrews West is a historic village in South Stormont Township, known for its Scottish heritage and beautiful stone church. The community features older character homes and newer developments within the United Counties of SD&G.",
+    services: [
+      "Furnace installation and repair",
+      "Air conditioning systems",
+      "Heat pump solutions",
+      "Heritage home HVAC specialists",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service St. Andrews West?",
+        answer:
+          "Yes, St. Andrews West is within our South Stormont service area.",
+      },
+      {
+        question: "Can you work on older homes in St. Andrews West?",
+        answer:
+          "Yes, we have experience with heritage and older homes, understanding their unique HVAC requirements.",
+      },
+    ],
+  },
+
+  newington: {
+    slug: "newington",
+    name: "Newington",
+    region: "South Stormont",
+    nearestPrimary: "morrisburg",
+    metaTitle: "HVAC Services in Newington, Ontario | Alpine Air",
+    metaDescription:
+      "Newington heating and cooling services. Furnace repair, AC installation for South Stormont homes.",
+    h1: "HVAC Services in Newington, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides HVAC services to Newington and the surrounding South Stormont area.",
+    localDescription:
+      "Newington is a village in South Stormont Township, part of the United Counties of Stormont, Dundas and Glengarry.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service Newington?",
+        answer:
+          "Yes, Newington is within our South Stormont service area.",
+      },
+    ],
+  },
+
+  lunenburg: {
+    slug: "lunenburg",
+    name: "Lunenburg",
+    region: "South Stormont",
+    nearestPrimary: "morrisburg",
+    metaTitle: "HVAC Services in Lunenburg, Ontario | Alpine Air",
+    metaDescription:
+      "Lunenburg HVAC services. Heating, cooling & heat pump installation for South Stormont homes.",
+    h1: "HVAC Services in Lunenburg, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Lunenburg with professional heating and cooling services.",
+    localDescription:
+      "Lunenburg is a small community in South Stormont Township within the United Counties of SD&G.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Is Lunenburg in your service area?",
+        answer:
+          "Yes, we serve Lunenburg and surrounding South Stormont communities.",
+      },
+    ],
+  },
+
+  // North Glengarry Communities
+  alexandria: {
+    slug: "alexandria",
+    name: "Alexandria",
+    region: "North Glengarry",
+    nearestPrimary: "winchester",
+    metaTitle: "HVAC Services in Alexandria, Ontario | Alpine Air",
+    metaDescription:
+      "Alexandria HVAC services: furnace repair, AC installation & heat pumps. Professional heating and cooling for North Glengarry. Fast response, quality service.",
+    h1: "HVAC Services in Alexandria, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling proudly serves Alexandria with comprehensive heating and cooling services. As the largest community in North Glengarry Township, Alexandria homeowners deserve reliable HVAC service from professionals who understand the unique needs of Eastern Ontario homes.",
+    localDescription:
+      "Alexandria is the largest community in North Glengarry Township, serving as a commercial hub for the surrounding agricultural region. Known for its French-Canadian heritage and the annual Alexandria Highland Games, the town features a mix of historic downtown buildings, residential neighborhoods, and surrounding rural properties within the United Counties of Stormont, Dundas and Glengarry.",
+    services: [
+      "Furnace installation and repair",
+      "Central air conditioning",
+      "Heat pump installation",
+      "Ductless mini-splits",
+      "Commercial HVAC service",
+      "Maintenance programs",
+    ],
+    faqs: [
+      {
+        question: "Do you provide HVAC service to Alexandria?",
+        answer:
+          "Yes, Alexandria is a key community in our SD&G service area. We serve residential and commercial customers throughout North Glengarry.",
+      },
+      {
+        question: "Can you service bilingual customers in Alexandria?",
+        answer:
+          "Yes, we're happy to serve Alexandria's French and English speaking residents.",
+      },
+      {
+        question: "What heating options are popular in Alexandria?",
+        answer:
+          "Many Alexandria homes use natural gas, propane, or oil heating. Heat pumps are becoming increasingly popular for their efficiency.",
+      },
+    ],
+  },
+
+  maxville: {
+    slug: "maxville",
+    name: "Maxville",
+    region: "North Glengarry",
+    nearestPrimary: "alexandria",
+    metaTitle: "HVAC Services in Maxville, Ontario | Alpine Air",
+    metaDescription:
+      "Maxville heating and cooling services. Furnace repair, AC installation & heat pumps for North Glengarry. Local HVAC professionals.",
+    h1: "HVAC Services in Maxville, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides reliable HVAC services to Maxville and the North Glengarry area. Known for the Glengarry Highland Games, this community deserves quality heating and cooling service.",
+    localDescription:
+      "Maxville is a village in North Glengarry Township, famous for hosting the annual Glengarry Highland Games. The community features village homes and surrounding rural properties within the United Counties of SD&G.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Emergency heating service",
+      "Preventive maintenance",
+    ],
+    faqs: [
+      {
+        question: "Is Maxville in your service area?",
+        answer:
+          "Yes, we serve Maxville and all of North Glengarry Township.",
+      },
+      {
+        question: "Do you service homes around the Fairgrounds?",
+        answer:
+          "Yes, we serve all areas of Maxville and surrounding rural properties.",
+      },
+    ],
+  },
+
+  dalkeith: {
+    slug: "dalkeith",
+    name: "Dalkeith",
+    region: "North Glengarry",
+    nearestPrimary: "alexandria",
+    metaTitle: "HVAC Services in Dalkeith, Ontario | Alpine Air",
+    metaDescription:
+      "Dalkeith HVAC services. Professional heating, cooling & heat pump installation for North Glengarry homes.",
+    h1: "HVAC Services in Dalkeith, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Dalkeith with professional heating and cooling services. This North Glengarry community deserves reliable HVAC service from local technicians.",
+    localDescription:
+      "Dalkeith is a small community in North Glengarry Township, known for its Scottish heritage and rural character within the United Counties of SD&G.",
+    services: [
+      "Furnace installation and repair",
+      "Air conditioning systems",
+      "Heat pump solutions",
+      "Rural property specialists",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service Dalkeith?",
+        answer:
+          "Yes, Dalkeith is within our North Glengarry service area.",
+      },
+    ],
+  },
+
+  "glen-robertson": {
+    slug: "glen-robertson",
+    name: "Glen Robertson",
+    region: "North Glengarry",
+    nearestPrimary: "alexandria",
+    metaTitle: "HVAC Services in Glen Robertson, Ontario | Alpine Air",
+    metaDescription:
+      "Glen Robertson heating and cooling services. Furnace repair, AC installation for North Glengarry homes.",
+    h1: "HVAC Services in Glen Robertson, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides HVAC services to Glen Robertson and the surrounding North Glengarry area.",
+    localDescription:
+      "Glen Robertson is a village in North Glengarry Township, part of the United Counties of Stormont, Dundas and Glengarry.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service Glen Robertson?",
+        answer:
+          "Yes, Glen Robertson is within our North Glengarry service area.",
+      },
+    ],
+  },
+
+  dunvegan: {
+    slug: "dunvegan",
+    name: "Dunvegan",
+    region: "North Glengarry",
+    nearestPrimary: "alexandria",
+    metaTitle: "HVAC Services in Dunvegan, Ontario | Alpine Air",
+    metaDescription:
+      "Dunvegan HVAC services. Heating, cooling & heat pump installation for North Glengarry homes.",
+    h1: "HVAC Services in Dunvegan, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Dunvegan with professional heating and cooling services.",
+    localDescription:
+      "Dunvegan is a small community in North Glengarry Township within the United Counties of SD&G, known for its Scottish heritage and the Glengarry Pioneer Museum.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Is Dunvegan in your service area?",
+        answer:
+          "Yes, we serve Dunvegan and surrounding North Glengarry communities.",
+      },
+    ],
+  },
+
+  // South Glengarry Communities
+  lancaster: {
+    slug: "lancaster",
+    name: "Lancaster",
+    region: "South Glengarry",
+    nearestPrimary: "morrisburg",
+    metaTitle: "HVAC Services in Lancaster, Ontario | Alpine Air",
+    metaDescription:
+      "Lancaster HVAC services: furnace repair, AC installation & heat pumps. Professional heating and cooling for South Glengarry. Quality service, fair pricing.",
+    h1: "HVAC Services in Lancaster, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling proudly serves Lancaster with comprehensive heating and cooling services. This South Glengarry community along the St. Lawrence River deserves reliable HVAC service from professionals who understand local needs.",
+    localDescription:
+      "Lancaster is a village in South Glengarry Township along the St. Lawrence River. Known for its beautiful waterfront, antique shops, and historic character, Lancaster features a mix of village homes and waterfront properties within the United Counties of Stormont, Dundas and Glengarry.",
+    services: [
+      "Furnace installation and repair",
+      "Central air conditioning",
+      "Heat pump installation",
+      "Ductless mini-splits",
+      "Waterfront property specialists",
+      "Maintenance programs",
+    ],
+    faqs: [
+      {
+        question: "Do you provide HVAC service to Lancaster?",
+        answer:
+          "Yes, Lancaster is a key community in our SD&G service area. We serve homes throughout South Glengarry.",
+      },
+      {
+        question: "Do you service waterfront properties in Lancaster?",
+        answer:
+          "Yes, we have experience with waterfront and seasonal properties, understanding their unique HVAC requirements.",
+      },
+    ],
+  },
+
+  williamstown: {
+    slug: "williamstown",
+    name: "Williamstown",
+    region: "South Glengarry",
+    nearestPrimary: "lancaster",
+    metaTitle: "HVAC Services in Williamstown, Ontario | Alpine Air",
+    metaDescription:
+      "Williamstown heating and cooling services. Furnace repair, AC installation & heat pumps for South Glengarry. Local HVAC professionals.",
+    h1: "HVAC Services in Williamstown, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides reliable HVAC services to Williamstown and the South Glengarry area. This historic community deserves quality heating and cooling service from local professionals.",
+    localDescription:
+      "Williamstown is one of the oldest communities in Ontario, founded by United Empire Loyalists. Known for the Williamstown Fair (Canada's oldest annual fair) and the Nor'Westers and Loyalist Museum, this South Glengarry village features historic homes and heritage buildings within the United Counties of SD&G.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Heritage home HVAC specialists",
+      "Preventive maintenance",
+    ],
+    faqs: [
+      {
+        question: "Is Williamstown in your service area?",
+        answer:
+          "Yes, we serve Williamstown and all of South Glengarry Township.",
+      },
+      {
+        question: "Can you work on older heritage homes in Williamstown?",
+        answer:
+          "Yes, we have experience with heritage and older homes, understanding their unique HVAC requirements.",
+      },
+    ],
+  },
+
+  martintown: {
+    slug: "martintown",
+    name: "Martintown",
+    region: "South Glengarry",
+    nearestPrimary: "lancaster",
+    metaTitle: "HVAC Services in Martintown, Ontario | Alpine Air",
+    metaDescription:
+      "Martintown HVAC services. Professional heating, cooling & heat pump installation for South Glengarry homes.",
+    h1: "HVAC Services in Martintown, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Martintown with professional heating and cooling services. This South Glengarry community deserves reliable HVAC service from local technicians.",
+    localDescription:
+      "Martintown is a village in South Glengarry Township, known for its historic grist mill and the Raisin River. The community features a mix of village homes and surrounding rural properties within the United Counties of SD&G.",
+    services: [
+      "Furnace installation and repair",
+      "Air conditioning systems",
+      "Heat pump solutions",
+      "Rural property specialists",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service Martintown?",
+        answer:
+          "Yes, Martintown is within our South Glengarry service area.",
+      },
+    ],
+  },
+
+  "glen-walter": {
+    slug: "glen-walter",
+    name: "Glen Walter",
+    region: "South Glengarry",
+    nearestPrimary: "lancaster",
+    metaTitle: "HVAC Services in Glen Walter, Ontario | Alpine Air",
+    metaDescription:
+      "Glen Walter heating and cooling services. Furnace repair, AC installation for South Glengarry homes.",
+    h1: "HVAC Services in Glen Walter, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides HVAC services to Glen Walter and the surrounding South Glengarry area.",
+    localDescription:
+      "Glen Walter is a community in South Glengarry Township along the St. Lawrence River, part of the United Counties of Stormont, Dundas and Glengarry.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service Glen Walter?",
+        answer:
+          "Yes, Glen Walter is within our South Glengarry service area.",
+      },
+    ],
+  },
+
+  summerstown: {
+    slug: "summerstown",
+    name: "Summerstown",
+    region: "South Glengarry",
+    nearestPrimary: "lancaster",
+    metaTitle: "HVAC Services in Summerstown, Ontario | Alpine Air",
+    metaDescription:
+      "Summerstown HVAC services. Heating, cooling & heat pump installation for South Glengarry homes.",
+    h1: "HVAC Services in Summerstown, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Summerstown with professional heating and cooling services.",
+    localDescription:
+      "Summerstown is a community in South Glengarry Township along the St. Lawrence River, known for its marina and recreational areas within the United Counties of SD&G.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Waterfront property specialists",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Is Summerstown in your service area?",
+        answer:
+          "Yes, we serve Summerstown and surrounding South Glengarry communities.",
+      },
+    ],
+  },
+
+  bainsville: {
+    slug: "bainsville",
+    name: "Bainsville",
+    region: "South Glengarry",
+    nearestPrimary: "lancaster",
+    metaTitle: "HVAC Services in Bainsville, Ontario | Alpine Air",
+    metaDescription:
+      "Bainsville HVAC services. Heating, cooling & heat pump installation for South Glengarry homes.",
+    h1: "HVAC Services in Bainsville, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Bainsville with professional heating and cooling services.",
+    localDescription:
+      "Bainsville is a community in South Glengarry Township near the Quebec border, part of the United Counties of Stormont, Dundas and Glengarry.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service Bainsville?",
+        answer:
+          "Yes, Bainsville is within our South Glengarry service area.",
+      },
+    ],
+  },
+
+  // Russell Township (Prescott-Russell)
+  embrun: {
+    slug: "embrun",
+    name: "Embrun",
+    region: "Russell",
+    nearestPrimary: "winchester",
+    metaTitle: "HVAC Services in Embrun, Ontario | Alpine Air",
+    metaDescription:
+      "Embrun HVAC services: furnace repair, AC installation & heat pumps. Professional heating and cooling for Russell Township. Fast response, quality service.",
+    h1: "HVAC Services in Embrun, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling proudly serves Embrun with comprehensive heating and cooling services. As one of the fastest-growing communities in Eastern Ontario, Embrun homeowners deserve reliable HVAC service from professionals who understand new construction and modern homes. Whether you need furnace repair, air conditioning installation, or a complete HVAC system for your new build, our certified technicians deliver quality service to Embrun and Russell Township.",
+    localDescription:
+      "Embrun is the largest community in Russell Township, part of the United Counties of Prescott and Russell. Known for its rapid growth and proximity to Ottawa, Embrun features a mix of new subdivisions, established neighborhoods, and surrounding rural properties. Many homes use natural gas heating, while newer builds often include heat pump systems for efficient heating and cooling.",
+    services: [
+      "Furnace installation and repair for new and existing homes",
+      "Central air conditioning for growing subdivisions",
+      "Heat pump installation for energy efficiency",
+      "Ductless mini-splits for additions and renovations",
+      "New construction HVAC systems",
+      "Maintenance programs",
+    ],
+    faqs: [
+      {
+        question: "Do you provide HVAC service to Embrun?",
+        answer:
+          "Yes, Embrun is within our expanded service area. We regularly serve Russell Township, including Embrun, Russell, and Limoges.",
+      },
+      {
+        question: "Can you install HVAC systems in new Embrun homes?",
+        answer:
+          "Yes, we work with builders and homeowners on new construction HVAC installations. We can design and install complete heating and cooling systems for new builds.",
+      },
+      {
+        question: "What heating options are popular in Embrun?",
+        answer:
+          "Many Embrun homes use natural gas furnaces. Heat pumps are increasingly popular for their efficiency and ability to provide both heating and cooling.",
+      },
+    ],
+  },
+
+  russell: {
+    slug: "russell",
+    name: "Russell",
+    region: "Russell",
+    nearestPrimary: "winchester",
+    metaTitle: "HVAC Services in Russell, Ontario | Alpine Air",
+    metaDescription:
+      "Russell heating and cooling services. Furnace repair, AC installation & heat pumps for Russell Township homes. Local HVAC professionals.",
+    h1: "HVAC Services in Russell, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling provides reliable HVAC services to Russell and the surrounding Russell Township area. This growing community deserves professional heating and cooling service from technicians who understand both village homes and rural properties.",
+    localDescription:
+      "Russell is the namesake community of Russell Township in Prescott-Russell, located between Ottawa and the SD&G region. The village features a charming downtown, established residential areas, and newer developments. Properties range from village homes to surrounding rural estates and farms.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "Rural property specialists",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Is Russell in your service area?",
+        answer:
+          "Yes, Russell is within our service area. We serve Russell Township as part of our expanded coverage beyond SD&G.",
+      },
+      {
+        question: "Do you service rural properties around Russell?",
+        answer:
+          "Yes, we service both village homes and rural properties throughout Russell Township.",
+      },
+    ],
+  },
+
+  limoges: {
+    slug: "limoges",
+    name: "Limoges",
+    region: "Russell",
+    nearestPrimary: "winchester",
+    metaTitle: "HVAC Services in Limoges, Ontario | Alpine Air",
+    metaDescription:
+      "Limoges HVAC services. Heating, cooling & heat pump installation for Russell Township homes.",
+    h1: "HVAC Services in Limoges, Ontario",
+    intro:
+      "Alpine Air Heating and Cooling serves Limoges with professional heating and cooling services. This growing Russell Township community needs reliable HVAC service from local professionals.",
+    localDescription:
+      "Limoges is a growing community in Russell Township, popular with Ottawa commuters. The area features newer residential developments alongside established properties, making it one of Eastern Ontario's expanding suburbs.",
+    services: [
+      "Furnace repair and installation",
+      "Air conditioning service",
+      "Heat pump systems",
+      "New home HVAC installation",
+      "Maintenance plans",
+    ],
+    faqs: [
+      {
+        question: "Do you service Limoges?",
+        answer:
+          "Yes, Limoges is within our Russell Township service area.",
+      },
+      {
+        question: "Can you service new construction in Limoges?",
+        answer:
+          "Yes, we install HVAC systems in new homes and work with builders throughout Russell Township.",
+      },
+    ],
+  },
 };
 
 export function getLocationBySlug(slug: string): LocationData | undefined {
@@ -1189,14 +1908,12 @@ export function getAllSecondaryLocations(): SecondaryLocationData[] {
   return Object.values(secondaryLocations);
 }
 
-export function getLocationsByRegion(
-  region: "North Dundas" | "South Dundas"
-): LocationData[] {
+export function getLocationsByRegion(region: Region): LocationData[] {
   return Object.values(locations).filter((loc) => loc.region === region);
 }
 
 export function getSecondaryLocationsByRegion(
-  region: "North Dundas" | "South Dundas"
+  region: Region
 ): SecondaryLocationData[] {
   return Object.values(secondaryLocations).filter((loc) => loc.region === region);
 }

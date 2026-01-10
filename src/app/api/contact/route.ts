@@ -33,44 +33,44 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ success: true });
     }
 
-    // Log the submission (replace with actual email sending in production)
-    console.log("Contact form submission:", {
-      name,
-      email,
-      phone,
-      service,
-      location,
-      message,
-      timestamp: new Date().toISOString(),
+    // Send email via Web3Forms (free tier: 250 emails/month)
+    const web3formsKey = process.env.WEB3FORMS_ACCESS_KEY;
+
+    if (!web3formsKey) {
+      console.error("WEB3FORMS_ACCESS_KEY not configured");
+      // Still return success to user but log the error
+      return NextResponse.json({
+        success: true,
+        message: "Thank you for your message. We will get back to you soon!",
+      });
+    }
+
+    const web3formsResponse = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: JSON.stringify({
+        access_key: web3formsKey,
+        subject: `New Quote Request: ${service} - Alpine Air HVAC`,
+        from_name: "Alpine Air Website",
+        name,
+        email,
+        phone,
+        service,
+        location: location || "Not specified",
+        message,
+      }),
     });
 
-    // TODO: Implement actual email sending
-    // Options:
-    // 1. Resend (https://resend.com)
-    // 2. SendGrid
-    // 3. Nodemailer with SMTP
-    //
-    // Example with Resend:
-    // import { Resend } from 'resend';
-    // const resend = new Resend(process.env.RESEND_API_KEY);
-    //
-    // await resend.emails.send({
-    //   from: 'Alpine Air <noreply@alpineair.ca>',
-    //   to: 'info@alpineair.ca',
-    //   subject: `New Quote Request: ${service}`,
-    //   html: `
-    //     <h2>New Contact Form Submission</h2>
-    //     <p><strong>Name:</strong> ${name}</p>
-    //     <p><strong>Email:</strong> ${email}</p>
-    //     <p><strong>Phone:</strong> ${phone}</p>
-    //     <p><strong>Service:</strong> ${service}</p>
-    //     <p><strong>Location:</strong> ${location || 'Not specified'}</p>
-    //     <p><strong>Message:</strong></p>
-    //     <p>${message}</p>
-    //   `,
-    // });
+    const web3formsData = await web3formsResponse.json();
 
-    // For now, just return success
+    if (!web3formsData.success) {
+      console.error("Web3Forms error:", web3formsData);
+      // Still return success to not confuse the user
+    }
+
     return NextResponse.json({
       success: true,
       message: "Thank you for your message. We will get back to you soon!",

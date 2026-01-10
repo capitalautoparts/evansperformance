@@ -98,31 +98,52 @@ const testimonials = [
   },
 ];
 
-// Service areas for the map section
+// Service areas for the map section - organized by SDG townships
 const serviceAreasList = [
-  // North Dundas - Primary
+  // North Dundas
   { name: "Winchester", region: "North Dundas" },
   { name: "Chesterville", region: "North Dundas" },
   { name: "Mountain", region: "North Dundas" },
   { name: "South Mountain", region: "North Dundas" },
-  // North Dundas - Secondary
   { name: "Inkerman", region: "North Dundas" },
   { name: "Hallville", region: "North Dundas" },
   { name: "Morewood", region: "North Dundas" },
   { name: "Marionville", region: "North Dundas" },
-  { name: "Finch", region: "North Dundas" },
-  { name: "Crysler", region: "North Dundas" },
-  { name: "Berwick", region: "North Dundas" },
-  // South Dundas - Primary
+  // South Dundas
   { name: "Morrisburg", region: "South Dundas" },
   { name: "Iroquois", region: "South Dundas" },
   { name: "Williamsburg", region: "South Dundas" },
   { name: "Brinston", region: "South Dundas" },
-  // South Dundas - Secondary
   { name: "Riverside Heights", region: "South Dundas" },
   { name: "Dixon Corners", region: "South Dundas" },
   { name: "Cardinal", region: "South Dundas" },
   { name: "Mariatown", region: "South Dundas" },
+  // North Stormont
+  { name: "Finch", region: "North Stormont" },
+  { name: "Crysler", region: "North Stormont" },
+  { name: "Berwick", region: "North Stormont" },
+  { name: "Avonmore", region: "North Stormont" },
+  { name: "Moose Creek", region: "North Stormont" },
+  { name: "Monkland", region: "North Stormont" },
+  // South Stormont
+  { name: "Long Sault", region: "South Stormont" },
+  { name: "Ingleside", region: "South Stormont" },
+  { name: "St. Andrews West", region: "South Stormont" },
+  { name: "Newington", region: "South Stormont" },
+  { name: "Lunenburg", region: "South Stormont" },
+  // North Glengarry
+  { name: "Alexandria", region: "North Glengarry" },
+  { name: "Maxville", region: "North Glengarry" },
+  { name: "Dalkeith", region: "North Glengarry" },
+  { name: "Glen Robertson", region: "North Glengarry" },
+  { name: "Dunvegan", region: "North Glengarry" },
+  // South Glengarry
+  { name: "Lancaster", region: "South Glengarry" },
+  { name: "Williamstown", region: "South Glengarry" },
+  { name: "Martintown", region: "South Glengarry" },
+  { name: "Glen Walter", region: "South Glengarry" },
+  { name: "Summerstown", region: "South Glengarry" },
+  { name: "Bainsville", region: "South Glengarry" },
 ];
 
 export default function HomePage() {
@@ -131,8 +152,8 @@ export default function HomePage() {
       {/* Hero Section */}
       <Hero
         subtitle="Your Trusted Local HVAC Experts"
-        title="Professional Heating & Cooling Services in Dundas County"
-        description="Serving North Dundas and South Dundas with expert HVAC installation, repair, and maintenance. 24/7 emergency service available."
+        title="Professional Heating & Cooling Services in Stormont, Dundas & Glengarry"
+        description="Proudly serving the United Counties of SD&G with expert HVAC installation, repair, and maintenance. 24/7 emergency service available."
         showCTA
       />
 
@@ -140,8 +161,8 @@ export default function HomePage() {
       <Section background="white" padding="sm">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 bg-alpine-green-100 rounded-full flex items-center justify-center">
-              <Shield className="w-6 h-6 text-alpine-green-700" />
+            <div className="w-12 h-12 bg-alpine-navy-100 rounded-full flex items-center justify-center">
+              <Shield className="w-6 h-6 text-alpine-navy-900" />
             </div>
             <div>
               <p className="font-bold text-gray-900">Licensed & Insured</p>
@@ -149,8 +170,8 @@ export default function HomePage() {
             </div>
           </div>
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 bg-alpine-green-100 rounded-full flex items-center justify-center">
-              <Clock className="w-6 h-6 text-alpine-green-700" />
+            <div className="w-12 h-12 bg-alpine-navy-100 rounded-full flex items-center justify-center">
+              <Clock className="w-6 h-6 text-alpine-navy-900" />
             </div>
             <div>
               <p className="font-bold text-gray-900">24/7 Emergency</p>
@@ -158,8 +179,8 @@ export default function HomePage() {
             </div>
           </div>
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 bg-alpine-green-100 rounded-full flex items-center justify-center">
-              <Award className="w-6 h-6 text-alpine-green-700" />
+            <div className="w-12 h-12 bg-alpine-navy-100 rounded-full flex items-center justify-center">
+              <Award className="w-6 h-6 text-alpine-navy-900" />
             </div>
             <div>
               <p className="font-bold text-gray-900">Quality Guaranteed</p>
@@ -167,8 +188,8 @@ export default function HomePage() {
             </div>
           </div>
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 bg-alpine-green-100 rounded-full flex items-center justify-center">
-              <MapPin className="w-6 h-6 text-alpine-green-700" />
+            <div className="w-12 h-12 bg-alpine-navy-100 rounded-full flex items-center justify-center">
+              <MapPin className="w-6 h-6 text-alpine-navy-900" />
             </div>
             <div>
               <p className="font-bold text-gray-900">Locally Owned</p>
@@ -209,9 +230,9 @@ export default function HomePage() {
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               Why Choose Alpine Air?
             </h2>
-            <p className="text-alpine-green-100 text-lg mb-8">
+            <p className="text-alpine-navy-100 text-lg mb-8">
               We&apos;re not just another HVAC company. We&apos;re your neighbors,
-              committed to keeping Dundas County homes comfortable year-round.
+              committed to keeping SD&G homes comfortable year-round.
             </p>
 
             <ul className="space-y-4">
@@ -224,7 +245,7 @@ export default function HomePage() {
                 "Satisfaction guaranteed",
               ].map((item) => (
                 <li key={item} className="flex items-center gap-3">
-                  <CheckCircle className="w-6 h-6 text-alpine-cream-300 flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-alpine-blue-400 flex-shrink-0" />
                   <span className="text-lg">{item}</span>
                 </li>
               ))}
@@ -237,15 +258,15 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="bg-alpine-green-800 rounded-2xl p-8">
+          <div className="bg-alpine-navy-800 rounded-2xl p-8">
             <h3 className="text-2xl font-bold mb-4">Need Emergency Service?</h3>
-            <p className="text-alpine-green-100 mb-6">
+            <p className="text-alpine-navy-100 mb-6">
               Our team is available 24/7 for heating and cooling emergencies.
               Don&apos;t suffer through extreme temperatures - call us now!
             </p>
             <a
               href={`tel:${siteConfig.emergencyPhone}`}
-              className="inline-flex items-center gap-3 bg-white text-alpine-green-700 px-6 py-4 rounded-xl font-bold text-xl hover:bg-alpine-cream-100 transition-colors"
+              className="inline-flex items-center gap-3 bg-white text-alpine-navy-900 px-6 py-4 rounded-xl font-bold text-xl hover:bg-alpine-navy-50 transition-colors"
             >
               <Phone className="w-6 h-6" />
               {siteConfig.emergencyPhone}
@@ -258,55 +279,146 @@ export default function HomePage() {
       <Section background="white" padding="lg">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Serving North & South Dundas
+            Serving Stormont, Dundas & Glengarry
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Proudly providing HVAC services throughout Dundas County, Ontario.
+            Proudly serving the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 mb-10">
+        <div className="grid md:grid-cols-3 gap-6 mb-10">
+          {/* Dundas */}
           <Card variant="bordered">
             <CardContent className="p-6">
-              <h3 className="text-xl font-bold text-alpine-green-700 mb-4">
-                North Dundas
-              </h3>
-              <ul className="grid grid-cols-2 gap-2">
-                {serviceAreasList
-                  .filter((a) => a.region === "North Dundas")
-                  .map((area) => (
-                    <li key={area.name}>
-                      <Link
-                        href={`/service-areas/${area.name.toLowerCase().replace(" ", "-")}`}
-                        className="text-gray-700 hover:text-alpine-green-700 transition-colors"
-                      >
-                        {area.name}
-                      </Link>
-                    </li>
-                  ))}
-              </ul>
+              <h3 className="text-lg font-bold text-alpine-navy-900 mb-3">Dundas</h3>
+              <div className="space-y-4">
+                <div>
+                  <p className="text-sm font-semibold text-gray-500 mb-2">North Dundas</p>
+                  <ul className="space-y-1">
+                    {serviceAreasList
+                      .filter((a) => a.region === "North Dundas")
+                      .slice(0, 4)
+                      .map((area) => (
+                        <li key={area.name}>
+                          <Link
+                            href={`/service-areas/${area.name.toLowerCase().replace(/ /g, "-")}`}
+                            className="text-sm text-gray-700 hover:text-alpine-navy-900 transition-colors"
+                          >
+                            {area.name}
+                          </Link>
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-sm font-semibold text-gray-500 mb-2">South Dundas</p>
+                  <ul className="space-y-1">
+                    {serviceAreasList
+                      .filter((a) => a.region === "South Dundas")
+                      .slice(0, 4)
+                      .map((area) => (
+                        <li key={area.name}>
+                          <Link
+                            href={`/service-areas/${area.name.toLowerCase().replace(/ /g, "-")}`}
+                            className="text-sm text-gray-700 hover:text-alpine-navy-900 transition-colors"
+                          >
+                            {area.name}
+                          </Link>
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+              </div>
             </CardContent>
           </Card>
 
+          {/* Stormont */}
           <Card variant="bordered">
             <CardContent className="p-6">
-              <h3 className="text-xl font-bold text-alpine-green-700 mb-4">
-                South Dundas
-              </h3>
-              <ul className="grid grid-cols-2 gap-2">
-                {serviceAreasList
-                  .filter((a) => a.region === "South Dundas")
-                  .map((area) => (
-                    <li key={area.name}>
-                      <Link
-                        href={`/service-areas/${area.name.toLowerCase().replace(" ", "-")}`}
-                        className="text-gray-700 hover:text-alpine-green-700 transition-colors"
-                      >
-                        {area.name}
-                      </Link>
-                    </li>
-                  ))}
-              </ul>
+              <h3 className="text-lg font-bold text-alpine-navy-900 mb-3">Stormont</h3>
+              <div className="space-y-4">
+                <div>
+                  <p className="text-sm font-semibold text-gray-500 mb-2">North Stormont</p>
+                  <ul className="space-y-1">
+                    {serviceAreasList
+                      .filter((a) => a.region === "North Stormont")
+                      .slice(0, 4)
+                      .map((area) => (
+                        <li key={area.name}>
+                          <Link
+                            href={`/service-areas/${area.name.toLowerCase().replace(/ /g, "-")}`}
+                            className="text-sm text-gray-700 hover:text-alpine-navy-900 transition-colors"
+                          >
+                            {area.name}
+                          </Link>
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-sm font-semibold text-gray-500 mb-2">South Stormont</p>
+                  <ul className="space-y-1">
+                    {serviceAreasList
+                      .filter((a) => a.region === "South Stormont")
+                      .slice(0, 4)
+                      .map((area) => (
+                        <li key={area.name}>
+                          <Link
+                            href={`/service-areas/${area.name.toLowerCase().replace(/ /g, "-")}`}
+                            className="text-sm text-gray-700 hover:text-alpine-navy-900 transition-colors"
+                          >
+                            {area.name}
+                          </Link>
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
+          {/* Glengarry */}
+          <Card variant="bordered">
+            <CardContent className="p-6">
+              <h3 className="text-lg font-bold text-alpine-navy-900 mb-3">Glengarry</h3>
+              <div className="space-y-4">
+                <div>
+                  <p className="text-sm font-semibold text-gray-500 mb-2">North Glengarry</p>
+                  <ul className="space-y-1">
+                    {serviceAreasList
+                      .filter((a) => a.region === "North Glengarry")
+                      .slice(0, 4)
+                      .map((area) => (
+                        <li key={area.name}>
+                          <Link
+                            href={`/service-areas/${area.name.toLowerCase().replace(/ /g, "-")}`}
+                            className="text-sm text-gray-700 hover:text-alpine-navy-900 transition-colors"
+                          >
+                            {area.name}
+                          </Link>
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-sm font-semibold text-gray-500 mb-2">South Glengarry</p>
+                  <ul className="space-y-1">
+                    {serviceAreasList
+                      .filter((a) => a.region === "South Glengarry")
+                      .slice(0, 4)
+                      .map((area) => (
+                        <li key={area.name}>
+                          <Link
+                            href={`/service-areas/${area.name.toLowerCase().replace(/ /g, "-")}`}
+                            className="text-sm text-gray-700 hover:text-alpine-navy-900 transition-colors"
+                          >
+                            {area.name}
+                          </Link>
+                        </li>
+                      ))}
+                  </ul>
+                </div>
+              </div>
             </CardContent>
           </Card>
         </div>
@@ -328,7 +440,7 @@ export default function HomePage() {
             What Our Customers Say
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Don&apos;t just take our word for it - hear from homeowners across Dundas County.
+            Don&apos;t just take our word for it - hear from homeowners across SD&G.
           </p>
         </div>
 
@@ -359,14 +471,14 @@ export default function HomePage() {
 
             <div className="space-y-6">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <Phone className="w-6 h-6 text-alpine-green-700" />
+                <div className="w-12 h-12 bg-alpine-navy-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Phone className="w-6 h-6 text-alpine-navy-900" />
                 </div>
                 <div>
                   <p className="font-bold text-gray-900">Call Us</p>
                   <a
                     href={`tel:${siteConfig.phone}`}
-                    className="text-lg text-alpine-green-700 hover:underline"
+                    className="text-lg text-alpine-navy-900 hover:underline"
                   >
                     {siteConfig.phone}
                   </a>
@@ -374,22 +486,22 @@ export default function HomePage() {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <Clock className="w-6 h-6 text-alpine-green-700" />
+                <div className="w-12 h-12 bg-alpine-navy-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <Clock className="w-6 h-6 text-alpine-navy-900" />
                 </div>
                 <div>
                   <p className="font-bold text-gray-900">Business Hours</p>
                   <p className="text-gray-600">Mon-Fri: 8am-6pm</p>
                   <p className="text-gray-600">Sat: 9am-2pm</p>
-                  <p className="text-sm text-alpine-green-700 font-medium mt-1">
+                  <p className="text-sm text-alpine-navy-900 font-medium mt-1">
                     24/7 Emergency Service Available
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-alpine-green-100 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <MapPin className="w-6 h-6 text-alpine-green-700" />
+                <div className="w-12 h-12 bg-alpine-navy-100 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <MapPin className="w-6 h-6 text-alpine-navy-900" />
                 </div>
                 <div>
                   <p className="font-bold text-gray-900">Service Area</p>

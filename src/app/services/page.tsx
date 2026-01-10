@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const categoryIcons = {
   heating: { icon: Flame, color: "orange" },
   cooling: { icon: Snowflake, color: "blue" },
-  other: { icon: Wrench, color: "alpine-green" },
+  other: { icon: Wrench, color: "alpine-navy" },
 };
 
 export default function ServicesPage() {
@@ -26,13 +26,13 @@ export default function ServicesPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-alpine-green-800 to-alpine-green-900 text-white py-16 md:py-20">
+      <section className="bg-gradient-to-br from-alpine-navy-800 to-alpine-navy-950 text-white py-16 md:py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               Professional HVAC Services
             </h1>
-            <p className="text-xl text-alpine-green-100 leading-relaxed mb-8">
+            <p className="text-xl text-alpine-navy-100 leading-relaxed mb-8">
               Comprehensive heating and cooling solutions for homes and
               businesses in North Dundas and South Dundas, Ontario. From furnace
               repair to AC installation, our certified technicians deliver
@@ -142,8 +142,8 @@ export default function ServicesPage() {
       {/* Other Services */}
       <Section background="white" padding="lg">
         <div className="flex items-center gap-3 mb-8">
-          <div className="w-12 h-12 bg-alpine-green-100 rounded-xl flex items-center justify-center">
-            <Wrench className="w-6 h-6 text-alpine-green-600" />
+          <div className="w-12 h-12 bg-alpine-navy-100 rounded-xl flex items-center justify-center">
+            <Wrench className="w-6 h-6 text-alpine-navy-600" />
           </div>
           <div>
             <h2 className="text-3xl font-bold text-gray-900">
@@ -159,16 +159,16 @@ export default function ServicesPage() {
             <Link key={service.slug} href={`/services/${service.slug}`}>
               <Card
                 variant="elevated"
-                className="h-full hover:border-alpine-green-500 transition-colors group"
+                className="h-full hover:border-alpine-navy-500 transition-colors group"
               >
                 <CardContent className="p-6">
                   <div className="flex items-start justify-between mb-4">
-                    <div className="w-10 h-10 bg-alpine-green-100 rounded-lg flex items-center justify-center">
-                      <Wrench className="w-5 h-5 text-alpine-green-600" />
+                    <div className="w-10 h-10 bg-alpine-navy-100 rounded-lg flex items-center justify-center">
+                      <Wrench className="w-5 h-5 text-alpine-navy-600" />
                     </div>
-                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-green-500 transition-colors" />
+                    <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-500 transition-colors" />
                   </div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-alpine-green-600">
+                  <h3 className="text-lg font-bold text-gray-900 mb-2 group-hover:text-alpine-navy-600">
                     {service.title}
                   </h3>
                   <p className="text-gray-600 text-sm line-clamp-2">
@@ -187,7 +187,7 @@ export default function ServicesPage() {
           <h2 className="text-3xl font-bold text-white mb-4">
             Not Sure What You Need?
           </h2>
-          <p className="text-xl text-alpine-green-100 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl text-alpine-navy-100 mb-8 max-w-2xl mx-auto">
             Contact us for a free consultation. Our experts will assess your
             needs and recommend the best solution for your home.
           </p>

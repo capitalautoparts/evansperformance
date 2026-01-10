@@ -14,7 +14,7 @@ export function ServiceSchema({
   description,
   url,
   image,
-  areaServed = ["North Dundas", "South Dundas"],
+  areaServed = ["North Dundas", "South Dundas", "North Stormont", "South Stormont", "North Glengarry", "South Glengarry", "Russell Township"],
 }: ServiceSchemaProps) {
   const schema = {
     "@context": "https://schema.org",

@@ -18,7 +18,7 @@ import { siteConfig } from "@/lib/constants/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Alpine Air Heating and Cooling - your trusted local HVAC contractor serving North Dundas and South Dundas, Ontario since [YEAR].",
+    "Learn about Alpine Air Heating and Cooling - your trusted local HVAC contractor serving the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario since 2020.",
 };
 
 const values = [
@@ -44,7 +44,7 @@ const values = [
     icon: Users,
     title: "Community",
     description:
-      "As a locally owned business, we're proud to serve our neighbors in Dundas County.",
+      "As a locally owned business, we're proud to serve our neighbors across SD&G.",
   },
 ];
 
@@ -62,7 +62,7 @@ export default function AboutPage() {
     <>
       <Hero
         title="About Alpine Air"
-        description="Your trusted local HVAC experts, proudly serving North Dundas and South Dundas since [YEAR]."
+        description="Your trusted local HVAC experts, proudly serving the United Counties of Stormont, Dundas and Glengarry (SD&G) since 2020."
         size="md"
         showCTA={false}
       />
@@ -75,8 +75,8 @@ export default function AboutPage() {
             <div className="space-y-4 text-lg text-gray-600">
               <p>
                 Alpine Air Heating and Cooling was founded with a simple mission:
-                to provide honest, reliable HVAC services to our neighbors in
-                Dundas County. As a locally owned and operated business, we
+                to provide honest, reliable HVAC services to our neighbors across
+                Stormont, Dundas and Glengarry. As a locally owned and operated business, we
                 understand the unique heating and cooling needs of homes in our
                 region.
               </p>
@@ -94,22 +94,22 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
-          <div className="bg-alpine-green-100 rounded-2xl p-8 text-center">
-            <div className="text-6xl font-bold text-alpine-green-700 mb-2">
+          <div className="bg-alpine-navy-100 rounded-2xl p-8 text-center">
+            <div className="text-6xl font-bold text-alpine-navy-900 mb-2">
               [X]+
             </div>
             <p className="text-xl text-gray-700 mb-6">
-              Years Serving Dundas County
+              Years Serving SD&G
             </p>
             <div className="grid grid-cols-2 gap-6">
               <div>
-                <div className="text-3xl font-bold text-alpine-green-700">
+                <div className="text-3xl font-bold text-alpine-navy-900">
                   [X]+
                 </div>
                 <p className="text-gray-600">Happy Customers</p>
               </div>
               <div>
-                <div className="text-3xl font-bold text-alpine-green-700">
+                <div className="text-3xl font-bold text-alpine-navy-900">
                   24/7
                 </div>
                 <p className="text-gray-600">Emergency Service</p>
@@ -131,8 +131,8 @@ export default function AboutPage() {
           {values.map((value) => (
             <Card key={value.title} variant="elevated" className="text-center">
               <CardContent className="p-6">
-                <div className="w-14 h-14 bg-alpine-green-100 rounded-xl flex items-center justify-center mx-auto mb-4">
-                  <value.icon className="w-7 h-7 text-alpine-green-700" />
+                <div className="w-14 h-14 bg-alpine-navy-100 rounded-xl flex items-center justify-center mx-auto mb-4">
+                  <value.icon className="w-7 h-7 text-alpine-navy-900" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-2">
                   {value.title}
@@ -163,7 +163,7 @@ export default function AboutPage() {
                 "Comprehensive maintenance plans",
               ].map((item) => (
                 <li key={item} className="flex items-center gap-3">
-                  <CheckCircle className="w-6 h-6 text-alpine-green-600 flex-shrink-0" />
+                  <CheckCircle className="w-6 h-6 text-alpine-navy-600 flex-shrink-0" />
                   <span className="text-lg text-gray-700">{item}</span>
                 </li>
               ))}
@@ -178,7 +178,7 @@ export default function AboutPage() {
               <div className="space-y-3">
                 {certifications.map((cert) => (
                   <div key={cert} className="flex items-center gap-3">
-                    <Shield className="w-5 h-5 text-alpine-green-600" />
+                    <Shield className="w-5 h-5 text-alpine-navy-600" />
                     <span className="text-gray-700">{cert}</span>
                   </div>
                 ))}
@@ -193,7 +193,7 @@ export default function AboutPage() {
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Team</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Meet the experienced professionals who keep Dundas County comfortable.
+            Meet the experienced professionals who keep SD&G comfortable.
           </p>
         </div>
         <div className="grid md:grid-cols-3 gap-8">
@@ -207,7 +207,7 @@ export default function AboutPage() {
                 <h3 className="text-xl font-bold text-gray-900 mb-1">
                   Team Member
                 </h3>
-                <p className="text-alpine-green-700 font-medium mb-3">
+                <p className="text-alpine-navy-900 font-medium mb-3">
                   HVAC Technician
                 </p>
                 <p className="text-gray-600 text-sm">
@@ -225,7 +225,7 @@ export default function AboutPage() {
           <h2 className="text-3xl font-bold mb-4">
             Ready to Experience the Alpine Air Difference?
           </h2>
-          <p className="text-xl text-alpine-green-100 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl text-alpine-navy-100 mb-8 max-w-2xl mx-auto">
             Contact us today for a free quote on any of our HVAC services.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -235,7 +235,7 @@ export default function AboutPage() {
             <Button
               variant="outline"
               size="lg"
-              className="border-white text-white hover:bg-white hover:text-alpine-green-700"
+              className="border-white text-white hover:bg-white hover:text-alpine-navy-900"
               asChild
             >
               <a href={`tel:${siteConfig.phone}`}>

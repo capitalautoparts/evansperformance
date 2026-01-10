@@ -41,7 +41,7 @@ export function ServiceCard({
                   category === "heating",
                 "bg-blue-100 text-blue-600 group-hover:bg-blue-600 group-hover:text-white":
                   category === "cooling",
-                "bg-alpine-green-100 text-alpine-green-600 group-hover:bg-alpine-green-600 group-hover:text-white":
+                "bg-alpine-navy-100 text-alpine-navy-600 group-hover:bg-alpine-navy-600 group-hover:text-white":
                   category === "other",
               }
             )}
@@ -49,13 +49,13 @@ export function ServiceCard({
             <IconComponent className="w-7 h-7" />
           </div>
 
-          <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-alpine-green-700 transition-colors">
+          <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-alpine-blue-600 transition-colors">
             {title}
           </h3>
 
           <p className="text-gray-600 mb-4 flex-1">{description}</p>
 
-          <div className="flex items-center text-alpine-green-700 font-semibold">
+          <div className="flex items-center text-alpine-blue-600 font-semibold">
             Learn More
             <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
           </div>

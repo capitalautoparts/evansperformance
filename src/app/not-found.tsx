@@ -8,7 +8,7 @@ export default function NotFound() {
   return (
     <Section background="white" padding="xl">
       <div className="text-center max-w-2xl mx-auto">
-        <div className="text-9xl font-bold text-alpine-green-200 mb-4">404</div>
+        <div className="text-9xl font-bold text-alpine-navy-200 mb-4">404</div>
         <h1 className="text-4xl font-bold text-gray-900 mb-4">
           Page Not Found
         </h1>
@@ -32,13 +32,13 @@ export default function NotFound() {
           </Button>
         </div>
 
-        <div className="bg-alpine-green-50 rounded-xl p-6">
+        <div className="bg-alpine-navy-50 rounded-xl p-6">
           <p className="text-gray-700 mb-4">
             Need help? Contact us directly:
           </p>
           <a
             href={`tel:${siteConfig.phone}`}
-            className="inline-flex items-center gap-2 text-alpine-green-700 font-semibold text-lg hover:text-alpine-green-800"
+            className="inline-flex items-center gap-2 text-alpine-navy-900 font-semibold text-lg hover:text-alpine-navy-800"
           >
             <Phone className="w-5 h-5" />
             {siteConfig.phone}

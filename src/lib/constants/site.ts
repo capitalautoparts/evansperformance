@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Alpine Air Heating and Cooling",
   shortName: "Alpine Air",
   description:
-    "Trusted HVAC contractor serving North Dundas & South Dundas, Ontario. Expert furnace repair, AC installation, and heating services.",
+    "Trusted HVAC contractor serving the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario. Expert furnace repair, AC installation, and heating services.",
   url: "https://alpineair.ca",
   phone: "(613) 363-9011",
   emergencyPhone: "(613) 363-9011",
@@ -28,16 +28,16 @@ export const siteConfig = {
     { day: "Sunday", open: "Closed", close: "Closed" },
   ],
   socialLinks: {
-    facebook: "https://facebook.com/alpineair",
-    google: "https://g.page/alpineair",
+    facebook: "https://www.facebook.com/profile.php?id=100083234411669",
+    google: "https://share.google/NTGx6szZf8bh5ooIZ",
   },
 };
 
 export const seoConfig = {
   titleTemplate: "%s | Alpine Air Heating & Cooling",
-  defaultTitle: "Alpine Air Heating & Cooling | HVAC Services North & South Dundas, Ontario",
+  defaultTitle: "Alpine Air Heating & Cooling | HVAC Services in Stormont, Dundas & Glengarry, Ontario",
   defaultDescription:
-    "Trusted HVAC contractor serving North Dundas & South Dundas, Ontario. Expert furnace repair, AC installation, and heating services in Winchester, Morrisburg & surrounding areas. Call for 24/7 emergency service.",
+    "Trusted HVAC contractor serving the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario. Expert furnace repair, AC installation, and heating services in Winchester, Morrisburg, Alexandria & surrounding areas. Call for 24/7 emergency service.",
   openGraph: {
     type: "website",
     locale: "en_CA",

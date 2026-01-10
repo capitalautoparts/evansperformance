@@ -19,7 +19,7 @@ export function TestimonialCard({
   return (
     <Card variant="bordered" className="h-full">
       <CardContent className="p-6 h-full flex flex-col">
-        <Quote className="w-8 h-8 text-alpine-green-200 mb-4" />
+        <Quote className="w-8 h-8 text-alpine-navy-300 mb-4" />
 
         {/* Stars */}
         <div className="flex gap-1 mb-4">

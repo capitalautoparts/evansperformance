@@ -1,7 +1,13 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npm install:*)"
+      "Bash(npm install:*)",
+      "Bash(powershell -Command \"cd ''C:\\\\Users\\\\Brian\\\\Documents\\\\local-service-template''; git add -A; git status\")",
+      "Bash(npm run setup:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(copy \"c:\\\\Users\\\\Brian\\\\Documents\\\\alpineair\\\\public\\\\images\\\\alpineairhvacfavicon.png\" \"c:\\\\Users\\\\Brian\\\\Documents\\\\alpineair\\\\src\\\\app\\\\icon.png\")",
+      "Bash(npm run build:*)"
     ]
   }
 }

@@ -33,12 +33,28 @@ const serviceOptions = [
 
 const locationOptions = [
   { value: "", label: "Select your area..." },
-  { value: "winchester", label: "Winchester" },
-  { value: "morrisburg", label: "Morrisburg" },
-  { value: "chesterville", label: "Chesterville" },
-  { value: "iroquois", label: "Iroquois" },
-  { value: "other-north-dundas", label: "Other - North Dundas" },
-  { value: "other-south-dundas", label: "Other - South Dundas" },
+  // Dundas
+  { value: "winchester", label: "Winchester (North Dundas)" },
+  { value: "morrisburg", label: "Morrisburg (South Dundas)" },
+  { value: "chesterville", label: "Chesterville (North Dundas)" },
+  { value: "iroquois", label: "Iroquois (South Dundas)" },
+  // Stormont
+  { value: "long-sault", label: "Long Sault (South Stormont)" },
+  { value: "ingleside", label: "Ingleside (South Stormont)" },
+  { value: "finch", label: "Finch (North Stormont)" },
+  // Glengarry
+  { value: "alexandria", label: "Alexandria (North Glengarry)" },
+  { value: "lancaster", label: "Lancaster (South Glengarry)" },
+  { value: "maxville", label: "Maxville (North Glengarry)" },
+  // Other options
+  { value: "other-dundas", label: "Other - Dundas" },
+  { value: "other-stormont", label: "Other - Stormont" },
+  { value: "other-glengarry", label: "Other - Glengarry" },
+  // Prescott-Russell
+  { value: "embrun", label: "Embrun (Russell Township)" },
+  { value: "russell", label: "Russell (Russell Township)" },
+  { value: "limoges", label: "Limoges (Russell Township)" },
+  { value: "other-russell", label: "Other - Russell Township" },
 ];
 
 interface ContactFormProps {
