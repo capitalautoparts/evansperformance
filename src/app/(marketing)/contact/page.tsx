@@ -111,13 +111,18 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Map Placeholder */}
-            <div className="bg-gray-200 rounded-xl h-[250px] flex items-center justify-center">
-              <div className="text-center text-gray-500">
-                <MapPin className="w-8 h-8 mx-auto mb-2" />
-                <p>Google Map</p>
-                <p className="text-sm">(Map embed goes here)</p>
-              </div>
+            {/* Google Map */}
+            <div className="rounded-xl overflow-hidden h-[250px]">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2821.2744412123716!2d-75.27633399999999!3d44.9990485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4ccdcbca17fd95f1%3A0x31fdd55894fff100!2sAlpine%20Air!5e0!3m2!1sen!2sca!4v1768055219816!5m2!1sen!2sca"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Alpine Air Heating and Cooling location"
+              />
             </div>
           </div>
 
