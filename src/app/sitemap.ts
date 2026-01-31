@@ -14,7 +14,7 @@ const tier1Locations = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://alpineair.ca";
+  const baseUrl = "https://evansperformance.ca";
 
   // Homepage - highest priority
   const homepage = {
@@ -46,19 +46,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // Service pages - high priority for main services
   const servicePages = [
-    "furnace-repair",
-    "furnace-installation",
-    "furnace-maintenance",
-    "heat-pumps",
-    "boiler-services",
-    "ac-installation",
-    "ac-repair",
-    "ac-maintenance",
-    "ductless-mini-splits",
-    "indoor-air-quality",
-    "duct-cleaning",
-    "thermostat-installation",
-    "maintenance-plans",
+    "diesel-repair",
+    "powerstroke-performance",
+    "general-auto-repair",
+    "brake-service",
+    "suspension-steering",
+    "engine-diagnostics",
+    "transmission-service",
+    "oil-change-maintenance",
+    "exhaust-systems",
+    "electrical-wiring",
+    "custom-paint-bodywork",
+    "vehicle-restoration",
+    "pre-purchase-inspections",
+    "fleet-maintenance",
+    "welding-fabrication",
   ].map((slug) => ({
     url: `${baseUrl}/services/${slug}`,
     lastModified: new Date(),

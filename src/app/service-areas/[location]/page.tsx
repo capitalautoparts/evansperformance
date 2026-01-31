@@ -79,8 +79,8 @@ export default async function LocationPage({
     notFound();
   }
 
-  const heatingServices = getServicesByCategory("heating").slice(0, 3);
-  const coolingServices = getServicesByCategory("cooling").slice(0, 3);
+  const dieselServices = getServicesByCategory("diesel").slice(0, 3);
+  const repairServices = getServicesByCategory("repair").slice(0, 3);
   const otherLocations = getAllLocations().filter((l) => l.slug !== slug);
 
   // For secondary locations, get the nearest primary location for linking
@@ -205,7 +205,7 @@ export default async function LocationPage({
             {isPrimaryLocation(location) && (
               <div>
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                  Why {location.name} Homeowners Choose Alpine Air
+                  Why {location.name} Homeowners Choose Evan's Performance
                 </h2>
                 <div className="space-y-6">
                   {location.whyChooseUs.map((reason, index) => (
@@ -232,23 +232,23 @@ export default async function LocationPage({
             {/* Services Available */}
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                HVAC Services in {location.name}
+                Auto Repair Services in {location.name}
               </h2>
               {isPrimaryLocation(location) && (
                 <p className="text-gray-600 mb-6">{location.servicesHighlight}</p>
               )}
 
               <div className="grid md:grid-cols-2 gap-6">
-                {/* Heating Services */}
+                {/* Diesel & Performance */}
                 <div className="bg-orange-50 rounded-xl p-6">
                   <div className="flex items-center gap-3 mb-4">
                     <Flame className="w-6 h-6 text-orange-600" />
                     <h3 className="text-lg font-bold text-gray-900">
-                      Heating Services
+                      Diesel & Performance
                     </h3>
                   </div>
                   <ul className="space-y-3">
-                    {heatingServices.map((service) => (
+                    {dieselServices.map((service) => (
                       <li key={service.slug}>
                         <Link
                           href={`/services/${service.slug}`}
@@ -262,16 +262,16 @@ export default async function LocationPage({
                   </ul>
                 </div>
 
-                {/* Cooling Services */}
+                {/* Repair & Maintenance */}
                 <div className="bg-blue-50 rounded-xl p-6">
                   <div className="flex items-center gap-3 mb-4">
                     <Snowflake className="w-6 h-6 text-blue-600" />
                     <h3 className="text-lg font-bold text-gray-900">
-                      Cooling Services
+                      Repair & Maintenance
                     </h3>
                   </div>
                   <ul className="space-y-3">
-                    {coolingServices.map((service) => (
+                    {repairServices.map((service) => (
                       <li key={service.slug}>
                         <Link
                           href={`/services/${service.slug}`}
@@ -304,7 +304,7 @@ export default async function LocationPage({
                   Also Serving Nearby Communities
                 </h2>
                 <p className="text-gray-600 mb-4">
-                  In addition to {location.name}, we provide HVAC services to
+                  In addition to {location.name}, we provide auto repair services to
                   these nearby {location.region} communities:
                 </p>
                 <div className="flex flex-wrap gap-3">
@@ -344,8 +344,8 @@ export default async function LocationPage({
             {/* FAQ Section */}
             <FAQSection
               faqs={location.faqs}
-              title={`${location.name} HVAC FAQ`}
-              description={`Common questions about heating and cooling services in ${location.name}.`}
+              title={`${location.name} Auto Repair FAQ`}
+              description={`Common questions about auto repair services in ${location.name}.`}
             />
 
             {/* Other Service Areas */}
@@ -442,7 +442,7 @@ export default async function LocationPage({
                 </div>
                 <p className="text-sm text-gray-600">
                   Proudly serving {location.name} and surrounding communities in{" "}
-                  {location.region}, Ontario with professional HVAC services.
+                  {location.region}, Ontario with professional auto repair services.
                 </p>
               </CardContent>
             </Card>
@@ -454,11 +454,11 @@ export default async function LocationPage({
       <Section background="primary" padding="lg">
         <div className="text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
-            Ready for Reliable HVAC Service in {location.name}?
+            Ready for Reliable auto repair Service in {location.name}?
           </h2>
           <p className="text-alpine-navy-100 text-lg mb-8 max-w-2xl mx-auto">
-            Contact Alpine Air today for professional heating and cooling
-            services. We're your local HVAC experts in {location.region}.
+            Contact Evan's Performance today for professional auto repair
+            services. We're your local auto repair experts in {location.region}.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="cta" size="lg" asChild>

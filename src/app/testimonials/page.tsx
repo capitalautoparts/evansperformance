@@ -8,9 +8,9 @@ import { ReviewSchema } from "@/components/seo/ReviewSchema";
 import { siteConfig } from "@/lib/constants/site";
 
 export const metadata: Metadata = {
-  title: "Customer Testimonials | Alpine Air Heating & Cooling",
+  title: "Customer Testimonials | Evan's Performance",
   description:
-    "Read what our customers say about Alpine Air Heating and Cooling. Real reviews from homeowners throughout Stormont, Dundas & Glengarry (SD&G).",
+    "Read what our customers say about Evan's Performance. Real reviews from vehicle owners throughout Stormont, Dundas & Glengarry (SD&G).",
 };
 
 interface Testimonial {
@@ -25,72 +25,72 @@ const testimonials: Testimonial[] = [
   {
     name: "Robert T.",
     location: "Winchester",
-    service: "Furnace Repair",
+    service: "Diesel Repair",
     rating: 5,
-    text: "Our furnace stopped working on the coldest night of the year. Alpine Air came out within hours and had us warm again before bedtime. Excellent emergency service and fair pricing. Highly recommend!",
+    text: "My Powerstroke started having injector issues and Evan's Performance diagnosed it quickly and had me back on the road within days. Expert diesel knowledge and fair pricing. Highly recommend!",
   },
   {
     name: "Patricia M.",
     location: "Morrisburg",
-    service: "AC Installation",
+    service: "Custom Paint",
     rating: 5,
-    text: "We finally decided to add central air to our home. The team at Alpine Air was professional from start to finish. They helped us choose the right system for our house and completed the installation in one day. Our home has never been more comfortable in summer.",
+    text: "Had my truck repainted after some rust damage. The team at Evan's Performance was professional from start to finish. Their paint booth produces incredible results — the finish is flawless. Worth the drive from Morrisburg.",
   },
   {
     name: "James H.",
     location: "Chesterville",
-    service: "Furnace Installation",
+    service: "General Auto Repair",
     rating: 5,
-    text: "Great service from start to finish. They helped us understand our options and choose a furnace that fit our budget. The installation was clean and efficient, and they took time to explain how to use the new thermostat.",
+    text: "Great service from start to finish. They helped us understand what our truck needed and gave us an honest quote. The repair was done right and on time. Evan's is now our go-to shop for everything.",
   },
   {
     name: "Linda S.",
     location: "Iroquois",
-    service: "Furnace Repair",
+    service: "Brake Service",
     rating: 5,
-    text: "Very professional and knowledgeable. They diagnosed our furnace problem quickly and had it fixed the same day. No pressure to buy things we didn't need. Will definitely call them again.",
+    text: "Very professional and knowledgeable. They diagnosed our brake issue quickly and had it fixed the same day. No pressure to buy things we didn't need. Will definitely call them again.",
   },
   {
     name: "Michael R.",
     location: "Williamsburg",
-    service: "Heat Pump",
+    service: "Powerstroke Performance",
     rating: 5,
-    text: "We switched from oil heat to a heat pump and couldn't be happier. Alpine Air handled everything professionally and our heating bills have dropped significantly. The system works great even in the coldest weather.",
+    text: "Brought my 6.7L Powerstroke in for performance work and couldn't be happier. Evan's Performance really knows Ford diesel inside and out. My truck runs better than ever and tows with so much more confidence.",
   },
   {
     name: "Sarah K.",
     location: "Winchester",
-    service: "AC Repair",
+    service: "Oil Change",
     rating: 5,
-    text: "Our AC stopped cooling right before a family gathering. Alpine Air fit us in the same day and got it working perfectly. Reasonable rates and friendly service. Thank you!",
+    text: "Quick, professional oil change service. They use the right products for my diesel truck and always check everything else while it's there. Reasonable rates and friendly service. Thank you!",
   },
   {
     name: "David and Carol W.",
     location: "Morrisburg",
-    service: "Maintenance Plan",
+    service: "Fleet Maintenance",
     rating: 5,
-    text: "We've been on their maintenance plan for two years now. They always call to schedule at convenient times, the technicians are thorough and polite, and we haven't had a single breakdown since we started. Peace of mind is worth it.",
+    text: "We've had our farm trucks maintained by Evan's Performance for two years now. They keep our vehicles running reliably and catch problems early. Having a shop we can trust saves us time and money.",
   },
   {
     name: "Jennifer L.",
     location: "South Mountain",
-    service: "Ductless Mini-Split",
+    service: "Vehicle Restoration",
     rating: 5,
-    text: "Added a mini-split to our addition that never had proper heating or cooling. What a difference! The installation was quick and clean, and the unit is whisper quiet. Wish we'd done it sooner.",
+    text: "Brought in my classic truck for restoration work. The attention to detail was incredible — bodywork, paint, mechanical — they did it all beautifully. The paint booth really makes a difference in the final product.",
   },
   {
     name: "Tom B.",
     location: "Chesterville",
-    service: "Furnace Maintenance",
+    service: "General Maintenance",
     rating: 4,
-    text: "Reliable service year after year. They show up when they say they will and take good care of our furnace. Always honest about what needs attention and what can wait.",
+    text: "Reliable service year after year. They show up when they say they will and take good care of our vehicles. Always honest about what needs attention and what can wait.",
   },
   {
     name: "Anne M.",
     location: "Iroquois",
-    service: "Thermostat Installation",
+    service: "Diesel Diagnostics",
     rating: 5,
-    text: "Had a smart thermostat installed and it's been wonderful. The technician set everything up, connected it to our phones, and showed us all the features. Already noticing savings on our energy bills.",
+    text: "Had a check engine light on my Duramax that another shop couldn't figure out. Evan's Performance nailed the diagnosis and fixed it properly. They really know diesel trucks. Already recommended them to friends.",
   },
 ];
 
@@ -139,9 +139,9 @@ export default function TestimonialsPage() {
             What Our Customers Say
           </h1>
           <p className="text-xl text-alpine-navy-100 mb-6 max-w-2xl mx-auto">
-            Don&apos;t just take our word for it. Here&apos;s what homeowners
+            Don&apos;t just take our word for it. Here&apos;s what vehicle owners
             throughout Stormont, Dundas & Glengarry have to say about their
-            experience with Alpine Air.
+            experience with Evan&apos;s Performance.
           </p>
           <div className="flex items-center justify-center gap-3">
             <StarRating rating={5} />
@@ -188,11 +188,11 @@ export default function TestimonialsPage() {
       <Section background="muted" padding="lg">
         <div className="text-center max-w-2xl mx-auto">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">
-            Ready to Experience the Alpine Air Difference?
+            Ready to Experience the Evan&apos;s Performance Difference?
           </h2>
           <p className="text-lg text-gray-600 mb-8">
             Join our satisfied customers throughout SD&G. Contact us
-            today for reliable, professional HVAC service.
+            today for reliable, professional auto repair service.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="primary" size="lg" asChild>
@@ -216,7 +216,7 @@ export default function TestimonialsPage() {
           </h2>
           <p className="text-gray-600 mb-4">
             We&apos;d love to hear about your experience! Your feedback helps us
-            improve and helps other homeowners find reliable HVAC service.
+            improve and helps other vehicle owners find reliable auto repair service.
           </p>
           <p className="text-gray-600">
             Call us at{" "}

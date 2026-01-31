@@ -209,7 +209,7 @@ export default async function LocationServicePage({
                 </h3>
                 <p className="text-gray-600 text-sm mb-4">
                   We proudly serve {locationData.name} and surrounding{" "}
-                  {locationData.region} communities with professional HVAC
+                  {locationData.region} communities with professional auto repair
                   services.
                 </p>
                 <Link
@@ -322,8 +322,8 @@ export default async function LocationServicePage({
             Ready for {service.title} in {locationData.name}?
           </h2>
           <p className="text-xl text-alpine-navy-100 mb-8 max-w-2xl mx-auto">
-            Contact Alpine Air Heating and Cooling today for professional,
-            reliable HVAC service in {locationData.name} and throughout{" "}
+            Contact Evan's Performance today for professional,
+            reliable auto repair service in {locationData.name} and throughout{" "}
             {locationData.region}.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

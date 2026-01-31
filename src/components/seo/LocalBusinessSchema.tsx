@@ -23,7 +23,7 @@ export function LocalBusinessSchema({
 }: LocalBusinessSchemaProps) {
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
-    "@type": "HVACBusiness",
+    "@type": "AutoRepair",
     "@id": `${siteConfig.url}#business`,
     name,
     description,
@@ -136,51 +136,51 @@ export function LocalBusinessSchema({
     ].filter(Boolean),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "HVAC Services",
+      name: "Auto Repair Services",
       itemListElement: [
         {
           "@type": "OfferCatalog",
-          name: "Heating Services",
+          name: "Repair Services",
           itemListElement: [
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Furnace Repair",
+                name: "Diesel Repair",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Furnace Installation",
+                name: "General Auto Repair",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Heat Pump Installation",
+                name: "Brake Service",
               },
             },
           ],
         },
         {
           "@type": "OfferCatalog",
-          name: "Cooling Services",
+          name: "Specialty Services",
           itemListElement: [
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Air Conditioning Repair",
+                name: "Custom Paint & Bodywork",
               },
             },
             {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Air Conditioning Installation",
+                name: "Vehicle Restoration",
               },
             },
           ],

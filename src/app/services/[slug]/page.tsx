@@ -139,7 +139,7 @@ export default async function ServicePage({
             {/* Benefits Section */}
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">
-                Why Choose Alpine Air for {service.title}?
+                Why Choose Evan's Performance for {service.title}?
               </h2>
               <div className="space-y-6">
                 {service.benefits.map((benefit, index) => (
@@ -396,7 +396,7 @@ export default async function ServicePage({
             Ready to Get Started?
           </h2>
           <p className="text-alpine-navy-100 text-lg mb-8 max-w-2xl mx-auto">
-            Contact Alpine Air today for professional {service.title.toLowerCase()} services
+            Contact Evan's Performance today for professional {service.title.toLowerCase()} services
             in North Dundas and South Dundas.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

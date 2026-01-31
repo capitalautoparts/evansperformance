@@ -35,72 +35,60 @@ export const locations: Record<string, LocationData> = {
     slug: "winchester",
     name: "Winchester",
     region: "North Dundas",
-    metaTitle: "HVAC Services in Winchester, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Winchester, Ontario | Evan's Performance",
     metaDescription:
-      "Winchester's trusted HVAC company. Same-day furnace repair, AC installation & heat pumps for North Dundas homes. Family-owned, locally operated. (613) 363-9011.",
-    h1: "HVAC Services in Winchester, Ontario",
+      "Winchester's trusted auto repair shop. Diesel repair, Powerstroke specialists, brake service & general maintenance for North Dundas vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Winchester, Ontario",
     intro:
-      "Alpine Air Heating and Cooling proudly serves Winchester and the surrounding North Dundas community with comprehensive heating and cooling services. As a locally-owned HVAC company, we understand the unique climate challenges of Eastern Ontario and provide solutions designed for our cold winters and humid summers. Whether you need emergency furnace repair, a new air conditioning system, or regular maintenance to keep your equipment running efficiently, our certified technicians deliver prompt, professional service to Winchester homeowners.",
+      "Evan's Performance proudly serves Winchester and the surrounding North Dundas community with comprehensive auto repair services. As a locally-owned shop based nearby in Chesterville, we understand the demands placed on vehicles in rural Eastern Ontario. Whether you need diesel truck repair, brake service, routine maintenance, or performance upgrades, our skilled technicians deliver prompt, professional service to Winchester vehicle owners.",
     localContent:
-      "Winchester serves as the administrative centre of North Dundas Township, with a rich history dating back to the mid-1800s. This vibrant community of approximately 2,200 residents enjoys small-town charm while having access to amenities and services. The local economy includes agriculture, small businesses, and service industries, with many residents commuting to nearby Ottawa for work. Winchester's older housing stock, including many century homes and post-war builds, presents unique HVAC challenges that our experienced team understands well. We've helped countless Winchester homeowners upgrade aging heating systems, add modern air conditioning, and improve indoor air quality. Our familiarity with local building styles means we know which solutions work best for Winchester homes.",
+      "Winchester serves as the administrative centre of North Dundas Township, with a rich history dating back to the mid-1800s. This vibrant community of approximately 2,200 residents enjoys small-town charm while having access to amenities and services. The local economy includes agriculture, small businesses, and service industries, with many residents commuting to nearby Ottawa for work. Winchester's farming community relies heavily on trucks and diesel vehicles for daily operations. From farm trucks hauling equipment to family vehicles navigating rural roads, Winchester drivers need a repair shop that understands their vehicles and their lifestyle. We've serviced countless Winchester vehicles, from Powerstroke diesel trucks to everyday commuters.",
     whyChooseUs: [
       {
-        title: "Local Knowledge and Response",
+        title: "Close to Winchester",
         description:
-          "Based in the North Dundas area, we respond quickly to Winchester service calls. When your furnace stops working on a cold January night, you need a local team who can be there fast, not a company dispatching from Ottawa.",
+          "Based in nearby Chesterville, we respond quickly to Winchester customers. When your truck breaks down or your vehicle needs attention, you need a local shop — not a dealership in Ottawa.",
       },
       {
-        title: "Experience with Local Homes",
+        title: "We Know Your Vehicles",
         description:
-          "Winchester's mix of heritage homes, farmhouses, and modern builds each have different HVAC needs. We've worked on all types and understand the challenges of heating and cooling older structures as well as new construction.",
-      },
-      {
-        title: "Community Commitment",
-        description:
-          "We live and work in this community. Our reputation matters to us, and we build relationships with our customers through honest service and quality work that lasts.",
-      },
-      {
-        title: "Complete HVAC Services",
-        description:
-          "From furnace and AC installation to repairs, maintenance, and indoor air quality solutions, we handle all your heating and cooling needs with one trusted local provider.",
+          "Winchester's mix of farm trucks, diesel pickups, work vehicles, and family cars — we've worked on all of them. We understand what rural Eastern Ontario vehicles go through.",
       },
     ],
     servicesHighlight:
-      "Winchester homeowners trust Alpine Air for furnace installation and repair, air conditioning services, heat pump systems, boiler service, duct cleaning, smart thermostat installation, and annual maintenance plans. We service all major HVAC brands and offer energy-efficient equipment options that help reduce heating and cooling costs.",
+      "Winchester vehicle owners trust Evan's Performance for diesel repair and Powerstroke service, general auto repair, brake service, oil changes, custom paint and bodywork, vehicle restoration, and fleet maintenance. We service all makes and models at our purpose-built Chesterville facility.",
     nearbyCommunities: [
       "Chesterville",
       "Morewood",
+      "Inkerman",
       "Hallville",
       "Mountain",
-      "South Mountain",
-      "Inkerman",
-      "Marionville",
     ],
     faqs: [
       {
-        question: "How quickly can you respond to HVAC emergencies in Winchester?",
+        question: "How quickly can you service my vehicle from Winchester?",
         answer:
-          "We prioritize emergency calls from Winchester and surrounding areas. Our proximity to the community means we can typically respond same-day for urgent heating or cooling failures, with many emergencies addressed within hours.",
+          "We're based in nearby Chesterville, so Winchester is a short drive away. Most scheduled services can be booked within a few days, and we prioritize urgent repairs. Call us at (613) 265-2418.",
       },
       {
-        question: "Do you service older homes in Winchester?",
+        question: "Do you work on older vehicles and trucks from Winchester?",
         answer:
-          "We have extensive experience with Winchester's older homes, including century properties and those with unique layouts. We understand the challenges of adding modern HVAC to older structures and can recommend solutions that work with your home's character.",
+          "Absolutely. We work on vehicles of all ages, from classic trucks to modern vehicles. Our team has experience with older farm trucks, vintage restorations, and everything in between.",
       },
       {
-        question: "What HVAC brands do you recommend for Winchester homes?",
+        question: "What brands and makes do you service for Winchester customers?",
         answer:
-          "We install quality equipment from Lennox, Carrier, Trane, Goodman, and other trusted brands. For Winchester's climate, we often recommend cold-climate heat pumps and high-efficiency furnaces that handle our harsh winters efficiently.",
+          "We service all makes and models. We're especially known for Ford Powerstroke diesel expertise, but we work on Cummins, Duramax, and all gas-powered vehicles — domestic and import.",
       },
       {
-        question: "Do you offer financing for HVAC installation in Winchester?",
+        question: "Do you offer fleet service for Winchester businesses?",
         answer:
-          "Yes, we offer flexible financing options to help Winchester homeowners afford new heating and cooling systems. Contact us to discuss payment plans that fit your budget.",
+          "Yes, we work with local businesses and farms to maintain their vehicle fleets. We can set up scheduled maintenance programs to keep your work vehicles running reliably.",
       },
       {
-        question: "Can you help improve energy efficiency in my Winchester home?",
+        question: "How can I reduce my vehicle maintenance costs?",
         answer:
-          "We help many Winchester homeowners reduce energy bills through high-efficiency equipment, smart thermostats, proper system sizing, and regular maintenance. We can assess your current system and recommend cost-effective improvements.",
+          "Regular preventive maintenance is the best way to avoid expensive repairs. Oil changes, brake inspections, and fluid checks catch small issues before they become big problems. We can set up a maintenance schedule for your vehicle.",
       },
     ],
   },
@@ -109,72 +97,65 @@ export const locations: Record<string, LocationData> = {
     slug: "morrisburg",
     name: "Morrisburg",
     region: "South Dundas",
-    metaTitle: "HVAC Services in Morrisburg, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Morrisburg, Ontario | Evan's Performance",
     metaDescription:
-      "Morrisburg heating & cooling experts. Emergency furnace service, AC installs, oil-to-heat-pump conversions. Serving South Dundas waterfront communities since day one.",
-    h1: "HVAC Services in Morrisburg, Ontario",
+      "Morrisburg auto repair experts. Diesel service, brake repair, general maintenance & custom paint. Serving South Dundas vehicle owners. Call (613) 265-2418.",
+    h1: "Auto Repair Services in Morrisburg, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides professional HVAC services to Morrisburg and the South Dundas community. Located along the scenic St. Lawrence River, Morrisburg experiences the full range of Eastern Ontario weather, from frigid winters to humid summers. Our team delivers reliable heating and cooling solutions tailored to local conditions, helping Morrisburg homeowners stay comfortable year-round while managing energy costs. From routine maintenance to complete system installations, we're your local HVAC experts.",
+      "Evan's Performance provides professional auto repair services to Morrisburg and the South Dundas community. Located along the scenic St. Lawrence River, Morrisburg drivers need reliable vehicles year-round. Our team delivers dependable repair and maintenance services for all types of vehicles, from diesel trucks to family cars. Whether it's routine maintenance or a major repair, we're the shop Morrisburg vehicle owners count on.",
     localContent:
-      "Morrisburg has a fascinating history, with the original village relocated in the 1950s during the St. Lawrence Seaway construction. Today, this community of approximately 2,300 residents serves as a service centre for South Dundas Township. The town's proximity to the St. Lawrence creates unique microclimates, with river influence moderating some temperature extremes but also bringing humidity challenges. Morrisburg's housing includes relocated heritage homes, mid-century builds, and newer construction, each with distinct HVAC considerations. Many homes in the area use oil or propane heat due to limited natural gas availability, though heat pump technology is increasingly popular for reducing fuel dependence. Our experience with Morrisburg homes means we understand these local factors and can recommend appropriate heating and cooling solutions.",
+      "Morrisburg has a fascinating history, with the original village relocated in the 1950s during the St. Lawrence Seaway construction. Today, this community of approximately 2,300 residents serves as a service centre for South Dundas Township. The town's mix of commuters, farmers, and local business owners all depend on reliable transportation. Many Morrisburg residents drive diesel trucks for farm work and towing, while others need dependable daily drivers for commutes along Highway 2 and the 401. Our experience serving South Dundas means we understand the demands placed on vehicles here — from salt-heavy winter roads to gravel farm lanes.",
     whyChooseUs: [
       {
-        title: "Understanding of South Dundas Needs",
+        title: "Diesel & Truck Specialists",
         description:
-          "We know that many Morrisburg homes rely on oil, propane, or electric heat. We help homeowners evaluate options including modern heat pumps that can reduce or eliminate fossil fuel dependence while maintaining comfort.",
+          "Many Morrisburg and South Dundas residents rely on diesel trucks for work. We specialize in Powerstroke, Cummins, and Duramax repair and performance.",
       },
       {
-        title: "Reliable Service You Can Count On",
+        title: "Honest, Local Service",
         description:
-          "When temperatures drop and your heating system fails, you need responsive service. We prioritize emergency calls and work efficiently to restore your comfort quickly.",
+          "We're a local shop that treats every customer like a neighbor. No upselling, no hidden fees — just honest diagnosis and quality repair work.",
       },
       {
-        title: "Energy-Efficient Solutions",
+        title: "Full-Service Auto Repair",
         description:
-          "With varying fuel costs in the South Dundas area, we help homeowners choose equipment and strategies that balance upfront costs with long-term operating expenses.",
-      },
-      {
-        title: "Full-Service HVAC Provider",
-        description:
-          "Installation, repair, maintenance, and air quality services—we handle all your heating and cooling needs with professionalism and expertise.",
+          "From oil changes and brake service to engine repair, custom paint, and vehicle restoration — we handle it all at our purpose-built Chesterville facility.",
       },
     ],
     servicesHighlight:
-      "Morrisburg residents count on Alpine Air for furnace and boiler service, air conditioning installation and repair, cold-climate heat pumps, oil-to-electric conversions, duct cleaning, indoor air quality solutions, and comprehensive maintenance plans. We service all equipment types and help homeowners navigate heating options.",
+      "Morrisburg residents count on Evan's Performance for diesel truck repair, Powerstroke service, general auto maintenance, brake service, oil changes, custom paint and bodywork, vehicle restoration, and fleet service. We work on all makes and models.",
     nearbyCommunities: [
       "Iroquois",
       "Williamsburg",
       "Riverside Heights",
       "Mariatown",
-      "Brinston",
-      "Dixon Corners",
-      "Dundela",
+      "Cardinal",
     ],
     faqs: [
       {
-        question: "Can you convert my oil furnace to a heat pump in Morrisburg?",
+        question: "Do you service diesel trucks from the Morrisburg area?",
         answer:
-          "Yes, we specialize in helping Morrisburg homeowners transition from oil heat to efficient heat pump systems. Modern cold-climate heat pumps work effectively in our winters and can significantly reduce heating costs compared to oil.",
+          "Absolutely. Diesel repair is one of our specialties. We service Powerstroke, Cummins, Duramax, and other diesel platforms. Many South Dundas truck owners bring their vehicles to us for expert diesel service.",
       },
       {
-        question: "Do you service both oil and propane heating systems?",
+        question: "What types of vehicles do you work on?",
         answer:
-          "We service all heating system types common in the Morrisburg area, including oil furnaces, propane systems, and electric heating. We can also help you evaluate switching to more efficient alternatives.",
+          "We service all makes and models — cars, trucks, SUVs, and diesel vehicles. From routine oil changes to complex engine repairs, we handle it all.",
       },
       {
-        question: "What's the best heating option for Morrisburg without natural gas?",
+        question: "How far is your shop from Morrisburg?",
         answer:
-          "Cold-climate heat pumps are increasingly popular in Morrisburg as an efficient alternative to oil or propane. They provide both heating and cooling from one system. We can assess your home and provide recommendations based on your specific situation.",
+          "Our shop is in Chesterville, about a 25-minute drive from Morrisburg via Highway 43. Many South Dundas customers find the drive worthwhile for our expertise and fair pricing.",
       },
       {
-        question: "How does river proximity affect HVAC needs in Morrisburg?",
+        question: "Do you do custom paint work for Morrisburg customers?",
         answer:
-          "The St. Lawrence moderates some temperature extremes but increases humidity. We often recommend whole-home humidity control solutions alongside heating and cooling systems to maintain comfort and protect homes from moisture-related issues.",
+          "Yes, our purpose-built facility includes a professional paint booth. We do collision repair, custom paint, color matching, and show-quality finishes for vehicles of all types.",
       },
       {
-        question: "Do you offer emergency HVAC service to Morrisburg?",
+        question: "Can you work on my farm equipment vehicles?",
         answer:
-          "Yes, we provide emergency heating and cooling service to Morrisburg and throughout South Dundas. We understand that system failures don't wait for convenient times and prioritize urgent calls.",
+          "We specialize in trucks and automotive vehicles. For farm trucks, diesel pickups, and work vehicles, we're your go-to shop. We understand the demands of agricultural work on vehicles.",
       },
     ],
   },
@@ -183,72 +164,65 @@ export const locations: Record<string, LocationData> = {
     slug: "chesterville",
     name: "Chesterville",
     region: "North Dundas",
-    metaTitle: "HVAC Services in Chesterville, Ontario | Alpine Air",
+    metaTitle: "Auto Repair in Chesterville, Ontario | Evan's Performance",
     metaDescription:
-      "Chesterville HVAC services you can count on. Furnace tune-ups, central AC, ductless mini-splits & more. Quick response times for North Dundas village and rural homes.",
-    h1: "HVAC Services in Chesterville, Ontario",
+      "Chesterville's own auto repair shop. Powerstroke specialist, diesel repair, brakes, custom paint booth & full-service maintenance. Visit our new facility! (613) 265-2418.",
+    h1: "Auto Repair Services in Chesterville, Ontario",
     intro:
-      "Alpine Air Heating and Cooling delivers quality HVAC services to Chesterville and the North Dundas area. This welcoming community deserves reliable heating and cooling from technicians who understand local needs. Whether you're dealing with a furnace that won't start, an air conditioner that's not cooling properly, or you're ready to upgrade to more efficient equipment, our team provides the expertise and service Chesterville homeowners depend on. We're committed to honest pricing, quality work, and building lasting relationships with our customers.",
+      "Evan's Performance is Chesterville's hometown auto repair shop. Our purpose-built facility right here in the village features a professional paint booth and fully equipped service bays. Whether you need diesel truck repair, Powerstroke performance work, brake service, custom paint, or just a routine oil change, we're your neighbors and we're here to help. We're committed to honest pricing, quality work, and building lasting relationships with our customers.",
     localContent:
-      "Chesterville is a charming village in North Dundas Township with deep agricultural roots and a strong community spirit. The village sits along the South Nation River, with a mix of historic Main Street buildings and residential neighborhoods that have grown over generations. Chesterville's housing stock includes well-maintained older homes, mid-century family residences, and newer construction on the village edges. Many properties have been updated over the years, sometimes with HVAC additions that weren't originally designed into the homes. Our technicians are experienced with the challenges of adding or upgrading heating and cooling in Chesterville's varied housing, from ensuring proper ductwork design to selecting equipment that fits available spaces.",
+      "Chesterville is a charming village in North Dundas Township with deep agricultural roots and a strong community spirit. The village sits along the South Nation River, with a mix of historic Main Street buildings and residential neighborhoods that have grown over generations. As the home of Evan's Performance, Chesterville residents enjoy the convenience of having a full-service auto repair shop right in their community. Our new purpose-built facility was designed specifically for the work we do — from dedicated diesel service bays to a professional downdraft paint booth for custom and collision work. Whether you're a local farmer needing your truck serviced or a family needing reliable daily transportation, we're right here in your community.",
     whyChooseUs: [
       {
-        title: "Small-Town Service Standards",
+        title: "Right Here in Chesterville",
         description:
-          "We treat every customer the way we'd want to be treated. In a close community like Chesterville, reputation matters, and we earn trust through honest, quality service.",
+          "We're not just serving Chesterville — we're part of Chesterville. Our new purpose-built facility is right in the village, making us the most convenient choice for local vehicle owners.",
       },
       {
-        title: "Quick Local Response",
+        title: "Purpose-Built Facility",
         description:
-          "Being nearby means we can respond quickly when Chesterville residents need us. No waiting for a technician to drive from a distant city—we're local and ready to help.",
+          "Our new shop was designed for professional auto repair. Dedicated diesel bays, a professional paint booth, and modern equipment mean better results for your vehicle.",
       },
       {
-        title: "Experience with Village Homes",
+        title: "Powerstroke & Diesel Experts",
         description:
-          "Chesterville's mix of older and newer homes each present different HVAC opportunities. We've worked throughout the village and understand what solutions work best.",
-      },
-      {
-        title: "Honest Recommendations",
-        description:
-          "We'll tell you what you need, not what costs the most. If a repair makes sense, we'll repair it. If replacement is the better investment, we'll explain why.",
+          "Chesterville's farming community relies on diesel trucks. We specialize in Powerstroke repair and performance, plus all diesel platforms.",
       },
     ],
     servicesHighlight:
-      "Chesterville homeowners rely on Alpine Air for furnace installation, repair, and maintenance, central air conditioning services, heat pump installation, ductless mini-split systems, indoor air quality solutions, and smart thermostat installation. We service all major brands and offer free quotes on new equipment.",
+      "Chesterville vehicle owners rely on Evan's Performance for diesel repair and Powerstroke service, general auto repair and maintenance, brake service, oil changes, custom paint and bodywork, collision repair, vehicle restoration, welding and fabrication, and fleet maintenance. All work done right here in our Chesterville facility.",
     nearbyCommunities: [
       "Winchester",
-      "Finch",
-      "Crysler",
-      "Berwick",
       "Morewood",
-      "Dunbar",
-      "Goldfield",
+      "Finch",
+      "Berwick",
+      "Crysler",
     ],
     faqs: [
       {
-        question: "How soon can you service my HVAC system in Chesterville?",
+        question: "Where exactly is Evan's Performance in Chesterville?",
         answer:
-          "We typically schedule Chesterville service calls within 1-2 business days for non-emergency issues. Emergency heating or cooling failures receive priority response, often same-day.",
+          "We're located right in Chesterville village at our new purpose-built facility. Call us at (613) 265-2418 for directions or to book an appointment.",
       },
       {
-        question: "Do you work on older homes in Chesterville?",
+        question: "What makes your Chesterville shop different?",
         answer:
-          "Yes, we frequently work on Chesterville's older homes. We understand the unique challenges of adding modern HVAC to homes that weren't originally designed for it and can recommend practical solutions.",
+          "Our facility was purpose-built for professional auto repair. We have dedicated diesel service bays, a professional downdraft paint booth, and modern diagnostic equipment. Plus, we're locally owned and operated — you deal directly with the people who work on your vehicle.",
       },
       {
-        question: "What size furnace do I need for my Chesterville home?",
+        question: "Do you do custom paint work in Chesterville?",
         answer:
-          "Furnace sizing depends on your home's square footage, insulation, windows, and other factors. We perform proper load calculations to recommend correctly sized equipment—not too big, not too small—for efficient comfort.",
+          "Yes! Our professional paint booth is one of our biggest advantages. We do collision repair, custom paint jobs, color matching, show-quality finishes, and restoration paintwork — all in-house.",
       },
       {
-        question: "Can you add air conditioning to my Chesterville home?",
+        question: "Can you work on my Powerstroke diesel truck?",
         answer:
-          "Yes, we install central air conditioning and ductless mini-split systems. For homes with existing ductwork, central AC is often straightforward. For homes without ducts, mini-splits provide efficient cooling without major renovation.",
+          "Powerstroke diesel is our specialty. From routine maintenance to performance upgrades and major repairs, we have the expertise and equipment to handle any Powerstroke issue.",
       },
       {
-        question: "Do you offer maintenance plans for Chesterville residents?",
+        question: "Do you offer towing to your Chesterville shop?",
         answer:
-          "Yes, our maintenance plans include scheduled seasonal tune-ups, priority service, and repair discounts. Plans keep your equipment running efficiently and help prevent unexpected breakdowns.",
+          "While we don't operate our own tow trucks, we can recommend local towing services that regularly bring vehicles to our shop. Call us and we'll help coordinate getting your vehicle here.",
       },
     ],
   },
@@ -257,72 +231,65 @@ export const locations: Record<string, LocationData> = {
     slug: "iroquois",
     name: "Iroquois",
     region: "South Dundas",
-    metaTitle: "HVAC Services in Iroquois, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Iroquois, Ontario | Evan's Performance",
     metaDescription:
-      "Iroquois HVAC specialists for Seaway Valley homes. Humidity control, efficient heating options & 24/7 emergency repairs. Understand mid-century homes like yours.",
-    h1: "HVAC Services in Iroquois, Ontario",
+      "Iroquois auto repair specialists. Diesel truck service, brakes, maintenance & custom paint for South Dundas vehicles. Honest work, fair prices. (613) 265-2418.",
+    h1: "Auto Repair Services in Iroquois, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Iroquois with professional heating and cooling services designed for South Dundas residents. This historic village along the St. Lawrence River needs reliable HVAC solutions to handle Eastern Ontario's demanding climate. Our certified technicians provide installation, repair, and maintenance services for all types of heating and cooling equipment. From emergency furnace repairs to planned AC installations, we're the HVAC company Iroquois homeowners trust for quality work and honest service.",
+      "Evan's Performance serves Iroquois with professional auto repair services for South Dundas vehicle owners. This historic Seaway village needs reliable mechanics who understand local vehicles and driving conditions. Our skilled technicians provide repair and maintenance services for all types of vehicles — from diesel work trucks to everyday drivers. When Iroquois residents need quality auto repair, they trust Evan's Performance.",
     localContent:
-      "Iroquois is a historic village in South Dundas Township, relocated to higher ground during the St. Lawrence Seaway construction in the late 1950s. This unique history means much of the village's housing stock dates from the relocation era, with mid-century homes making up a significant portion of residences. The village's location along the St. Lawrence provides beautiful waterfront access but also brings humidity considerations for home comfort. Many Iroquois homes were built before central air conditioning was common, and some still use oil or propane heating. Our team helps homeowners navigate upgrade options, from adding modern cooling to transitioning away from oil heat. We understand Iroquois homes and provide practical recommendations based on each property's characteristics and the homeowner's goals.",
+      "Iroquois is a historic village in South Dundas Township, relocated to higher ground during the St. Lawrence Seaway construction in the late 1950s. This unique history gives the village its distinctive character. Today, Iroquois residents rely on their vehicles for commuting, farm work, and daily life. The combination of highway driving, rural roads, and demanding winter conditions means vehicles need regular maintenance and quality repairs. Many Iroquois residents drive diesel trucks for agricultural work and towing, making our diesel expertise especially valuable for this community.",
     whyChooseUs: [
       {
-        title: "Knowledge of Local Housing",
+        title: "Diesel Truck Experts",
         description:
-          "Iroquois's relocated mid-century homes have specific characteristics we understand well. We know what works in these homes and can recommend appropriate HVAC solutions.",
+          "Iroquois and South Dundas truck owners count on us for Powerstroke, Cummins, and Duramax diesel service. We know diesel inside and out.",
       },
       {
-        title: "Waterfront Climate Expertise",
+        title: "All Makes & Models",
         description:
-          "Living near the St. Lawrence brings humidity challenges. We help Iroquois homeowners manage moisture with proper equipment sizing, humidity control, and ventilation solutions.",
+          "Whether you drive a diesel work truck, a family SUV, or a classic vehicle, our technicians have the skills and equipment to service it properly.",
       },
       {
-        title: "Heating Fuel Flexibility",
+        title: "Quality Work, Fair Prices",
         description:
-          "Whether you're maintaining an oil system, considering propane, or interested in heat pump technology, we work with all fuel types and help you evaluate your options.",
-      },
-      {
-        title: "Dependable Service",
-        description:
-          "When you call Alpine Air, you get responsive service from professionals who care about doing the job right. We stand behind our work and build relationships with our customers.",
+          "We provide honest diagnosis and quality repairs at fair prices. No upselling, no surprises — just good work from people who care.",
       },
     ],
     servicesHighlight:
-      "Iroquois homeowners depend on Alpine Air for furnace repair and installation, air conditioning services, heat pump systems ideal for replacing oil heat, boiler service, duct cleaning, whole-home humidity control, and regular maintenance to keep systems running efficiently.",
+      "Iroquois vehicle owners depend on Evan's Performance for diesel repair and Powerstroke service, general auto maintenance, brake service, oil changes, custom paint and bodywork, vehicle restoration, and fleet maintenance for local businesses.",
     nearbyCommunities: [
       "Morrisburg",
       "Cardinal",
       "Brinston",
-      "Dundela",
-      "Stampville",
-      "Rainsville",
-      "Pleasantville",
+      "Williamsburg",
+      "Riverside Heights",
     ],
     faqs: [
       {
-        question: "Is a heat pump a good option for my Iroquois home?",
+        question: "Do you specialize in any particular vehicle types for Iroquois customers?",
         answer:
-          "Heat pumps work well in Iroquois, providing efficient heating and cooling from one system. Modern cold-climate models handle our winters effectively. They're especially attractive for homes currently using oil or propane heat.",
+          "We're especially known for diesel truck service — Powerstroke, Cummins, and Duramax. But we service all makes and models, from trucks and SUVs to cars and classics.",
       },
       {
-        question: "How do I add air conditioning to my 1950s-60s Iroquois home?",
+        question: "How far is your shop from Iroquois?",
         answer:
-          "Many Iroquois homes from the relocation era can accommodate central AC if ductwork exists or can be added. Ductless mini-splits are another excellent option that provides efficient cooling without major renovation.",
+          "Our shop in Chesterville is about 25 minutes from Iroquois. Many South Dundas customers make the drive for our expertise, especially for diesel and custom work.",
       },
       {
-        question: "Do you service oil furnaces in Iroquois?",
+        question: "Do you do bodywork and paint for Iroquois customers?",
         answer:
-          "Yes, we service oil heating systems common in Iroquois. We can maintain your existing equipment or help you evaluate transitioning to more efficient alternatives like heat pumps.",
+          "Yes, we have a professional paint booth at our Chesterville facility. We handle collision repair, custom paint, restoration finishes, and more.",
       },
       {
-        question: "What about humidity problems in Iroquois homes?",
+        question: "Can you service my vehicle's brakes?",
         answer:
-          "River proximity increases humidity challenges. We recommend whole-home dehumidification, proper AC sizing, and ventilation solutions to manage moisture and maintain comfort in Iroquois homes.",
+          "Absolutely. Brake service is one of our core offerings — pads, rotors, calipers, brake lines, and complete brake system diagnosis and repair.",
       },
       {
-        question: "How can I reduce my heating costs in Iroquois?",
+        question: "Do you offer vehicle inspections?",
         answer:
-          "Options include upgrading to high-efficiency equipment, installing a heat pump, adding a smart thermostat, and ensuring your system is properly maintained. We can assess your situation and recommend cost-effective improvements.",
+          "Yes, we perform thorough vehicle inspections and can help identify issues before they become major problems. Regular inspections are especially important for work trucks and older vehicles.",
       },
     ],
   },
@@ -331,72 +298,65 @@ export const locations: Record<string, LocationData> = {
     slug: "mountain",
     name: "Mountain",
     region: "North Dundas",
-    metaTitle: "HVAC Services in Mountain, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Mountain, Ontario | Evan's Performance",
     metaDescription:
-      "Mountain, ON heating and cooling for rural properties. Propane, oil & heat pump service. Faster response than Ottawa contractors. Farmhouse HVAC specialists.",
-    h1: "HVAC Services in Mountain, Ontario",
+      "Mountain, ON auto repair for rural vehicles. Diesel trucks, farm vehicles & family cars. Faster service than Ottawa shops. Local expertise. (613) 265-2418.",
+    h1: "Auto Repair Services in Mountain, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides reliable HVAC services to Mountain and the surrounding North Dundas area. This rural community deserves professional heating and cooling service from technicians who understand the unique needs of country properties. Whether you need emergency furnace repair, a new air conditioning system, or regular maintenance to keep your equipment running efficiently, our certified team delivers prompt, quality service to Mountain homeowners.",
+      "Evan's Performance provides reliable auto repair services to Mountain and the surrounding North Dundas area. This rural community deserves professional vehicle service from technicians who understand country driving conditions. Whether you need diesel truck repair, brake service, routine maintenance, or custom work, our skilled team delivers prompt, quality service to Mountain vehicle owners.",
     localContent:
-      "Mountain is a rural community in North Dundas Township, characterized by its agricultural heritage and peaceful countryside setting. The area features a mix of historic farmhouses, rural properties, and newer country homes spread across the rolling landscape. Many Mountain properties are larger than typical village lots, with homes that may have additions built over generations. Heating challenges in the area include longer response times from Ottawa-based contractors and homes that weren't originally designed for modern HVAC systems. As a local company, we provide faster service to Mountain residents and understand the specific needs of rural Eastern Ontario homes, from sizing equipment for larger spaces to working with properties that rely on propane, oil, or electric heat.",
+      "Mountain is a rural community in North Dundas Township, characterized by its agricultural heritage and peaceful countryside setting. The area features a mix of historic farmhouses, rural properties, and newer country homes. Mountain residents depend on their vehicles — from diesel trucks hauling farm equipment to family vehicles navigating country roads. The combination of gravel roads, heavy loads, and harsh winters means vehicles in the Mountain area need regular attention from a shop that understands rural driving demands. As a local shop in nearby Chesterville, we provide faster, more accessible service than Ottawa dealerships.",
     whyChooseUs: [
       {
-        title: "Rural Property Expertise",
+        title: "We Understand Rural Vehicles",
         description:
-          "Mountain's country homes and farmhouses have different HVAC needs than village properties. We understand these challenges and provide practical solutions for larger, rural properties.",
+          "Mountain's farm trucks and rural vehicles take a beating. We understand the demands of country driving and know how to keep your vehicles running reliably.",
       },
       {
-        title: "Faster Local Response",
+        title: "Closer Than Ottawa",
         description:
-          "Being based nearby means we can reach Mountain faster than contractors dispatching from Ottawa. When your heat goes out in winter, response time matters.",
+          "Why drive to Ottawa when expert auto repair is available locally? Our Chesterville shop is much closer and provides personalized service.",
       },
       {
-        title: "All Heating Fuel Types",
+        title: "Diesel & Truck Specialists",
         description:
-          "We service propane, oil, and electric heating systems common in rural areas. We also install heat pumps for homeowners looking to reduce fuel costs.",
-      },
-      {
-        title: "Honest Country Service",
-        description:
-          "We provide straightforward recommendations and fair pricing. No unnecessary upselling—just honest advice about what your home needs.",
+          "We service diesel trucks of all makes — Powerstroke, Cummins, Duramax — plus all gas vehicles. From routine maintenance to major repairs.",
       },
     ],
     servicesHighlight:
-      "Mountain homeowners trust Alpine Air for furnace installation and repair, air conditioning services, heat pump systems, propane and oil heating service, duct cleaning, smart thermostats, and maintenance plans that keep rural homes comfortable year-round.",
+      "Mountain vehicle owners trust Evan's Performance for diesel repair, Powerstroke service, general auto maintenance, brake service, oil changes, custom paint and bodywork, vehicle restoration, welding, and fleet maintenance for farm operations.",
     nearbyCommunities: [
       "South Mountain",
-      "Inkerman",
       "Hallville",
       "Winchester",
+      "Inkerman",
       "Kemptville",
-      "Oxford Mills",
-      "Burritts Rapids",
     ],
     faqs: [
       {
-        question: "Do you service rural properties in Mountain?",
+        question: "How far is your shop from Mountain?",
         answer:
-          "Yes, we regularly service rural homes and farms throughout the Mountain area. We understand the unique needs of country properties including larger heating requirements and various fuel types.",
+          "Our Chesterville shop is a short drive from the Mountain area — much closer than driving to Ottawa or Kemptville for quality auto repair.",
       },
       {
-        question: "What heating options work best for Mountain homes?",
+        question: "Do you work on farm trucks from the Mountain area?",
         answer:
-          "Many Mountain homes use propane or oil heat. We also install cold-climate heat pumps that work efficiently in our winters and can reduce dependence on delivered fuels. The best option depends on your specific property and preferences.",
+          "Absolutely. Farm trucks and diesel vehicles are a big part of what we do. We understand the demands of agricultural use and keep farm vehicles running reliably.",
       },
       {
-        question: "How quickly can you respond to emergencies in Mountain?",
+        question: "Can you do rust repair on Mountain-area vehicles?",
         answer:
-          "As a local company, we can typically respond to Mountain emergencies faster than Ottawa-based contractors. We prioritize heating emergencies, especially during cold weather.",
+          "Yes, rust repair and prevention is important for rural vehicles. We do bodywork, welding, and have a professional paint booth for complete rust repair and refinishing.",
       },
       {
-        question: "Can you install central air in older Mountain farmhouses?",
+        question: "Do you service older trucks and vehicles?",
         answer:
-          "Yes, we've added air conditioning to many older rural homes. Depending on your existing setup, we may recommend central AC with new ductwork or ductless mini-splits that don't require ducts.",
+          "We work on vehicles of all ages. From vintage trucks to modern vehicles, our team has the experience to diagnose and repair them properly.",
       },
       {
-        question: "Do you offer maintenance plans for Mountain residents?",
+        question: "What are your shop hours for Mountain customers?",
         answer:
-          "Yes, our maintenance plans include scheduled seasonal tune-ups with priority service and repair discounts. Regular maintenance is especially important for rural properties to prevent inconvenient breakdowns.",
+          "We're open Monday through Friday, with Saturday hours available. Call (613) 265-2418 to book an appointment or check availability.",
       },
     ],
   },
@@ -405,72 +365,65 @@ export const locations: Record<string, LocationData> = {
     slug: "south-mountain",
     name: "South Mountain",
     region: "North Dundas",
-    metaTitle: "HVAC Services in South Mountain, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in South Mountain, Ontario | Evan's Performance",
     metaDescription:
-      "South Mountain's local HVAC team. Gas, propane & oil heating service plus AC and heat pumps. Honest quotes, responsive service. North Dundas comfort specialists.",
-    h1: "HVAC Services in South Mountain, Ontario",
+      "South Mountain's local auto repair team. Diesel trucks, brake service, general maintenance & custom paint. Honest quotes, fair prices. (613) 265-2418.",
+    h1: "Auto Repair Services in South Mountain, Ontario",
     intro:
-      "Alpine Air Heating and Cooling delivers professional HVAC services to South Mountain and the North Dundas community. This charming village and surrounding area needs dependable heating and cooling solutions to handle Eastern Ontario's demanding climate. Our certified technicians provide installation, repair, and maintenance for all types of heating and cooling equipment. From emergency furnace repairs to planned system upgrades, we're the HVAC company South Mountain residents trust for quality workmanship and honest service.",
+      "Evan's Performance delivers professional auto repair services to South Mountain and the North Dundas community. This charming village and surrounding area needs dependable vehicle service from mechanics who understand rural driving conditions. Our skilled technicians handle everything from diesel truck repair to routine maintenance, custom paint, and vehicle restoration. We're the shop South Mountain residents trust for quality work and honest service.",
     localContent:
-      "South Mountain is a small village in North Dundas Township with a welcoming rural character. The community serves as a hub for the surrounding agricultural area, with local businesses and services supporting nearby farms and rural residents. Housing in South Mountain ranges from village homes along the main streets to country properties on the outskirts. Many homes in the area were built decades ago and have been updated over time, sometimes with HVAC systems added after original construction. The area's mix of natural gas, propane, and oil heating means homeowners benefit from a contractor experienced with all fuel types. Our familiarity with South Mountain homes helps us recommend practical heating and cooling solutions that fit both the properties and the budgets of local residents.",
+      "South Mountain is a small village in North Dundas Township with a welcoming rural character. The community serves as a hub for the surrounding agricultural area, with local businesses and services supporting nearby farms and rural residents. South Mountain vehicles endure demanding conditions — gravel roads, heavy towing loads, salt-heavy winters, and long commutes. Whether it's a diesel work truck, a family minivan, or a classic pickup, vehicles in this area need a reliable local mechanic. Our Chesterville shop is conveniently close and provides the full range of auto repair services South Mountain drivers need.",
     whyChooseUs: [
       {
-        title: "Local Community Knowledge",
+        title: "Local & Accessible",
         description:
-          "We know South Mountain and its mix of village and rural properties. This local knowledge helps us recommend the right solutions for each home.",
+          "Our Chesterville shop is a short drive from South Mountain — much closer than heading to Ottawa or Brockville for vehicle service.",
       },
       {
-        title: "All Fuel Types Serviced",
+        title: "Full-Service Facility",
         description:
-          "Whether your home uses natural gas, propane, oil, or electric heat, we service and install all types of heating equipment common in the South Mountain area.",
+          "Our purpose-built shop handles everything: diesel repair, general maintenance, brakes, custom paint, bodywork, and restoration. One shop for all your vehicle needs.",
       },
       {
-        title: "Responsive Service",
+        title: "Honest & Transparent",
         description:
-          "Our proximity to South Mountain means faster response times than waiting for contractors from larger centers. We prioritize local customers.",
-      },
-      {
-        title: "Fair, Transparent Pricing",
-        description:
-          "We provide honest quotes and explain your options clearly. No pressure tactics—just straightforward information to help you make good decisions.",
+          "We diagnose the problem, explain your options, and give you a fair quote. No pressure, no upselling — just honest auto repair.",
       },
     ],
     servicesHighlight:
-      "South Mountain residents count on Alpine Air for furnace repair and installation, central air conditioning, cold-climate heat pumps, ductless mini-splits, boiler service, duct cleaning, indoor air quality solutions, and comprehensive maintenance plans.",
+      "South Mountain residents count on Evan's Performance for diesel repair, Powerstroke service, general auto maintenance, brake service, oil changes, custom paint and bodywork, collision repair, vehicle restoration, and fleet maintenance.",
     nearbyCommunities: [
       "Mountain",
       "Inkerman",
       "Hallville",
       "Winchester",
       "Kemptville",
-      "Spencerville",
-      "Shanly",
     ],
     faqs: [
       {
-        question: "What HVAC services do you offer in South Mountain?",
+        question: "What auto repair services do you offer for South Mountain?",
         answer:
-          "We provide complete heating and cooling services including furnace and AC installation, repair, and maintenance. We also install heat pumps, service boilers, clean ducts, and offer indoor air quality solutions.",
+          "We provide complete auto repair services including diesel truck service, general maintenance, brake repair, oil changes, custom paint and bodywork, collision repair, vehicle restoration, and welding. We service all makes and models.",
       },
       {
-        question: "Do you service propane and oil heating in South Mountain?",
+        question: "Do you work on diesel trucks from the South Mountain area?",
         answer:
-          "Yes, we service all heating fuel types common in the South Mountain area including natural gas, propane, and oil systems. We can also help you evaluate switching to more efficient options.",
+          "Yes, diesel repair is one of our specialties. We service Powerstroke, Cummins, Duramax, and other diesel platforms. Many South Mountain farmers and truck owners rely on us for their diesel service.",
       },
       {
-        question: "How can I improve my home's energy efficiency?",
+        question: "How can I keep my vehicle maintenance costs down?",
         answer:
-          "Options include upgrading to high-efficiency heating equipment, installing a heat pump for heating and cooling, adding a smart thermostat, and ensuring regular maintenance. We can assess your specific situation and recommend practical improvements.",
+          "Regular preventive maintenance is the most cost-effective approach. Oil changes, brake inspections, fluid checks, and catching small issues early all save money in the long run. We can set up a maintenance schedule for your vehicle.",
       },
       {
-        question: "Do you provide emergency HVAC service to South Mountain?",
+        question: "Can you do bodywork and paint for South Mountain customers?",
         answer:
-          "Yes, we offer emergency heating and cooling service throughout the South Mountain area. Heating emergencies receive priority response, especially during cold weather.",
+          "Yes, our professional paint booth and bodywork capabilities are a big advantage. We handle collision repair, rust repair, custom paint, and show-quality finishes.",
       },
       {
-        question: "Can you add air conditioning to my South Mountain home?",
+        question: "Do you provide estimates before starting work?",
         answer:
-          "Yes, we install central air conditioning and ductless mini-split systems. The best option depends on whether your home has existing ductwork and your specific cooling needs.",
+          "Always. We diagnose the issue, explain what's needed, and provide a clear quote before starting any repair work. No surprises.",
       },
     ],
   },
@@ -479,72 +432,65 @@ export const locations: Record<string, LocationData> = {
     slug: "williamsburg",
     name: "Williamsburg",
     region: "South Dundas",
-    metaTitle: "HVAC Services in Williamsburg, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Williamsburg, Ontario | Evan's Performance",
     metaDescription:
-      "Based in Williamsburg, serving our neighbors with honest HVAC work. Furnace repair, cooling installs & heat pump experts. Your local heating contractor. Call today.",
-    h1: "HVAC Services in Williamsburg, Ontario",
+      "Williamsburg auto repair from local experts. Diesel truck service, brakes, maintenance & custom paint. Serving South Dundas vehicle owners. (613) 265-2418.",
+    h1: "Auto Repair Services in Williamsburg, Ontario",
     intro:
-      "Alpine Air Heating and Cooling proudly serves Williamsburg with comprehensive heating and cooling services. Based in the Williamsburg area, we understand the needs of South Dundas homeowners and provide reliable HVAC solutions for our harsh winters and humid summers. Our certified technicians deliver professional installation, repair, and maintenance services for all types of heating and cooling equipment. When you need HVAC service in Williamsburg, you're calling your local experts.",
+      "Evan's Performance proudly serves Williamsburg with comprehensive auto repair services. This South Dundas community along Highway 31 needs reliable vehicle service, and our Chesterville shop delivers. From diesel truck repair and brake service to custom paint and vehicle restoration, our skilled technicians provide professional work at fair prices. When you need auto repair in Williamsburg, you're calling local experts who care about quality.",
     localContent:
-      "Williamsburg is a historic community in South Dundas Township with roots dating back to the Loyalist settlement era. Today, this village along Highway 31 serves residents with local businesses and community services while maintaining its rural character. Williamsburg's housing stock includes historic homes, mid-century family residences, and newer construction. Many properties in the area rely on propane or oil heat due to limited natural gas infrastructure, making heating fuel costs a significant consideration for homeowners. The community's location between Ottawa and the St. Lawrence means residents experience both the region's harsh winters and summer humidity. Our experience with Williamsburg homes helps us recommend heating and cooling solutions that address these local conditions while managing energy costs.",
+      "Williamsburg is a historic community in South Dundas Township with roots dating back to the Loyalist settlement era. Today, this village along Highway 31 serves residents with local businesses and community services while maintaining its rural character. Williamsburg drivers face the same challenges as all Eastern Ontario motorists — harsh winters, salt-covered roads, and the demands of rural and agricultural driving. Many residents depend on trucks and diesel vehicles for farm work and trades. Our proximity in Chesterville means Williamsburg customers get local, accessible service without the long drive to a city dealership.",
     whyChooseUs: [
       {
-        title: "Your Local HVAC Company",
+        title: "Your Local Auto Repair Shop",
         description:
-          "We're based in the Williamsburg area and committed to serving our neighbors with professional, reliable HVAC service.",
+          "We're based in nearby Chesterville and committed to serving our South Dundas neighbors with professional, reliable auto repair service.",
       },
       {
-        title: "Understanding of Local Conditions",
+        title: "Diesel & Performance Specialists",
         description:
-          "We know the heating challenges of South Dundas, from cold winters to limited natural gas availability. We help homeowners find practical solutions.",
+          "From Powerstroke diesel trucks to performance upgrades, we have the expertise and equipment to handle specialized work that other shops can't.",
       },
       {
-        title: "Heat Pump Specialists",
+        title: "Complete Auto Repair Services",
         description:
-          "For homes using propane or oil, we specialize in cold-climate heat pumps that can significantly reduce heating costs while providing air conditioning.",
-      },
-      {
-        title: "Complete HVAC Services",
-        description:
-          "From installation to repair to maintenance, we handle all your heating and cooling needs with one trusted local provider.",
+          "General maintenance, diesel service, brakes, custom paint, bodywork, restoration — we handle everything at our purpose-built facility.",
       },
     ],
     servicesHighlight:
-      "Williamsburg homeowners rely on Alpine Air for furnace installation and repair, air conditioning services, cold-climate heat pumps, propane and oil system service, boiler maintenance, duct cleaning, indoor air quality solutions, and maintenance plans that keep homes comfortable year-round.",
+      "Williamsburg vehicle owners rely on Evan's Performance for diesel repair and Powerstroke service, general auto maintenance, brake service, oil changes, custom paint and bodywork, collision repair, vehicle restoration, and fleet maintenance.",
     nearbyCommunities: [
       "Morrisburg",
       "Chesterville",
       "Winchester",
-      "Elma",
-      "Dunbar",
-      "Grantley",
-      "Boucks Hill",
+      "Iroquois",
+      "Brinston",
     ],
     faqs: [
       {
-        question: "Are you really based in Williamsburg?",
+        question: "Is Evan's Performance a local shop near Williamsburg?",
         answer:
-          "Yes, Alpine Air Heating and Cooling is based in the Williamsburg area. We're your local HVAC company, committed to serving South Dundas and North Dundas communities.",
+          "Yes, we're based in Chesterville, just a short drive from Williamsburg. We serve all of South Dundas and North Dundas with quality auto repair services.",
       },
       {
-        question: "What heating options do you recommend for Williamsburg homes?",
+        question: "What makes you different from other auto repair shops?",
         answer:
-          "For homes without natural gas, we often recommend cold-climate heat pumps that provide efficient heating and cooling. We also service and install propane and oil heating systems. The best choice depends on your specific situation.",
+          "Our purpose-built facility with a professional paint booth, our Powerstroke diesel expertise, and our commitment to honest pricing and quality work set us apart. We're a local shop that takes pride in every job.",
       },
       {
-        question: "Can heat pumps really handle Williamsburg winters?",
+        question: "Do you work on all vehicle makes and models?",
         answer:
-          "Yes, modern cold-climate heat pumps are designed to work efficiently in temperatures well below freezing. Many Williamsburg homeowners have successfully switched from oil or propane to heat pumps as their primary heating source.",
+          "Yes, we service all makes and models — domestic and import, gas and diesel. We're known for diesel truck expertise but work on everything from compact cars to heavy-duty trucks.",
       },
       {
-        question: "Do you offer emergency service in Williamsburg?",
+        question: "Can you handle collision repair for Williamsburg vehicles?",
         answer:
-          "Absolutely. Being local means we can respond quickly to Williamsburg heating and cooling emergencies. We prioritize emergency calls, especially during extreme weather.",
+          "Yes, we do collision repair including bodywork, panel replacement, and professional paint refinishing in our paint booth. We restore vehicles to their pre-collision condition.",
       },
       {
-        question: "How can I reduce my heating costs in Williamsburg?",
+        question: "How do I book an appointment from Williamsburg?",
         answer:
-          "Options include upgrading to more efficient equipment, installing a heat pump, adding a smart thermostat, and maintaining your system properly. We can assess your home and recommend the most cost-effective improvements.",
+          "Call us at (613) 265-2418 or email info@evansperformance.ca. We'll schedule a convenient time for your service or repair.",
       },
     ],
   },
@@ -553,72 +499,65 @@ export const locations: Record<string, LocationData> = {
     slug: "brinston",
     name: "Brinston",
     region: "South Dundas",
-    metaTitle: "HVAC Services in Brinston, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Brinston, Ontario | Evan's Performance",
     metaDescription:
-      "Brinston area farms and country homes deserve reliable HVAC. We service all fuel types, respond faster than city contractors. South Dundas rural heating pros.",
-    h1: "HVAC Services in Brinston, Ontario",
+      "Brinston auto repair from a nearby shop. Diesel trucks, general maintenance, brakes & custom paint for rural South Dundas vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Brinston, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides reliable HVAC services to Brinston and the surrounding South Dundas area. This rural community deserves professional heating and cooling service from technicians who understand country properties and respond quickly when needed. Whether you're dealing with a heating emergency, planning a system upgrade, or need routine maintenance, our certified team delivers quality service to Brinston homeowners.",
+      "Evan's Performance serves Brinston and the surrounding South Dundas area with professional auto repair services. This rural community between Morrisburg and Iroquois needs reliable vehicle service from a shop that understands country driving. From diesel truck repair to brake service and routine maintenance, our technicians keep Brinston vehicles running strong.",
     localContent:
-      "Brinston is a small rural community in South Dundas Township, situated in the agricultural heartland between Morrisburg and Iroquois. The area is characterized by farmland, country properties, and a close-knit community atmosphere. Housing in Brinston ranges from historic farmhouses to more modern rural homes, with many properties on larger lots than typical village homes. Like much of rural South Dundas, many Brinston homes rely on propane or oil heating, and properties may have been built before central air conditioning was common. Our experience with rural South Dundas properties means we understand these unique circumstances and can recommend practical heating and cooling solutions that work for country homes and budgets.",
+      "Brinston is a small rural community in South Dundas Township, situated in the agricultural heartland between Morrisburg and Iroquois. The area is characterized by farmland, country properties, and a close-knit community atmosphere. Brinston residents depend heavily on their vehicles — especially diesel trucks for farm work and towing. Rural roads, gravel, heavy loads, and harsh winters all take their toll on vehicles. Our Chesterville shop provides accessible, quality auto repair for Brinston residents without the long drive to a city shop.",
     whyChooseUs: [
       {
-        title: "Rural Property Experience",
+        title: "Rural Vehicle Experts",
         description:
-          "We regularly service farms and country homes throughout South Dundas. We understand the unique HVAC needs of rural properties.",
+          "We understand the demands placed on rural vehicles. Farm trucks, work vehicles, and daily drivers all get the expert attention they need.",
       },
       {
-        title: "Quick Local Response",
+        title: "Diesel Specialists",
         description:
-          "As a nearby contractor, we can reach Brinston faster than companies dispatching from Ottawa. When your heat fails in January, that matters.",
+          "Many Brinston residents drive diesel trucks. We specialize in Powerstroke, Cummins, and Duramax service and repair.",
       },
       {
-        title: "All Fuel Types",
+        title: "Full-Service Shop",
         description:
-          "We service propane, oil, and electric heating systems common in rural areas. We also install efficient heat pumps for homeowners looking for alternatives.",
-      },
-      {
-        title: "Practical Solutions",
-        description:
-          "We focus on what works for your property and budget. Honest recommendations without pressure to buy more than you need.",
+          "Diesel repair, general maintenance, brakes, custom paint, bodywork, and restoration — all at our purpose-built Chesterville facility.",
       },
     ],
     servicesHighlight:
-      "Brinston residents depend on Alpine Air for furnace repair and installation, air conditioning services, heat pump systems for rural properties, propane and oil heating service, duct cleaning, and maintenance plans designed for country homes.",
+      "Brinston residents depend on Evan's Performance for diesel repair, general auto maintenance, brake service, oil changes, custom paint and bodywork, vehicle restoration, and fleet maintenance for farm operations.",
     nearbyCommunities: [
+      "Williamsburg",
       "Iroquois",
       "Morrisburg",
-      "Williamsburg",
       "Dixon Corners",
-      "Dundela",
-      "Rainsville",
-      "Stampville",
+      "Inkerman",
     ],
     faqs: [
       {
-        question: "Do you service farms and rural properties in Brinston?",
+        question: "Do you service vehicles from the Brinston area?",
         answer:
-          "Yes, we regularly work on farms and country properties throughout the Brinston area. We understand the unique heating and cooling needs of rural homes.",
+          "Absolutely. Brinston is within our regular service area. Our Chesterville shop is a convenient drive from Brinston, and many South Dundas customers rely on us.",
       },
       {
-        question: "What heating systems do you recommend for Brinston homes?",
+        question: "Can you work on my diesel truck?",
         answer:
-          "The best system depends on your specific situation. We work with propane, oil, and electric heating. Many rural homeowners are also considering heat pumps as an efficient alternative to delivered fuels.",
+          "Yes, diesel trucks are one of our specialties. We service Powerstroke, Cummins, Duramax, and other diesel platforms — from routine maintenance to major repairs.",
       },
       {
-        question: "How fast can you respond to heating emergencies in Brinston?",
+        question: "What should I do if my vehicle breaks down near Brinston?",
         answer:
-          "Being local, we can typically respond to Brinston emergencies faster than Ottawa-based contractors. We prioritize heating emergencies, especially during cold weather.",
+          "Call us at (613) 265-2418. We can recommend towing services to get your vehicle to our shop, and we'll prioritize your repair.",
       },
       {
-        question: "Can you add air conditioning to older Brinston homes?",
+        question: "Do you do rust repair for rural vehicles?",
         answer:
-          "Yes, we install central air conditioning and ductless mini-splits. For homes without existing ductwork, mini-splits often provide the best combination of efficiency and ease of installation.",
+          "Yes, rust repair is common for rural Eastern Ontario vehicles. We do bodywork, welding, and professional paint refinishing to address rust damage.",
       },
       {
-        question: "Do you offer maintenance plans for Brinston residents?",
+        question: "Can you service my farm's fleet of vehicles?",
         answer:
-          "Yes, our maintenance plans include scheduled seasonal service with priority response and repair discounts. Regular maintenance is especially valuable for rural properties where unexpected breakdowns are particularly inconvenient.",
+          "Yes, we work with farms and businesses to maintain vehicle fleets. We can set up maintenance schedules to keep your work vehicles reliable and minimize downtime.",
       },
     ],
   },
@@ -645,46 +584,46 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Inkerman",
     region: "North Dundas",
     nearestPrimary: "winchester",
-    metaTitle: "HVAC Services in Inkerman, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Inkerman, Ontario | Evan's Performance",
     metaDescription:
-      "Inkerman heating service from a nearby team. Furnace repairs, AC installs & heat pumps for rural North Dundas. Quick response, fair pricing. Book your appointment.",
-    h1: "HVAC Services in Inkerman, Ontario",
+      "Inkerman auto repair from a nearby shop. Diesel trucks, brakes, general maintenance & custom paint for rural North Dundas vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Inkerman, Ontario",
     intro:
-      "Alpine Air Heating and Cooling proudly serves Inkerman and the surrounding North Dundas area with professional heating and cooling services. This rural community between Winchester and South Mountain deserves reliable HVAC service from a local company that responds quickly and understands country properties. Whether you need furnace repair, air conditioning installation, or regular maintenance, our certified technicians provide quality service to Inkerman homeowners. We work with all heating fuel types common in the area and help homeowners find practical solutions for their comfort needs.",
+      "Evan's Performance proudly serves Inkerman and the surrounding North Dundas area with professional auto repair services. This rural community between Winchester and South Mountain deserves reliable vehicle service from a local shop that responds quickly and understands country vehicles. Whether you need diesel truck repair, brake service, or routine maintenance, our skilled technicians provide quality service to Inkerman vehicle owners.",
     localDescription:
-      "Inkerman is a small crossroads community in North Dundas Township, located along County Road 31 between Winchester and South Mountain. The area is characterized by productive farmland and rural residential properties. Many Inkerman homes rely on propane or oil heating due to limited natural gas infrastructure, making efficient heating choices particularly important for managing energy costs through our cold winters.",
+      "Inkerman is a small crossroads community in North Dundas Township, located along County Road 31 between Winchester and South Mountain. The area is characterized by productive farmland and rural residential properties. Many Inkerman residents rely on diesel trucks and work vehicles for their livelihoods, making quality auto repair service essential for keeping operations running smoothly.",
     services: [
-      "Emergency furnace repair with fast rural response times",
-      "Central air conditioning installation and service",
-      "Cold-climate heat pumps to reduce propane/oil dependence",
-      "Duct cleaning for country homes with dusty conditions",
-      "Annual maintenance plans with priority scheduling",
+      "Diesel truck repair and Powerstroke service",
+      "General auto repair and maintenance",
+      "Brake service and inspection",
+      "Oil changes for all vehicle types",
+      "Custom paint and bodywork at our paint booth facility",
     ],
     faqs: [
       {
-        question: "Do you provide HVAC service to Inkerman?",
+        question: "Do you provide auto repair service for Inkerman vehicles?",
         answer:
-          "Yes, Inkerman is within our regular service area. We provide furnace repair, AC installation, heat pump service, and maintenance to homes throughout the Inkerman area.",
+          "Yes, Inkerman is within our regular service area. We provide diesel repair, general maintenance, brake service, and more to vehicle owners throughout the Inkerman area.",
       },
       {
-        question: "How quickly can you respond to Inkerman?",
+        question: "How quickly can you service my vehicle from Inkerman?",
         answer:
-          "As a local company, we can typically reach Inkerman faster than Ottawa-based contractors. We prioritize heating emergencies and often provide same-day service.",
+          "As a local shop in Chesterville, we're close to Inkerman. Most scheduled services can be booked within a few days. Call (613) 265-2418 to book.",
       },
       {
-        question: "What heating systems do you service in Inkerman?",
+        question: "What types of vehicles do you service in Inkerman?",
         answer:
-          "We service all heating types including propane, oil, electric, and natural gas systems. We also install efficient heat pumps for homeowners looking to reduce fuel costs.",
+          "We service all makes and models — diesel trucks, gas vehicles, cars, SUVs, and more. Our Powerstroke diesel expertise is especially popular with Inkerman truck owners.",
       },
       {
-        question: "Can you help reduce my heating costs in Inkerman?",
+        question: "Can you help reduce my vehicle maintenance costs?",
         answer:
-          "Yes, we help many rural homeowners reduce heating costs through high-efficiency equipment upgrades, heat pump installations, smart thermostats, and regular maintenance that keeps systems running efficiently.",
+          "Regular preventive maintenance is the best way to avoid expensive repairs. Oil changes, brake inspections, and fluid checks catch issues early. We can set up a maintenance schedule for your vehicle.",
       },
       {
-        question: "Do you work on older farmhouses in the Inkerman area?",
+        question: "Do you work on older farm trucks in the Inkerman area?",
         answer:
-          "Absolutely. We have extensive experience with older rural homes and understand their unique heating challenges. We can recommend solutions that work with your home's characteristics and your budget.",
+          "Absolutely. We work on vehicles of all ages, including older farm trucks and classic vehicles. Our team has experience with a wide range of vehicles.",
       },
     ],
   },
@@ -694,46 +633,46 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Hallville",
     region: "North Dundas",
     nearestPrimary: "mountain",
-    metaTitle: "HVAC Services in Hallville, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Hallville, Ontario | Evan's Performance",
     metaDescription:
-      "Hallville HVAC help when you need it. Furnace diagnostics, cooling systems & boiler service for homes near Mountain and Kemptville. Certified local technicians.",
-    h1: "HVAC Services in Hallville, Ontario",
+      "Hallville auto repair from local experts. Diesel service, brakes, oil changes & custom paint for vehicles near Mountain and Kemptville. (613) 265-2418.",
+    h1: "Auto Repair Services in Hallville, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides professional HVAC services to Hallville and the surrounding North Dundas community. Located in the rural area between Mountain and Kemptville, Hallville residents benefit from our local presence and quick response times. We service all types of heating and cooling equipment, from furnaces and air conditioners to heat pumps and boilers. Our experienced technicians understand the needs of rural properties and provide honest, reliable service to Hallville homeowners.",
+      "Evan's Performance provides professional auto repair services to Hallville and the surrounding North Dundas community. Located between Mountain and Kemptville, Hallville residents benefit from our local presence and quality workmanship. We service all types of vehicles, from diesel trucks to family cars, with honest pricing and reliable results.",
     localDescription:
-      "Hallville is a quiet rural hamlet in North Dundas Township, situated in the rolling farmland between Mountain and Kemptville. The community features a mix of century-old farmsteads and newer rural homes on larger properties. Its location near the border of North Grenville means residents sometimes find it challenging to get timely service from contractors based in more distant areas—which is where our local presence makes a real difference.",
+      "Hallville is a small community in North Dundas Township between Mountain and Kemptville. The surrounding agricultural area means many residents depend on trucks and work vehicles. Our Chesterville shop provides accessible, quality auto repair without the need to drive to Ottawa or Kemptville.",
     services: [
-      "Furnace repair and installation for all fuel types",
-      "Central and ductless air conditioning systems",
-      "Heat pump installation for energy-efficient heating and cooling",
-      "Boiler service and maintenance",
-      "Indoor air quality solutions including filtration and humidity control",
+      "Diesel truck repair and Powerstroke service",
+      "General auto repair and routine maintenance",
+      "Brake inspection and service",
+      "Oil changes for all vehicle types",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you service the Hallville area?",
+        question: "Do you service vehicles from the Hallville area?",
         answer:
-          "Yes, Hallville is within our service area. We regularly provide heating and cooling services to homes in and around Hallville.",
+          "Yes, Hallville is within our service area. Our Chesterville shop is a convenient drive from Hallville.",
       },
       {
-        question: "What services do you offer in Hallville?",
+        question: "What auto repair services do you offer?",
         answer:
-          "We offer complete HVAC services including furnace and AC installation, repair, and maintenance. We also install heat pumps, service boilers, and provide indoor air quality solutions.",
+          "We offer complete auto repair services including diesel truck service, general maintenance, brake repair, oil changes, custom paint and bodywork, and vehicle restoration.",
       },
       {
-        question: "Can you help reduce heating costs for Hallville homes?",
+        question: "Can you help reduce my repair costs?",
         answer:
-          "Yes, we help homeowners evaluate options including high-efficiency equipment, heat pumps, smart thermostats, and proper maintenance to reduce energy costs.",
+          "Regular preventive maintenance catches small issues before they become expensive repairs. We can set up a maintenance schedule tailored to your vehicle and driving habits.",
       },
       {
-        question: "Do you service boilers in the Hallville area?",
+        question: "Do you work on both cars and trucks?",
         answer:
-          "Yes, we service hot water and steam boilers. Whether you need maintenance, repair, or are considering upgrading to a more efficient system, we can help.",
+          "Yes, we service all makes and models — from compact cars to heavy-duty diesel trucks. Every vehicle gets quality attention.",
       },
       {
-        question: "How far is Hallville from your service base?",
+        question: "How do I book an appointment?",
         answer:
-          "Hallville is well within our regular service area. Being based locally means we can respond to Hallville calls much faster than contractors coming from Ottawa or other distant locations.",
+          "Call us at (613) 265-2418 or email info@evansperformance.ca to schedule your service appointment.",
       },
     ],
   },
@@ -743,46 +682,46 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Morewood",
     region: "North Dundas",
     nearestPrimary: "chesterville",
-    metaTitle: "HVAC Services in Morewood, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Morewood, Ontario | Evan's Performance",
     metaDescription:
-      "Morewood residents: get heating and cooling service from a local company. Emergency furnace repair, AC installation, propane system service. We're just down the road.",
-    h1: "HVAC Services in Morewood, Ontario",
+      "Morewood residents: auto repair from your neighbor in Chesterville. Diesel trucks, brakes, oil changes & custom paint. Just down the road. (613) 265-2418.",
+    h1: "Auto Repair Services in Morewood, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Morewood with reliable heating and cooling services. This small North Dundas community near Chesterville and Winchester deserves professional HVAC service from technicians who respond quickly and do quality work. We handle furnace repair, air conditioning installation, heat pump systems, and regular maintenance for Morewood homeowners. As a local company, we understand the heating challenges of rural Eastern Ontario and provide practical solutions that work.",
+      "Evan's Performance serves Morewood with reliable auto repair services. This small North Dundas community near Chesterville and Winchester deserves professional vehicle service from technicians who respond quickly and do quality work. We handle diesel truck repair, brake service, general maintenance, and more for Morewood vehicle owners.",
     localDescription:
-      "Morewood is a small village in North Dundas Township, located a short drive from both Chesterville and Winchester. Known for its close-knit community character, Morewood features mostly single-family homes on rural lots. Like many small Eastern Ontario communities, natural gas service is limited, so many residents heat with propane or oil—making furnace efficiency and alternative heating options especially relevant for local homeowners.",
+      "Morewood is a small village in North Dundas Township, located a short drive from both Chesterville and Winchester. Known for its close-knit community character, Morewood features mostly single-family homes on rural lots. The proximity to our Chesterville shop makes us the most convenient choice for Morewood drivers needing quality auto repair.",
     services: [
-      "24/7 emergency furnace repair service",
-      "Air conditioning installation and repair",
-      "Propane and oil furnace specialists",
-      "Heat pump systems for efficient heating and cooling",
-      "Smart thermostat installation and setup",
+      "Diesel repair and Powerstroke specialist service",
+      "General auto repair and maintenance",
+      "Brake service and inspection",
+      "Oil changes and fluid service",
+      "Custom paint and bodywork in our paint booth",
     ],
     faqs: [
       {
-        question: "Is Morewood in your service area?",
+        question: "How close is your shop to Morewood?",
         answer:
-          "Yes, we regularly serve Morewood and surrounding areas. Our proximity means faster response times than contractors from Ottawa.",
+          "We're in Chesterville, just a few minutes from Morewood. We're one of the closest professional auto repair shops to the Morewood community.",
       },
       {
-        question: "What heating options work best for Morewood homes?",
+        question: "Do you service all types of vehicles?",
         answer:
-          "Many Morewood homes use propane or oil heat. We service these systems and also install cold-climate heat pumps as an efficient alternative.",
+          "Yes, we service all makes and models — diesel trucks, gas vehicles, cars, SUVs, and more.",
       },
       {
-        question: "Do you offer emergency service to Morewood?",
+        question: "Can you do custom paint work?",
         answer:
-          "Yes, we provide emergency heating and cooling service to Morewood. We prioritize urgent calls, especially during extreme weather.",
+          "Yes, our purpose-built facility includes a professional paint booth. We handle custom paint, collision repair, and restoration finishes.",
       },
       {
-        question: "Can you convert my Morewood home from oil to another heating system?",
+        question: "Do you work on diesel trucks?",
         answer:
-          "Yes, we help homeowners evaluate conversion options. Heat pumps are increasingly popular as they can significantly reduce fuel costs while providing both heating and air conditioning.",
+          "Diesel is one of our specialties. We're known for Powerstroke expertise and also service Cummins, Duramax, and other diesel platforms.",
       },
       {
-        question: "Do you service propane furnaces in Morewood?",
+        question: "How do I schedule a service appointment?",
         answer:
-          "Absolutely. Propane furnaces are common in Morewood and throughout rural North Dundas. We're experienced with propane system installation, repair, and maintenance.",
+          "Call (613) 265-2418 or email info@evansperformance.ca. We'll find a time that works for you.",
       },
     ],
   },
@@ -791,47 +730,47 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "marionville",
     name: "Marionville",
     region: "North Dundas",
-    nearestPrimary: "winchester",
-    metaTitle: "HVAC Services in Marionville, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair Services in Marionville, Ontario | Evan's Performance",
     metaDescription:
-      "Marionville heating & cooling from your North Dundas neighbors. All fuel types serviced, heat pump specialists. Reliable HVAC for country homes. Free estimates.",
-    h1: "HVAC Services in Marionville, Ontario",
+      "Marionville auto repair from nearby Chesterville. Diesel service, brakes, general maintenance & custom paint. Local expertise for rural vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Marionville, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides HVAC services to Marionville and the North Dundas area. This rural community near Winchester needs reliable heating and cooling service from a local company that understands country properties. We offer furnace repair, air conditioning installation, heat pump systems, and maintenance services. Our technicians are experienced with all heating fuel types and help Marionville homeowners stay comfortable year-round.",
+      "Evan's Performance provides auto repair services to Marionville and the surrounding area. Our Chesterville shop is conveniently close, offering diesel repair, general maintenance, brake service, custom paint, and more to Marionville vehicle owners.",
     localDescription:
-      "Marionville is a small rural community in North Dundas Township, located between Winchester and Embrun. The area is predominantly agricultural with farmhouses, hobby farms, and rural residential properties. Residents appreciate having access to HVAC contractors who understand rural properties and can work with the mix of propane, oil, and electric heating systems common in the area.",
+      "Marionville is a small community in North Dundas, just east of Chesterville. The rural location means residents rely on their vehicles daily, and having a quality auto repair shop nearby in Chesterville is a real convenience.",
     services: [
-      "Furnace repair for gas, propane, oil, and electric systems",
-      "Central air conditioning installation",
-      "Cold-climate heat pump systems",
-      "Duct cleaning for dusty rural environments",
-      "Annual maintenance programs with priority service",
+      "Diesel truck repair and service",
+      "General auto repair for all makes",
+      "Brake service and inspection",
+      "Oil changes and routine maintenance",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you service Marionville?",
+        question: "How far is your shop from Marionville?",
         answer:
-          "Yes, Marionville is within our regular service area. We provide complete HVAC services to homes in and around the community.",
+          "Our Chesterville shop is just a few minutes from Marionville — very convenient for local residents.",
       },
       {
-        question: "How fast can you respond to Marionville?",
+        question: "What vehicles do you work on?",
         answer:
-          "As a local company, we typically reach Marionville faster than contractors from larger centers. Emergency calls receive priority response.",
+          "All makes and models — diesel trucks, gas vehicles, cars, SUVs, and classic vehicles.",
       },
       {
-        question: "What HVAC services do you offer?",
+        question: "Do you specialize in any particular service?",
         answer:
-          "We offer furnace and AC installation, repair, and maintenance. We also install heat pumps, clean ducts, and provide indoor air quality solutions.",
+          "We're especially known for Powerstroke diesel expertise and custom paint work, but we're a full-service auto repair shop.",
       },
       {
-        question: "Do you service older farmhouses in Marionville?",
+        question: "Can I get a quote before work starts?",
         answer:
-          "Yes, we have extensive experience with older rural homes. We can recommend heating and cooling solutions that work with your home's unique characteristics.",
+          "Always. We diagnose, explain, and quote before starting any work. No surprises.",
       },
       {
-        question: "Are heat pumps a good option for Marionville?",
+        question: "How do I contact you?",
         answer:
-          "Heat pumps work well in Marionville, especially for homeowners looking to reduce propane or oil costs. Modern cold-climate units perform efficiently even in our coldest winter temperatures.",
+          "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -841,46 +780,46 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Finch",
     region: "North Stormont",
     nearestPrimary: "chesterville",
-    metaTitle: "HVAC Services in Finch, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Finch, Ontario | Evan's Performance",
     metaDescription:
-      "Finch area HVAC services: furnaces, air conditioning & heat pumps. Same-day emergency repairs available. Serving the community near Chesterville and Crysler.",
-    h1: "HVAC Services in Finch, Ontario",
+      "Finch auto repair from local experts in Chesterville. Diesel trucks, brakes, oil changes & custom paint. Serving North Stormont vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Finch, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Finch with professional heating and cooling services. This North Dundas community near Chesterville and Crysler deserves reliable HVAC service from technicians who know the area. We provide furnace repair, air conditioning installation, heat pump systems, and regular maintenance to Finch homeowners. Whether you're dealing with an emergency repair or planning a system upgrade, we deliver quality service and honest advice.",
+      "Evan's Performance serves Finch and the North Stormont area with quality auto repair services. Our Chesterville shop is conveniently located nearby, providing diesel repair, general maintenance, brake service, and custom paint work for Finch vehicle owners.",
     localDescription:
-      "Finch is a village in North Dundas near the Stormont county line, known for its agricultural heritage and small-town atmosphere. The community includes village homes along with surrounding farms and rural properties. As a crossroads community, Finch residents benefit from our local service area coverage and typically receive faster response times than waiting for contractors from Cornwall or Ottawa.",
+      "Finch is a village in North Stormont Township, located north of Chesterville. The agricultural community depends on reliable vehicles for farm work and daily commutes. Our proximity makes us an accessible choice for Finch drivers needing quality auto repair.",
     services: [
-      "Emergency furnace repair with same-day service",
-      "Central and ductless air conditioning",
-      "Heat pump installation and service",
-      "Oil and propane system specialists",
-      "Preventive maintenance programs",
+      "Diesel truck repair and Powerstroke service",
+      "General auto repair and maintenance",
+      "Brake service and inspection",
+      "Oil changes for all vehicle types",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you provide service to Finch?",
+        question: "Do you serve the Finch area?",
         answer:
-          "Yes, Finch is within our service area. We regularly serve homes in Finch and the surrounding North Dundas area.",
+          "Yes, Finch is within our service area. Our Chesterville shop is a short drive south.",
       },
       {
-        question: "What heating systems do you work on in Finch?",
+        question: "Do you work on farm trucks?",
         answer:
-          "We service all heating types including gas, propane, oil, and electric systems. We also install and service heat pumps.",
+          "Absolutely. Farm trucks and diesel vehicles are a big part of our business. We understand the demands of agricultural use.",
       },
       {
-        question: "Can you add air conditioning to my Finch home?",
+        question: "What makes and models do you service?",
         answer:
-          "Yes, we install central air conditioning and ductless mini-splits. We can assess your home and recommend the best option.",
+          "All makes and models — diesel and gas, domestic and import.",
       },
       {
-        question: "How do your response times compare to Cornwall or Ottawa contractors?",
+        question: "Do you have a paint booth?",
         answer:
-          "Being based locally, we can typically reach Finch faster than contractors from larger cities. This is especially important for heating emergencies in winter.",
+          "Yes, our purpose-built facility includes a professional downdraft paint booth for custom and collision work.",
       },
       {
-        question: "Do you offer financing for new equipment in Finch?",
+        question: "How do I book service?",
         answer:
-          "Yes, we offer financing options to help make new furnace, AC, or heat pump installations more affordable. Ask us about current programs.",
+          "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -890,46 +829,46 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Crysler",
     region: "North Stormont",
     nearestPrimary: "chesterville",
-    metaTitle: "HVAC Services in Crysler, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Crysler, Ontario | Evan's Performance",
     metaDescription:
-      "Crysler furnace and AC service you can trust. Maintenance plans, repairs & new installations. Agricultural community heating specialists. Call for a quote today.",
-    h1: "HVAC Services in Crysler, Ontario",
+      "Crysler auto repair from nearby Chesterville. Diesel specialists, brake service, general maintenance & custom paint. North Stormont vehicles welcome. (613) 265-2418.",
+    h1: "Auto Repair Services in Crysler, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides reliable HVAC services to Crysler and the North Dundas area. This agricultural community near Finch and Chesterville needs dependable heating and cooling service from a local company. We handle furnace repair, air conditioning installation, heat pump systems, and maintenance for Crysler homeowners. Our technicians are experienced with rural properties and all heating fuel types common in the area.",
+      "Evan's Performance provides auto repair services to Crysler and the North Stormont community. Our Chesterville shop is a convenient drive away, offering diesel repair, brake service, general maintenance, and custom paint work.",
     localDescription:
-      "Crysler is a small farming community in North Dundas Township, situated along Highway 43 between Casselman and Chesterville. The area is characterized by active dairy farms, cash crop operations, and rural homes. Many properties in Crysler have outbuildings, shops, and barns that may require heating considerations beyond just the main residence. Our experience with rural Eastern Ontario properties makes us well-suited to serve this agricultural community.",
+      "Crysler is a small village in North Stormont Township, east of Chesterville along County Road 13. The farming community relies on trucks and work vehicles, making quality auto repair service essential. Our nearby Chesterville facility provides accessible, professional vehicle service.",
     services: [
-      "Furnace installation and repair for all fuel types",
-      "Air conditioning systems for homes and farm buildings",
-      "Heat pump solutions for efficient heating and cooling",
-      "Boiler service and hot water heating systems",
-      "Maintenance plans with scheduled seasonal service",
+      "Diesel truck repair and service",
+      "General auto repair for all makes",
+      "Brake inspection and service",
+      "Oil changes and routine maintenance",
+      "Custom paint and collision repair",
     ],
     faqs: [
       {
-        question: "Is Crysler in your service area?",
+        question: "How far are you from Crysler?",
         answer:
-          "Yes, we regularly serve Crysler and surrounding communities in North Dundas. Our local presence means faster response times.",
+          "Our Chesterville shop is a short drive from Crysler — convenient for local residents.",
       },
       {
-        question: "What services do you offer in Crysler?",
+        question: "Do you repair diesel trucks?",
         answer:
-          "We offer complete HVAC services including installation, repair, and maintenance for furnaces, air conditioners, heat pumps, and boilers.",
+          "Yes, diesel repair is one of our specialties. Powerstroke, Cummins, Duramax — we service all diesel platforms.",
       },
       {
-        question: "Do you offer maintenance plans for Crysler residents?",
+        question: "Do you provide quotes before starting work?",
         answer:
-          "Yes, our maintenance plans include scheduled seasonal tune-ups with priority service and repair discounts.",
+          "Always. We diagnose and quote before starting any repair.",
       },
       {
-        question: "Can you service heating in farm buildings and shops?",
+        question: "Can you do paint work?",
         answer:
-          "Yes, we service heating systems in various building types, not just residences. We can help with shops, barns, and other farm buildings that need heating.",
+          "Yes, we have a professional paint booth for custom, collision, and restoration paint work.",
       },
       {
-        question: "What's the advantage of using a local company for Crysler HVAC?",
+        question: "How do I reach you?",
         answer:
-          "Local service means faster response times, especially for emergencies. We also understand the unique needs of rural properties and the heating fuel types common in the area.",
+          "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -939,46 +878,46 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Berwick",
     region: "North Stormont",
     nearestPrimary: "chesterville",
-    metaTitle: "HVAC Services in Berwick, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Berwick, Ontario | Evan's Performance",
     metaDescription:
-      "Berwick heating and cooling from professionals who respond fast. Oil, propane & electric system service. Heat pump conversions available. North Dundas coverage.",
-    h1: "HVAC Services in Berwick, Ontario",
+      "Berwick auto repair from local Chesterville shop. Diesel service, brakes, maintenance & paint. Serving North Stormont farm trucks & vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Berwick, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Berwick with professional heating and cooling services. This North Dundas community near Finch and Chesterville deserves reliable HVAC service from technicians who respond quickly. We provide furnace repair, air conditioning installation, heat pump systems, and maintenance to Berwick homeowners. As a local company serving Eastern Ontario, we understand the climate challenges and heating needs of the area.",
+      "Evan's Performance serves Berwick and the surrounding North Stormont area with professional auto repair. Our Chesterville facility provides diesel repair, general maintenance, brake service, and custom paint work for Berwick vehicle owners.",
     localDescription:
-      "Berwick is a small rural hamlet in North Dundas Township, located north of Finch and Chesterville. The community is surrounded by farmland and features a mix of century-old farmhouses and newer rural properties. Like many communities in this part of Eastern Ontario, Berwick residents often rely on propane or oil heating, making efficiency and fuel options important considerations for local homeowners.",
+      "Berwick is a small community in North Stormont Township, located east of Finch. The agricultural area depends on trucks and work vehicles, and our nearby Chesterville shop provides quality auto repair service without the long drive to a city.",
     services: [
-      "Furnace repair and replacement for all fuel types",
-      "Central air conditioning installation",
-      "Heat pump systems as fuel-saving alternatives",
-      "Oil to heat pump conversion specialists",
-      "24/7 emergency heating service",
+      "Diesel truck repair and Powerstroke service",
+      "General auto repair and maintenance",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you service Berwick?",
+        question: "Do you serve Berwick?",
         answer:
-          "Yes, Berwick is within our service area. We provide heating and cooling services to homes throughout the community.",
+          "Yes, Berwick is within our service area. Our Chesterville shop is accessible from Berwick.",
       },
       {
-        question: "How quickly can you reach Berwick for emergencies?",
+        question: "What vehicles do you work on?",
         answer:
-          "As a local company, we can typically respond to Berwick faster than Ottawa-based contractors. Heating emergencies receive priority.",
+          "All makes and models — diesel trucks, gas vehicles, cars, and SUVs.",
       },
       {
-        question: "What heating options do you recommend?",
+        question: "Are you a diesel specialist?",
         answer:
-          "The best option depends on your home and preferences. We service all fuel types and also install efficient heat pumps as an alternative to oil or propane.",
+          "Yes, we specialize in Powerstroke and other diesel platforms while also being a full-service auto repair shop.",
       },
       {
-        question: "Can you help me switch from oil heating to something more efficient?",
+        question: "Do you do collision repair?",
         answer:
-          "Yes, we specialize in oil-to-heat-pump conversions. A cold-climate heat pump can significantly reduce heating costs while also providing air conditioning in summer.",
+          "Yes, including bodywork and professional paint refinishing in our paint booth.",
       },
       {
-        question: "Do you service century-old homes in Berwick?",
+        question: "How do I book?",
         answer:
-          "Absolutely. We have experience working with older homes and can recommend solutions that work with your home's characteristics and layout.",
+          "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -988,46 +927,41 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Riverside Heights",
     region: "South Dundas",
     nearestPrimary: "morrisburg",
-    metaTitle: "HVAC Services in Riverside Heights, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Riverside Heights, Ontario | Evan's Performance",
     metaDescription:
-      "Riverside Heights HVAC for waterfront homes. Humidity control, furnace service & cooling systems. Near Morrisburg, serving St. Lawrence area properties.",
-    h1: "HVAC Services in Riverside Heights, Ontario",
+      "Riverside Heights auto repair. Diesel trucks, brakes, general maintenance & custom paint for South Dundas vehicles. Expert service. (613) 265-2418.",
+    h1: "Auto Repair Services in Riverside Heights, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides HVAC services to Riverside Heights and the South Dundas area. This community near Morrisburg along the St. Lawrence benefits from our local expertise and quick response times. We service all types of heating and cooling equipment and understand the unique considerations of waterfront-area homes, including humidity management. Our technicians provide professional service for furnace repair, AC installation, heat pumps, and regular maintenance.",
+      "Evan's Performance provides auto repair services to Riverside Heights and the South Dundas area. Our Chesterville shop offers diesel repair, general maintenance, brake service, and custom paint work for all vehicle types.",
     localDescription:
-      "Riverside Heights is a residential community in South Dundas along the St. Lawrence River, developed after the Seaway project. The neighborhood features homes built primarily in the 1950s-60s, many with scenic river views. Proximity to the St. Lawrence creates unique humidity challenges, making proper HVAC sizing and dehumidification important considerations for maintaining comfort and protecting homes from moisture damage.",
+      "Riverside Heights is a community in South Dundas near Morrisburg. Residents depend on reliable vehicles for commuting and daily life. Our Chesterville shop provides professional auto repair service that's worth the short drive.",
     services: [
-      "Furnace repair and installation for gas and propane systems",
-      "Air conditioning with proper sizing for humidity control",
-      "Whole-home dehumidification solutions",
-      "Heat pump systems for efficient year-round comfort",
-      "Seasonal maintenance to prevent moisture-related issues",
+      "Diesel truck repair",
+      "General auto repair",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you service Riverside Heights?",
-        answer:
-          "Yes, Riverside Heights is within our service area. We provide complete HVAC services to homes in the community.",
+        question: "Do you service Riverside Heights vehicles?",
+        answer: "Yes, many South Dundas customers bring their vehicles to our Chesterville shop.",
       },
       {
-        question: "What about humidity issues near the river?",
-        answer:
-          "We understand the humidity challenges of St. Lawrence-area homes. We offer dehumidification solutions and proper AC sizing to manage moisture.",
+        question: "What do you specialize in?",
+        answer: "Diesel truck repair and Powerstroke service, plus full-service auto repair for all makes and models.",
       },
       {
-        question: "What heating options work well for Riverside Heights?",
-        answer:
-          "Many homes use propane or oil heat. We service these systems and also install heat pumps that provide efficient heating and cooling.",
+        question: "Do you have a paint booth?",
+        answer: "Yes, our professional paint booth handles custom, collision, and restoration paint work.",
       },
       {
-        question: "Can you help with moisture problems in my Riverside Heights home?",
-        answer:
-          "Yes, we offer whole-home dehumidification systems that work with your HVAC to control moisture levels. Proper humidity control protects your home and improves comfort.",
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
       {
-        question: "Are Riverside Heights homes from the 1950s-60s suitable for modern HVAC?",
-        answer:
-          "Absolutely. We regularly upgrade heating and cooling in mid-century homes. We can assess your current system and recommend efficient modern solutions that work with your home.",
+        question: "Do you provide estimates?",
+        answer: "Yes, we always provide a clear quote before starting any work.",
       },
     ],
   },
@@ -1036,47 +970,42 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "dixon-corners",
     name: "Dixon Corners",
     region: "South Dundas",
-    nearestPrimary: "brinston",
-    metaTitle: "HVAC Services in Dixon Corners, Ontario | Alpine Air",
+    nearestPrimary: "williamsburg",
+    metaTitle: "Auto Repair Services in Dixon Corners, Ontario | Evan's Performance",
     metaDescription:
-      "Dixon Corners rural heating experts. Furnace repair, AC for country homes, all fuel types. Serving farms and properties between Brinston and Iroquois.",
-    h1: "HVAC Services in Dixon Corners, Ontario",
+      "Dixon Corners auto repair. Diesel service, brakes & maintenance for South Dundas rural vehicles. Local expertise from Evan's Performance. (613) 265-2418.",
+    h1: "Auto Repair Services in Dixon Corners, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Dixon Corners with reliable heating and cooling services. This rural South Dundas community near Brinston and Iroquois needs professional HVAC service from a local company that understands country properties. We provide furnace repair, air conditioning installation, heat pump systems, and maintenance. Our technicians are experienced with the heating challenges of rural Eastern Ontario.",
+      "Evan's Performance serves Dixon Corners and the South Dundas area with quality auto repair. Our nearby Chesterville shop handles diesel repair, general maintenance, brakes, and custom paint for rural vehicle owners.",
     localDescription:
-      "Dixon Corners is a rural crossroads community in South Dundas Township, located in the agricultural heartland between Brinston and Iroquois. The area is characterized by working farms, rural estates, and country homes on larger acreages. Properties in Dixon Corners often have unique heating needs, including multiple buildings, workshops, and the challenge of heating older farmhouses that were built before modern insulation standards.",
+      "Dixon Corners is a small rural community in South Dundas. The agricultural area means vehicles work hard, and our local expertise keeps them running reliably.",
     services: [
-      "Furnace repair for propane, oil, and other fuel types",
-      "Air conditioning for farmhouses and country homes",
-      "Heat pump systems for efficient rural heating",
-      "Service for workshops, barns, and outbuildings",
-      "Emergency heating service for rural properties",
+      "Diesel truck repair",
+      "General auto repair",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Is Dixon Corners in your service area?",
-        answer:
-          "Yes, we serve Dixon Corners and surrounding South Dundas communities. Our local presence means faster response times.",
+        question: "Do you serve Dixon Corners?",
+        answer: "Yes, our Chesterville shop is accessible from Dixon Corners.",
       },
       {
-        question: "Do you work on rural properties?",
-        answer:
-          "Yes, we regularly service farms and rural homes. We understand the unique HVAC needs of country properties.",
+        question: "Do you work on diesel trucks?",
+        answer: "Yes, diesel repair is one of our core specialties.",
       },
       {
-        question: "What heating systems do you service?",
-        answer:
-          "We service all heating types including propane, oil, electric, and natural gas. We also install heat pumps.",
+        question: "Can you do rust repair?",
+        answer: "Yes, we do bodywork, welding, and professional paint refinishing.",
       },
       {
-        question: "Can you heat my workshop or barn in Dixon Corners?",
-        answer:
-          "Yes, we install and service heating for various building types beyond just residences. We can recommend appropriate solutions for workshops, barns, and other outbuildings.",
+        question: "Do you provide quotes?",
+        answer: "Always — we quote before starting any work.",
       },
       {
-        question: "What are the best heating options for older farmhouses?",
-        answer:
-          "It depends on your home and fuel availability. We can assess your property and recommend options—many rural homeowners are finding heat pumps to be a cost-effective alternative to oil or propane.",
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1086,46 +1015,41 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Cardinal",
     region: "South Dundas",
     nearestPrimary: "iroquois",
-    metaTitle: "HVAC Services in Cardinal, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Cardinal, Ontario | Evan's Performance",
     metaDescription:
-      "Cardinal heating & cooling near the St. Lawrence. Furnace repairs, AC installs, dehumidification. Quick service for river-area homes. South Dundas HVAC pros.",
-    h1: "HVAC Services in Cardinal, Ontario",
+      "Cardinal auto repair specialists. Diesel trucks, brakes, general maintenance & custom paint. Serving South Dundas vehicle owners. (613) 265-2418.",
+    h1: "Auto Repair Services in Cardinal, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides HVAC services to Cardinal and the South Dundas area. This St. Lawrence River community near Iroquois needs reliable heating and cooling service. We offer furnace repair, air conditioning installation, heat pump systems, and maintenance to Cardinal homeowners. Our technicians understand the climate considerations of river-area homes and provide professional, dependable service.",
+      "Evan's Performance provides auto repair services to Cardinal and the surrounding South Dundas area. Our Chesterville shop offers expert diesel repair, general maintenance, brake service, and custom paint work for Cardinal vehicle owners.",
     localDescription:
-      "Cardinal is a village in South Dundas along the St. Lawrence River, known for its historic charm and proximity to the International Bridge to the United States. The community features a mix of older village homes, waterfront properties, and newer residential areas. Being situated along the river, Cardinal homes experience higher humidity levels in summer and benefit from proper HVAC sizing and humidity control solutions.",
+      "Cardinal is a village in South Dundas Township along the St. Lawrence River. The community's mix of commuters, trades workers, and farming families all need reliable vehicle service. Our Chesterville shop provides quality auto repair that's worth the drive.",
     services: [
-      "Furnace repair and installation",
-      "Air conditioning with humidity control features",
-      "Dehumidification systems for river-area homes",
-      "Heat pump installation and service",
-      "Indoor air quality solutions",
+      "Diesel truck repair and Powerstroke service",
+      "General auto repair and maintenance",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you service Cardinal?",
-        answer:
-          "Yes, Cardinal is within our service area. We provide heating and cooling services to homes throughout the community.",
+        question: "How far is your shop from Cardinal?",
+        answer: "Our Chesterville shop is about 30 minutes from Cardinal. Many South Dundas customers find the drive worthwhile for our quality and expertise.",
       },
       {
-        question: "What services do you offer?",
-        answer:
-          "We offer complete HVAC services including furnace and AC installation, repair, and maintenance. We also install heat pumps and provide indoor air quality solutions.",
+        question: "Do you specialize in diesel trucks?",
+        answer: "Yes, Powerstroke diesel is our specialty, and we also service Cummins, Duramax, and all other diesel platforms.",
       },
       {
-        question: "Can you help with humidity issues?",
-        answer:
-          "Yes, we offer dehumidification solutions and proper equipment sizing to manage humidity in St. Lawrence-area homes.",
+        question: "Do you do collision repair?",
+        answer: "Yes, including bodywork and professional paint refinishing in our paint booth.",
       },
       {
-        question: "How do you handle the humidity challenges of Cardinal's river location?",
-        answer:
-          "We properly size air conditioning systems and can install whole-home dehumidifiers that work with your HVAC to maintain comfortable humidity levels throughout your home.",
+        question: "Do you service all vehicle makes?",
+        answer: "Yes — domestic, import, gas, and diesel. All makes and models welcome.",
       },
       {
-        question: "Do you service older homes in Cardinal's historic areas?",
-        answer:
-          "Yes, we have experience with older homes and can recommend HVAC solutions that work with their unique characteristics while maintaining their historic character.",
+        question: "How do I book?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1135,81 +1059,71 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Mariatown",
     region: "South Dundas",
     nearestPrimary: "morrisburg",
-    metaTitle: "HVAC Services in Mariatown, Ontario | Alpine Air",
+    metaTitle: "Auto Repair Services in Mariatown, Ontario | Evan's Performance",
     metaDescription:
-      "Mariatown HVAC from a company that knows South Dundas. Furnace tune-ups, AC repairs & efficient heat pump options. Local service, honest pricing. Contact us today.",
-    h1: "HVAC Services in Mariatown, Ontario",
+      "Mariatown auto repair from Evan's Performance. Diesel service, brakes, maintenance & custom paint for South Dundas vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Mariatown, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Mariatown with professional heating and cooling services. This South Dundas community near Morrisburg deserves reliable HVAC service from a local company. We provide furnace repair, air conditioning installation, heat pump systems, and maintenance to Mariatown homeowners. As a local contractor, we respond quickly and provide honest, quality service.",
+      "Evan's Performance serves Mariatown and the South Dundas area with professional auto repair. Our Chesterville facility offers diesel repair, brake service, general maintenance, and custom paint work.",
     localDescription:
-      "Mariatown is a small community in South Dundas Township, located near Morrisburg. The area includes rural residential properties and some agricultural land, with a mix of older and newer homes. Residents of Mariatown appreciate having access to local HVAC contractors who can provide prompt service without the long wait times often associated with contractors from larger urban centers.",
+      "Mariatown is a small community in South Dundas near Morrisburg. Residents rely on their vehicles for daily commutes and farm work. Our Chesterville shop provides accessible, quality auto repair.",
     services: [
-      "Furnace repair and annual tune-ups",
-      "Air conditioning installation and repair",
-      "Heat pump systems for efficient heating and cooling",
-      "Propane and oil heating service",
-      "Maintenance plans with priority scheduling",
+      "Diesel truck repair",
+      "General auto repair",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Is Mariatown in your service area?",
-        answer:
-          "Yes, we serve Mariatown and surrounding South Dundas communities with complete HVAC services.",
+        question: "Do you serve Mariatown?",
+        answer: "Yes, our Chesterville shop serves all of South Dundas including Mariatown.",
       },
       {
-        question: "How fast can you respond?",
-        answer:
-          "As a local company, we typically respond faster than contractors from Ottawa. Emergency heating calls receive priority.",
+        question: "What's your specialty?",
+        answer: "Powerstroke diesel repair, plus full-service auto repair for all makes and models.",
       },
       {
-        question: "What heating options do you recommend?",
-        answer:
-          "The best option depends on your situation. We service all fuel types and can help you evaluate efficient alternatives like heat pumps.",
+        question: "Do you have a paint booth?",
+        answer: "Yes, a professional downdraft paint booth for custom and collision work.",
       },
       {
-        question: "Do you offer maintenance plans for Mariatown homeowners?",
-        answer:
-          "Yes, our maintenance plans include seasonal tune-ups for your heating and cooling equipment, plus priority service and repair discounts.",
+        question: "Do you give quotes first?",
+        answer: "Always — clear diagnosis and quote before any work begins.",
       },
       {
-        question: "Can you help lower my heating costs in Mariatown?",
-        answer:
-          "Yes, we can assess your current system and recommend efficiency improvements. Options include high-efficiency furnace upgrades, heat pumps, smart thermostats, and proper maintenance.",
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
 
-  // North Stormont Communities
   avonmore: {
     slug: "avonmore",
     name: "Avonmore",
     region: "North Stormont",
-    nearestPrimary: "finch",
-    metaTitle: "HVAC Services in Avonmore, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Avonmore, Ontario | Evan's Performance",
     metaDescription:
-      "Avonmore HVAC services from local professionals. Furnace repair, AC installation & heat pumps for North Stormont homes. Fast response, fair pricing.",
-    h1: "HVAC Services in Avonmore, Ontario",
+      "Avonmore auto repair from local experts. Diesel trucks, brakes & maintenance for North Stormont vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Avonmore, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Avonmore with professional heating and cooling services. Located in North Stormont Township, this community deserves reliable HVAC service from technicians who know the area. We provide furnace repair, air conditioning installation, heat pump systems, and regular maintenance.",
+      "Evan's Performance provides auto repair services to Avonmore and the North Stormont area. Diesel repair, brake service, general maintenance, and custom paint — all available at our Chesterville facility.",
     localDescription:
-      "Avonmore is a village in North Stormont Township within the United Counties of Stormont, Dundas and Glengarry. Known for its agricultural heritage and the annual Avonmore Fair, this community features a mix of village homes and surrounding rural properties.",
-    services: [
-      "Emergency furnace repair with same-day service",
-      "Central and ductless air conditioning",
-      "Heat pump installation and service",
-      "Oil and propane system specialists",
-      "Preventive maintenance programs",
-    ],
+      "Avonmore is a village in North Stormont with a strong agricultural community. Our Chesterville shop provides accessible auto repair for Avonmore vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you provide service to Avonmore?",
-        answer:
-          "Yes, Avonmore is within our SD&G service area. We regularly serve homes throughout North Stormont.",
+        question: "Do you serve Avonmore?",
+        answer: "Yes, our Chesterville shop is accessible from Avonmore.",
       },
       {
-        question: "How quickly can you respond to emergencies in Avonmore?",
-        answer:
-          "As a local company serving SD&G, we can typically respond faster than contractors from larger cities.",
+        question: "Do you work on diesel trucks?",
+        answer: "Yes, diesel repair is one of our core specialties.",
+      },
+      {
+        question: "How do I book?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1218,32 +1132,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "moose-creek",
     name: "Moose Creek",
     region: "North Stormont",
-    nearestPrimary: "finch",
-    metaTitle: "HVAC Services in Moose Creek, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Moose Creek, Ontario | Evan's Performance",
     metaDescription:
-      "Moose Creek heating and cooling experts. Furnace repair, AC installation & heat pumps. Serving North Stormont with fast, reliable HVAC service.",
-    h1: "HVAC Services in Moose Creek, Ontario",
+      "Moose Creek auto repair. Diesel trucks, brakes & general maintenance from Evan's Performance in Chesterville. (613) 265-2418.",
+    h1: "Auto Repair Services in Moose Creek, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides reliable HVAC services to Moose Creek and the surrounding North Stormont area. We handle furnace repair, air conditioning installation, heat pump systems, and maintenance for Moose Creek homeowners.",
+      "Evan's Performance serves Moose Creek with quality auto repair from our Chesterville shop. Diesel repair, brakes, maintenance, and custom paint for all vehicle types.",
     localDescription:
-      "Moose Creek is a village in North Stormont Township, part of the United Counties of Stormont, Dundas and Glengarry. The community features a mix of residential properties and surrounding agricultural land.",
-    services: [
-      "Furnace installation and repair",
-      "Air conditioning systems",
-      "Heat pump solutions",
-      "Boiler service",
-      "Maintenance plans",
-    ],
+      "Moose Creek is a community in North Stormont Township. Our Chesterville facility provides quality auto repair service for Moose Creek vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Is Moose Creek in your service area?",
-        answer:
-          "Yes, we serve Moose Creek and all of North Stormont Township as part of our SD&G coverage.",
+        question: "Do you serve Moose Creek?",
+        answer: "Yes, we serve all of North Stormont from our Chesterville shop.",
       },
       {
-        question: "What heating systems do you work on?",
-        answer:
-          "We service all heating types including gas, propane, oil, and electric systems, plus heat pumps.",
+        question: "What do you specialize in?",
+        answer: "Powerstroke diesel, plus full-service auto repair for all makes.",
+      },
+      {
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1252,62 +1162,58 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "monkland",
     name: "Monkland",
     region: "North Stormont",
-    nearestPrimary: "finch",
-    metaTitle: "HVAC Services in Monkland, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Monkland, Ontario | Evan's Performance",
     metaDescription:
-      "Monkland HVAC services from local experts. Heating, cooling & heat pump installation for North Stormont homes.",
-    h1: "HVAC Services in Monkland, Ontario",
+      "Monkland auto repair. Diesel service, brakes & maintenance from Evan's Performance. Serving North Stormont. (613) 265-2418.",
+    h1: "Auto Repair Services in Monkland, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Monkland with professional HVAC services. Our technicians provide furnace repair, AC installation, and heat pump systems to this North Stormont community.",
+      "Evan's Performance provides auto repair services to Monkland and the North Stormont area from our Chesterville facility.",
     localDescription:
-      "Monkland is a small community in North Stormont Township, located along Highway 138. The area features rural properties and agricultural land within the United Counties of SD&G.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Emergency heating service",
-      "Maintenance plans",
-    ],
+      "Monkland is a small community in North Stormont along Highway 43. Our Chesterville shop is an accessible option for quality auto repair.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service Monkland?",
-        answer:
-          "Yes, Monkland is within our North Stormont service area.",
+        question: "Do you serve Monkland?",
+        answer: "Yes, our Chesterville shop serves all of North Stormont.",
+      },
+      {
+        question: "What vehicles do you work on?",
+        answer: "All makes and models — diesel trucks, gas vehicles, cars, and SUVs.",
+      },
+      {
+        question: "How do I book?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
 
-  // South Stormont Communities
   "long-sault": {
     slug: "long-sault",
     name: "Long Sault",
     region: "South Stormont",
     nearestPrimary: "morrisburg",
-    metaTitle: "HVAC Services in Long Sault, Ontario | Alpine Air",
+    metaTitle: "Auto Repair in Long Sault, Ontario | Evan's Performance",
     metaDescription:
-      "Long Sault HVAC services: furnace repair, AC installation & heat pumps. Professional heating and cooling for South Stormont. Fast response, fair pricing.",
-    h1: "HVAC Services in Long Sault, Ontario",
+      "Long Sault auto repair. Diesel trucks, brakes & general maintenance from Evan's Performance. Serving South Stormont. (613) 265-2418.",
+    h1: "Auto Repair Services in Long Sault, Ontario",
     intro:
-      "Alpine Air Heating and Cooling proudly serves Long Sault with comprehensive heating and cooling services. As a growing community in South Stormont Township, Long Sault homeowners deserve reliable HVAC service from local professionals who understand the area.",
+      "Evan's Performance serves Long Sault with professional auto repair from our Chesterville facility. Diesel repair, brakes, general maintenance, and custom paint for South Stormont vehicle owners.",
     localDescription:
-      "Long Sault is a community in South Stormont Township, created during the St. Lawrence Seaway development. This growing community along the St. Lawrence River features modern housing developments and is part of the United Counties of Stormont, Dundas and Glengarry.",
-    services: [
-      "Furnace installation and repair",
-      "Central air conditioning",
-      "Heat pump installation",
-      "Ductless mini-splits",
-      "Maintenance programs",
-    ],
+      "Long Sault is a community in South Stormont Township. Our Chesterville shop provides quality auto repair for Long Sault drivers, including diesel truck service, brake repair, and custom paint work.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you provide HVAC service to Long Sault?",
-        answer:
-          "Yes, Long Sault is within our South Stormont service area. We regularly serve this community.",
+        question: "Do you serve Long Sault?",
+        answer: "Yes, we serve South Stormont from our Chesterville facility.",
       },
       {
-        question: "What HVAC options work best for Long Sault homes?",
-        answer:
-          "Many Long Sault homes benefit from heat pumps for efficient heating and cooling. We can assess your home and recommend the best solution.",
+        question: "Do you work on diesel trucks?",
+        answer: "Yes, diesel repair is one of our specialties.",
+      },
+      {
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1317,31 +1223,27 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Ingleside",
     region: "South Stormont",
     nearestPrimary: "morrisburg",
-    metaTitle: "HVAC Services in Ingleside, Ontario | Alpine Air",
+    metaTitle: "Auto Repair in Ingleside, Ontario | Evan's Performance",
     metaDescription:
-      "Ingleside heating and cooling services. Furnace repair, AC installation & heat pumps for South Stormont. Local HVAC professionals.",
-    h1: "HVAC Services in Ingleside, Ontario",
+      "Ingleside auto repair. Diesel service, brakes & maintenance for South Stormont vehicles from Evan's Performance. (613) 265-2418.",
+    h1: "Auto Repair Services in Ingleside, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides reliable HVAC services to Ingleside and the South Stormont area. We handle furnace repair, air conditioning installation, heat pump systems, and maintenance for Ingleside homeowners.",
+      "Evan's Performance provides auto repair services to Ingleside and the South Stormont area. Our Chesterville facility offers diesel repair, general maintenance, and custom paint work.",
     localDescription:
-      "Ingleside is a village in South Stormont Township along the St. Lawrence River, part of the United Counties of SD&G. The community features a mix of residential areas and is known for its proximity to the Ingleside Beach.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Emergency heating service",
-      "Preventive maintenance",
-    ],
+      "Ingleside is a community in South Stormont Township along the St. Lawrence. Our Chesterville shop provides quality auto repair for Ingleside vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Is Ingleside in your service area?",
-        answer:
-          "Yes, we serve Ingleside and all of South Stormont Township.",
+        question: "Do you serve Ingleside?",
+        answer: "Yes, our Chesterville shop serves South Stormont communities.",
       },
       {
-        question: "How fast can you respond to Ingleside service calls?",
-        answer:
-          "As a local SD&G company, we typically respond faster than contractors from Ottawa or Montreal.",
+        question: "What's your specialty?",
+        answer: "Powerstroke diesel repair, plus full-service auto repair for all makes.",
+      },
+      {
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1350,32 +1252,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "st-andrews-west",
     name: "St. Andrews West",
     region: "South Stormont",
-    nearestPrimary: "morrisburg",
-    metaTitle: "HVAC Services in St. Andrews West, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in St. Andrews West, Ontario | Evan's Performance",
     metaDescription:
-      "St. Andrews West HVAC services. Professional heating, cooling & heat pump installation for South Stormont homes.",
-    h1: "HVAC Services in St. Andrews West, Ontario",
+      "St. Andrews West auto repair. Diesel trucks, brakes & maintenance from local experts at Evan's Performance. (613) 265-2418.",
+    h1: "Auto Repair Services in St. Andrews West, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves St. Andrews West with professional heating and cooling services. This historic South Stormont community deserves reliable HVAC service from technicians who know the area.",
+      "Evan's Performance serves St. Andrews West with quality auto repair from our Chesterville facility. Diesel repair, brakes, maintenance, and custom paint for all vehicles.",
     localDescription:
-      "St. Andrews West is a historic village in South Stormont Township, known for its Scottish heritage and beautiful stone church. The community features older character homes and newer developments within the United Counties of SD&G.",
-    services: [
-      "Furnace installation and repair",
-      "Air conditioning systems",
-      "Heat pump solutions",
-      "Heritage home HVAC specialists",
-      "Maintenance plans",
-    ],
+      "St. Andrews West is a community in South Stormont near Cornwall. Our Chesterville shop provides quality auto repair for local vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service St. Andrews West?",
-        answer:
-          "Yes, St. Andrews West is within our South Stormont service area.",
+        question: "Do you serve St. Andrews West?",
+        answer: "Yes, our Chesterville shop serves South Stormont communities.",
       },
       {
-        question: "Can you work on older homes in St. Andrews West?",
-        answer:
-          "Yes, we have experience with heritage and older homes, understanding their unique HVAC requirements.",
+        question: "Do you specialize in diesel?",
+        answer: "Yes, Powerstroke diesel is our specialty, plus all diesel platforms and gas vehicles.",
+      },
+      {
+        question: "How do I book?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1384,26 +1282,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "newington",
     name: "Newington",
     region: "South Stormont",
-    nearestPrimary: "morrisburg",
-    metaTitle: "HVAC Services in Newington, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Newington, Ontario | Evan's Performance",
     metaDescription:
-      "Newington heating and cooling services. Furnace repair, AC installation for South Stormont homes.",
-    h1: "HVAC Services in Newington, Ontario",
+      "Newington auto repair from Evan's Performance in Chesterville. Diesel trucks, brakes & general maintenance. (613) 265-2418.",
+    h1: "Auto Repair Services in Newington, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides HVAC services to Newington and the surrounding South Stormont area.",
+      "Evan's Performance serves Newington with professional auto repair from our Chesterville shop. Diesel service, brakes, maintenance, and custom paint.",
     localDescription:
-      "Newington is a village in South Stormont Township, part of the United Counties of Stormont, Dundas and Glengarry.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Maintenance plans",
-    ],
+      "Newington is a community in South Stormont. Our nearby Chesterville facility provides accessible auto repair for Newington vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service Newington?",
-        answer:
-          "Yes, Newington is within our South Stormont service area.",
+        question: "Do you serve Newington?",
+        answer: "Yes, we serve South Stormont from our Chesterville shop.",
+      },
+      {
+        question: "What vehicles do you work on?",
+        answer: "All makes and models — diesel trucks, gas vehicles, cars, and SUVs.",
+      },
+      {
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1413,66 +1313,67 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Lunenburg",
     region: "South Stormont",
     nearestPrimary: "morrisburg",
-    metaTitle: "HVAC Services in Lunenburg, Ontario | Alpine Air",
+    metaTitle: "Auto Repair in Lunenburg, Ontario | Evan's Performance",
     metaDescription:
-      "Lunenburg HVAC services. Heating, cooling & heat pump installation for South Stormont homes.",
-    h1: "HVAC Services in Lunenburg, Ontario",
+      "Lunenburg auto repair. Diesel service, brakes & maintenance from Evan's Performance. (613) 265-2418.",
+    h1: "Auto Repair Services in Lunenburg, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Lunenburg with professional heating and cooling services.",
+      "Evan's Performance provides auto repair services to Lunenburg from our Chesterville facility. Diesel repair, brakes, maintenance, and custom paint.",
     localDescription:
-      "Lunenburg is a small community in South Stormont Township within the United Counties of SD&G.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Maintenance plans",
-    ],
+      "Lunenburg is a community in South Stormont. Our Chesterville shop provides quality auto repair for local vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Is Lunenburg in your service area?",
-        answer:
-          "Yes, we serve Lunenburg and surrounding South Stormont communities.",
+        question: "Do you serve Lunenburg?",
+        answer: "Yes, our Chesterville shop serves all of South Stormont.",
+      },
+      {
+        question: "Do you work on diesel trucks?",
+        answer: "Yes, diesel repair is a core specialty.",
+      },
+      {
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
 
-  // North Glengarry Communities
   alexandria: {
     slug: "alexandria",
     name: "Alexandria",
     region: "North Glengarry",
-    nearestPrimary: "winchester",
-    metaTitle: "HVAC Services in Alexandria, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Alexandria, Ontario | Evan's Performance",
     metaDescription:
-      "Alexandria HVAC services: furnace repair, AC installation & heat pumps. Professional heating and cooling for North Glengarry. Fast response, quality service.",
-    h1: "HVAC Services in Alexandria, Ontario",
+      "Alexandria auto repair from Evan's Performance. Diesel trucks, brakes, maintenance & custom paint for North Glengarry vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Alexandria, Ontario",
     intro:
-      "Alpine Air Heating and Cooling proudly serves Alexandria with comprehensive heating and cooling services. As the largest community in North Glengarry Township, Alexandria homeowners deserve reliable HVAC service from professionals who understand the unique needs of Eastern Ontario homes.",
+      "Evan's Performance serves Alexandria and the North Glengarry area with quality auto repair from our Chesterville facility. Diesel repair, general maintenance, brake service, and custom paint for all vehicle types.",
     localDescription:
-      "Alexandria is the largest community in North Glengarry Township, serving as a commercial hub for the surrounding agricultural region. Known for its French-Canadian heritage and the annual Alexandria Highland Games, the town features a mix of historic downtown buildings, residential neighborhoods, and surrounding rural properties within the United Counties of Stormont, Dundas and Glengarry.",
+      "Alexandria is the largest community in North Glengarry Township, serving as a commercial centre for the surrounding agricultural area. Many residents depend on trucks for farm work and trades, making quality auto repair service essential. Our Chesterville shop is an accessible option for Alexandria drivers seeking expert diesel and general repair service.",
     services: [
-      "Furnace installation and repair",
-      "Central air conditioning",
-      "Heat pump installation",
-      "Ductless mini-splits",
-      "Commercial HVAC service",
-      "Maintenance programs",
+      "Diesel truck repair and Powerstroke service",
+      "General auto repair and maintenance",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you provide HVAC service to Alexandria?",
-        answer:
-          "Yes, Alexandria is a key community in our SD&G service area. We serve residential and commercial customers throughout North Glengarry.",
+        question: "Do you serve Alexandria?",
+        answer: "Yes, we serve North Glengarry from our Chesterville facility. Many Alexandria customers drive to us for our diesel expertise and quality work.",
       },
       {
-        question: "Can you service bilingual customers in Alexandria?",
-        answer:
-          "Yes, we're happy to serve Alexandria's French and English speaking residents.",
+        question: "Do you specialize in diesel trucks?",
+        answer: "Yes, Powerstroke diesel is our specialty, and we also service Cummins, Duramax, and all other platforms.",
       },
       {
-        question: "What heating options are popular in Alexandria?",
-        answer:
-          "Many Alexandria homes use natural gas, propane, or oil heating. Heat pumps are becoming increasingly popular for their efficiency.",
+        question: "Do you have a paint booth?",
+        answer: "Yes, our professional paint booth handles custom, collision, and restoration paint work.",
+      },
+      {
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1481,32 +1382,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "maxville",
     name: "Maxville",
     region: "North Glengarry",
-    nearestPrimary: "alexandria",
-    metaTitle: "HVAC Services in Maxville, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Maxville, Ontario | Evan's Performance",
     metaDescription:
-      "Maxville heating and cooling services. Furnace repair, AC installation & heat pumps for North Glengarry. Local HVAC professionals.",
-    h1: "HVAC Services in Maxville, Ontario",
+      "Maxville auto repair. Diesel trucks, brakes & maintenance from Evan's Performance. Serving North Glengarry. (613) 265-2418.",
+    h1: "Auto Repair Services in Maxville, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides reliable HVAC services to Maxville and the North Glengarry area. Known for the Glengarry Highland Games, this community deserves quality heating and cooling service.",
+      "Evan's Performance serves Maxville with professional auto repair from our Chesterville shop. Diesel repair, brakes, general maintenance, and custom paint work.",
     localDescription:
-      "Maxville is a village in North Glengarry Township, famous for hosting the annual Glengarry Highland Games. The community features village homes and surrounding rural properties within the United Counties of SD&G.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Emergency heating service",
-      "Preventive maintenance",
-    ],
+      "Maxville is a village in North Glengarry known for the Highland Games. The farming community relies on quality auto repair, and our Chesterville shop is an accessible option.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Is Maxville in your service area?",
-        answer:
-          "Yes, we serve Maxville and all of North Glengarry Township.",
+        question: "Do you serve Maxville?",
+        answer: "Yes, we serve North Glengarry from our Chesterville facility.",
       },
       {
-        question: "Do you service homes around the Fairgrounds?",
-        answer:
-          "Yes, we serve all areas of Maxville and surrounding rural properties.",
+        question: "What's your specialty?",
+        answer: "Powerstroke diesel, plus full-service auto repair for all makes and models.",
+      },
+      {
+        question: "How do I book?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1515,27 +1412,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "dalkeith",
     name: "Dalkeith",
     region: "North Glengarry",
-    nearestPrimary: "alexandria",
-    metaTitle: "HVAC Services in Dalkeith, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Dalkeith, Ontario | Evan's Performance",
     metaDescription:
-      "Dalkeith HVAC services. Professional heating, cooling & heat pump installation for North Glengarry homes.",
-    h1: "HVAC Services in Dalkeith, Ontario",
+      "Dalkeith auto repair. Diesel service & general maintenance from Evan's Performance. (613) 265-2418.",
+    h1: "Auto Repair Services in Dalkeith, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Dalkeith with professional heating and cooling services. This North Glengarry community deserves reliable HVAC service from local technicians.",
+      "Evan's Performance provides auto repair to Dalkeith and North Glengarry from our Chesterville facility.",
     localDescription:
-      "Dalkeith is a small community in North Glengarry Township, known for its Scottish heritage and rural character within the United Counties of SD&G.",
-    services: [
-      "Furnace installation and repair",
-      "Air conditioning systems",
-      "Heat pump solutions",
-      "Rural property specialists",
-      "Maintenance plans",
-    ],
+      "Dalkeith is a rural community in North Glengarry. Our Chesterville shop provides quality auto repair for local vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service Dalkeith?",
-        answer:
-          "Yes, Dalkeith is within our North Glengarry service area.",
+        question: "Do you serve Dalkeith?",
+        answer: "Yes, we serve North Glengarry communities.",
+      },
+      {
+        question: "Do you work on diesel?",
+        answer: "Yes, diesel repair is one of our core specialties.",
+      },
+      {
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1544,26 +1442,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "glen-robertson",
     name: "Glen Robertson",
     region: "North Glengarry",
-    nearestPrimary: "alexandria",
-    metaTitle: "HVAC Services in Glen Robertson, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Glen Robertson, Ontario | Evan's Performance",
     metaDescription:
-      "Glen Robertson heating and cooling services. Furnace repair, AC installation for North Glengarry homes.",
-    h1: "HVAC Services in Glen Robertson, Ontario",
+      "Glen Robertson auto repair from Evan's Performance. Diesel trucks, brakes & maintenance. (613) 265-2418.",
+    h1: "Auto Repair Services in Glen Robertson, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides HVAC services to Glen Robertson and the surrounding North Glengarry area.",
+      "Evan's Performance serves Glen Robertson with auto repair from our Chesterville shop. Diesel repair, brakes, and general maintenance.",
     localDescription:
-      "Glen Robertson is a village in North Glengarry Township, part of the United Counties of Stormont, Dundas and Glengarry.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Maintenance plans",
-    ],
+      "Glen Robertson is a community in North Glengarry. Our Chesterville facility provides accessible auto repair for local drivers.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service Glen Robertson?",
-        answer:
-          "Yes, Glen Robertson is within our North Glengarry service area.",
+        question: "Do you serve Glen Robertson?",
+        answer: "Yes, our Chesterville shop serves North Glengarry.",
+      },
+      {
+        question: "What do you specialize in?",
+        answer: "Powerstroke diesel, plus full-service auto repair.",
+      },
+      {
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1572,62 +1472,64 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "dunvegan",
     name: "Dunvegan",
     region: "North Glengarry",
-    nearestPrimary: "alexandria",
-    metaTitle: "HVAC Services in Dunvegan, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Dunvegan, Ontario | Evan's Performance",
     metaDescription:
-      "Dunvegan HVAC services. Heating, cooling & heat pump installation for North Glengarry homes.",
-    h1: "HVAC Services in Dunvegan, Ontario",
+      "Dunvegan auto repair from Evan's Performance. Diesel service & general maintenance. (613) 265-2418.",
+    h1: "Auto Repair Services in Dunvegan, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Dunvegan with professional heating and cooling services.",
+      "Evan's Performance provides auto repair to Dunvegan and the North Glengarry area from our Chesterville facility.",
     localDescription:
-      "Dunvegan is a small community in North Glengarry Township within the United Counties of SD&G, known for its Scottish heritage and the Glengarry Pioneer Museum.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Maintenance plans",
-    ],
+      "Dunvegan is a rural hamlet in North Glengarry. Our Chesterville shop is an accessible option for quality vehicle service.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Is Dunvegan in your service area?",
-        answer:
-          "Yes, we serve Dunvegan and surrounding North Glengarry communities.",
+        question: "Do you serve Dunvegan?",
+        answer: "Yes, we serve North Glengarry from our Chesterville shop.",
+      },
+      {
+        question: "Do you work on farm trucks?",
+        answer: "Absolutely — farm trucks and diesel vehicles are a big part of our business.",
+      },
+      {
+        question: "How do I book?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
 
-  // South Glengarry Communities
   lancaster: {
     slug: "lancaster",
     name: "Lancaster",
     region: "South Glengarry",
     nearestPrimary: "morrisburg",
-    metaTitle: "HVAC Services in Lancaster, Ontario | Alpine Air",
+    metaTitle: "Auto Repair in Lancaster, Ontario | Evan's Performance",
     metaDescription:
-      "Lancaster HVAC services: furnace repair, AC installation & heat pumps. Professional heating and cooling for South Glengarry. Quality service, fair pricing.",
-    h1: "HVAC Services in Lancaster, Ontario",
+      "Lancaster auto repair from Evan's Performance. Diesel trucks, brakes & general maintenance for South Glengarry. (613) 265-2418.",
+    h1: "Auto Repair Services in Lancaster, Ontario",
     intro:
-      "Alpine Air Heating and Cooling proudly serves Lancaster with comprehensive heating and cooling services. This South Glengarry community along the St. Lawrence River deserves reliable HVAC service from professionals who understand local needs.",
+      "Evan's Performance serves Lancaster and the South Glengarry area with quality auto repair from our Chesterville facility. Diesel repair, brakes, general maintenance, and custom paint.",
     localDescription:
-      "Lancaster is a village in South Glengarry Township along the St. Lawrence River. Known for its beautiful waterfront, antique shops, and historic character, Lancaster features a mix of village homes and waterfront properties within the United Counties of Stormont, Dundas and Glengarry.",
+      "Lancaster is a village in South Glengarry Township along the 401 and near the Quebec border. The mix of commuters, farmers, and cottagers all need reliable vehicle service. Our Chesterville shop provides expert auto repair that's worth the drive.",
     services: [
-      "Furnace installation and repair",
-      "Central air conditioning",
-      "Heat pump installation",
-      "Ductless mini-splits",
-      "Waterfront property specialists",
-      "Maintenance programs",
+      "Diesel truck repair",
+      "General auto repair",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you provide HVAC service to Lancaster?",
-        answer:
-          "Yes, Lancaster is a key community in our SD&G service area. We serve homes throughout South Glengarry.",
+        question: "Do you serve Lancaster?",
+        answer: "Yes, we serve South Glengarry from our Chesterville facility. Many Lancaster customers drive to us for our diesel expertise.",
       },
       {
-        question: "Do you service waterfront properties in Lancaster?",
-        answer:
-          "Yes, we have experience with waterfront and seasonal properties, understanding their unique HVAC requirements.",
+        question: "What vehicles do you work on?",
+        answer: "All makes and models — diesel trucks, gas vehicles, cars, SUVs, and classics.",
+      },
+      {
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1636,32 +1538,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "williamstown",
     name: "Williamstown",
     region: "South Glengarry",
-    nearestPrimary: "lancaster",
-    metaTitle: "HVAC Services in Williamstown, Ontario | Alpine Air",
+    nearestPrimary: "morrisburg",
+    metaTitle: "Auto Repair in Williamstown, Ontario | Evan's Performance",
     metaDescription:
-      "Williamstown heating and cooling services. Furnace repair, AC installation & heat pumps for South Glengarry. Local HVAC professionals.",
-    h1: "HVAC Services in Williamstown, Ontario",
+      "Williamstown auto repair. Diesel trucks, brakes & maintenance from Evan's Performance. (613) 265-2418.",
+    h1: "Auto Repair Services in Williamstown, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides reliable HVAC services to Williamstown and the South Glengarry area. This historic community deserves quality heating and cooling service from local professionals.",
+      "Evan's Performance serves Williamstown with auto repair from our Chesterville shop. Diesel repair, brakes, and general maintenance for South Glengarry vehicles.",
     localDescription:
-      "Williamstown is one of the oldest communities in Ontario, founded by United Empire Loyalists. Known for the Williamstown Fair (Canada's oldest annual fair) and the Nor'Westers and Loyalist Museum, this South Glengarry village features historic homes and heritage buildings within the United Counties of SD&G.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Heritage home HVAC specialists",
-      "Preventive maintenance",
-    ],
+      "Williamstown is a historic village in South Glengarry. Our Chesterville facility provides quality auto repair for local vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Is Williamstown in your service area?",
-        answer:
-          "Yes, we serve Williamstown and all of South Glengarry Township.",
+        question: "Do you serve Williamstown?",
+        answer: "Yes, our Chesterville shop serves South Glengarry.",
       },
       {
-        question: "Can you work on older heritage homes in Williamstown?",
-        answer:
-          "Yes, we have experience with heritage and older homes, understanding their unique HVAC requirements.",
+        question: "What's your specialty?",
+        answer: "Powerstroke diesel, plus full-service auto repair for all makes.",
+      },
+      {
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1670,27 +1568,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "martintown",
     name: "Martintown",
     region: "South Glengarry",
-    nearestPrimary: "lancaster",
-    metaTitle: "HVAC Services in Martintown, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Martintown, Ontario | Evan's Performance",
     metaDescription:
-      "Martintown HVAC services. Professional heating, cooling & heat pump installation for South Glengarry homes.",
-    h1: "HVAC Services in Martintown, Ontario",
+      "Martintown auto repair from Evan's Performance. Diesel service, brakes & maintenance. (613) 265-2418.",
+    h1: "Auto Repair Services in Martintown, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Martintown with professional heating and cooling services. This South Glengarry community deserves reliable HVAC service from local technicians.",
+      "Evan's Performance serves Martintown with quality auto repair from our Chesterville facility.",
     localDescription:
-      "Martintown is a village in South Glengarry Township, known for its historic grist mill and the Raisin River. The community features a mix of village homes and surrounding rural properties within the United Counties of SD&G.",
-    services: [
-      "Furnace installation and repair",
-      "Air conditioning systems",
-      "Heat pump solutions",
-      "Rural property specialists",
-      "Maintenance plans",
-    ],
+      "Martintown is a community in South Glengarry along the Raisin River. Our Chesterville shop provides accessible auto repair for local drivers.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service Martintown?",
-        answer:
-          "Yes, Martintown is within our South Glengarry service area.",
+        question: "Do you serve Martintown?",
+        answer: "Yes, we serve South Glengarry from our Chesterville shop.",
+      },
+      {
+        question: "Do you work on diesel?",
+        answer: "Yes, diesel is one of our specialties.",
+      },
+      {
+        question: "How do I book?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1699,26 +1598,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "glen-walter",
     name: "Glen Walter",
     region: "South Glengarry",
-    nearestPrimary: "lancaster",
-    metaTitle: "HVAC Services in Glen Walter, Ontario | Alpine Air",
+    nearestPrimary: "morrisburg",
+    metaTitle: "Auto Repair in Glen Walter, Ontario | Evan's Performance",
     metaDescription:
-      "Glen Walter heating and cooling services. Furnace repair, AC installation for South Glengarry homes.",
-    h1: "HVAC Services in Glen Walter, Ontario",
+      "Glen Walter auto repair. Diesel trucks, brakes & maintenance from Evan's Performance. (613) 265-2418.",
+    h1: "Auto Repair Services in Glen Walter, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides HVAC services to Glen Walter and the surrounding South Glengarry area.",
+      "Evan's Performance provides auto repair to Glen Walter and South Glengarry from our Chesterville facility.",
     localDescription:
-      "Glen Walter is a community in South Glengarry Township along the St. Lawrence River, part of the United Counties of Stormont, Dundas and Glengarry.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Maintenance plans",
-    ],
+      "Glen Walter is a community in South Glengarry near Cornwall. Our Chesterville shop provides quality auto repair for local vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service Glen Walter?",
-        answer:
-          "Yes, Glen Walter is within our South Glengarry service area.",
+        question: "Do you serve Glen Walter?",
+        answer: "Yes, our Chesterville shop serves South Glengarry communities.",
+      },
+      {
+        question: "What vehicles do you work on?",
+        answer: "All makes and models — diesel trucks, gas vehicles, and more.",
+      },
+      {
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1727,27 +1628,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "summerstown",
     name: "Summerstown",
     region: "South Glengarry",
-    nearestPrimary: "lancaster",
-    metaTitle: "HVAC Services in Summerstown, Ontario | Alpine Air",
+    nearestPrimary: "morrisburg",
+    metaTitle: "Auto Repair in Summerstown, Ontario | Evan's Performance",
     metaDescription:
-      "Summerstown HVAC services. Heating, cooling & heat pump installation for South Glengarry homes.",
-    h1: "HVAC Services in Summerstown, Ontario",
+      "Summerstown auto repair from Evan's Performance. Diesel service & general maintenance. (613) 265-2418.",
+    h1: "Auto Repair Services in Summerstown, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Summerstown with professional heating and cooling services.",
+      "Evan's Performance serves Summerstown with auto repair from our Chesterville facility. Diesel repair, brakes, and general maintenance.",
     localDescription:
-      "Summerstown is a community in South Glengarry Township along the St. Lawrence River, known for its marina and recreational areas within the United Counties of SD&G.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Waterfront property specialists",
-      "Maintenance plans",
-    ],
+      "Summerstown is a community in South Glengarry along the St. Lawrence. Our Chesterville shop provides quality auto repair for local drivers.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Is Summerstown in your service area?",
-        answer:
-          "Yes, we serve Summerstown and surrounding South Glengarry communities.",
+        question: "Do you serve Summerstown?",
+        answer: "Yes, our Chesterville shop serves South Glengarry.",
+      },
+      {
+        question: "Do you work on diesel?",
+        answer: "Yes, diesel is a core specialty.",
+      },
+      {
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1757,66 +1659,67 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     name: "Bainsville",
     region: "South Glengarry",
     nearestPrimary: "lancaster",
-    metaTitle: "HVAC Services in Bainsville, Ontario | Alpine Air",
+    metaTitle: "Auto Repair in Bainsville, Ontario | Evan's Performance",
     metaDescription:
-      "Bainsville HVAC services. Heating, cooling & heat pump installation for South Glengarry homes.",
-    h1: "HVAC Services in Bainsville, Ontario",
+      "Bainsville auto repair from Evan's Performance. Diesel trucks, brakes & maintenance. (613) 265-2418.",
+    h1: "Auto Repair Services in Bainsville, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Bainsville with professional heating and cooling services.",
+      "Evan's Performance serves Bainsville with auto repair from our Chesterville facility. Diesel repair, brakes, and general maintenance.",
     localDescription:
-      "Bainsville is a community in South Glengarry Township near the Quebec border, part of the United Counties of Stormont, Dundas and Glengarry.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Maintenance plans",
-    ],
+      "Bainsville is a community in South Glengarry near the Quebec border. Our Chesterville shop is available for quality auto repair service.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service Bainsville?",
-        answer:
-          "Yes, Bainsville is within our South Glengarry service area.",
+        question: "Do you serve Bainsville?",
+        answer: "Yes, we serve South Glengarry from our Chesterville shop.",
+      },
+      {
+        question: "What's your specialty?",
+        answer: "Powerstroke diesel, plus full-service auto repair.",
+      },
+      {
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
 
-  // Russell Township (Prescott-Russell)
   embrun: {
     slug: "embrun",
     name: "Embrun",
     region: "Russell",
-    nearestPrimary: "winchester",
-    metaTitle: "HVAC Services in Embrun, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Embrun, Ontario | Evan's Performance",
     metaDescription:
-      "Embrun HVAC services: furnace repair, AC installation & heat pumps. Professional heating and cooling for Russell Township. Fast response, quality service.",
-    h1: "HVAC Services in Embrun, Ontario",
+      "Embrun auto repair from Evan's Performance. Diesel trucks, brakes, maintenance & custom paint. Serving Russell Township. (613) 265-2418.",
+    h1: "Auto Repair Services in Embrun, Ontario",
     intro:
-      "Alpine Air Heating and Cooling proudly serves Embrun with comprehensive heating and cooling services. As one of the fastest-growing communities in Eastern Ontario, Embrun homeowners deserve reliable HVAC service from professionals who understand new construction and modern homes. Whether you need furnace repair, air conditioning installation, or a complete HVAC system for your new build, our certified technicians deliver quality service to Embrun and Russell Township.",
+      "Evan's Performance serves Embrun and the Russell Township area with quality auto repair from our Chesterville facility. Diesel repair, general maintenance, brakes, and custom paint for all vehicle types.",
     localDescription:
-      "Embrun is the largest community in Russell Township, part of the United Counties of Prescott and Russell. Known for its rapid growth and proximity to Ottawa, Embrun features a mix of new subdivisions, established neighborhoods, and surrounding rural properties. Many homes use natural gas heating, while newer builds often include heat pump systems for efficient heating and cooling.",
+      "Embrun is a growing community in Russell Township, east of Ottawa. Many residents commute to Ottawa but also maintain trucks and vehicles for rural living. Our Chesterville shop provides an alternative to city dealerships with personalized, expert service — especially for diesel truck owners.",
     services: [
-      "Furnace installation and repair for new and existing homes",
-      "Central air conditioning for growing subdivisions",
-      "Heat pump installation for energy efficiency",
-      "Ductless mini-splits for additions and renovations",
-      "New construction HVAC systems",
-      "Maintenance programs",
+      "Diesel truck repair and Powerstroke service",
+      "General auto repair and maintenance",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Do you provide HVAC service to Embrun?",
-        answer:
-          "Yes, Embrun is within our expanded service area. We regularly serve Russell Township, including Embrun, Russell, and Limoges.",
+        question: "Do you serve Embrun?",
+        answer: "Yes, our Chesterville shop is a convenient drive from Embrun, and many Russell Township customers come to us for diesel expertise.",
       },
       {
-        question: "Can you install HVAC systems in new Embrun homes?",
-        answer:
-          "Yes, we work with builders and homeowners on new construction HVAC installations. We can design and install complete heating and cooling systems for new builds.",
+        question: "Do you specialize in diesel?",
+        answer: "Yes, Powerstroke diesel is our specialty, plus we service all diesel and gas vehicles.",
       },
       {
-        question: "What heating options are popular in Embrun?",
-        answer:
-          "Many Embrun homes use natural gas furnaces. Heat pumps are increasingly popular for their efficiency and ability to provide both heating and cooling.",
+        question: "Do you have a paint booth?",
+        answer: "Yes, our purpose-built facility includes a professional paint booth.",
+      },
+      {
+        question: "How do I contact you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1825,32 +1728,34 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "russell",
     name: "Russell",
     region: "Russell",
-    nearestPrimary: "winchester",
-    metaTitle: "HVAC Services in Russell, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Russell, Ontario | Evan's Performance",
     metaDescription:
-      "Russell heating and cooling services. Furnace repair, AC installation & heat pumps for Russell Township homes. Local HVAC professionals.",
-    h1: "HVAC Services in Russell, Ontario",
+      "Russell auto repair from Evan's Performance. Diesel trucks, brakes & maintenance for Russell Township vehicles. (613) 265-2418.",
+    h1: "Auto Repair Services in Russell, Ontario",
     intro:
-      "Alpine Air Heating and Cooling provides reliable HVAC services to Russell and the surrounding Russell Township area. This growing community deserves professional heating and cooling service from technicians who understand both village homes and rural properties.",
+      "Evan's Performance serves Russell with professional auto repair from our Chesterville shop. Diesel repair, brakes, general maintenance, and custom paint.",
     localDescription:
-      "Russell is the namesake community of Russell Township in Prescott-Russell, located between Ottawa and the SD&G region. The village features a charming downtown, established residential areas, and newer developments. Properties range from village homes to surrounding rural estates and farms.",
+      "Russell is a community in Russell Township southeast of Ottawa. Many residents drive trucks and SUVs for rural living. Our Chesterville shop provides expert auto repair, especially for diesel vehicles.",
     services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "Rural property specialists",
-      "Maintenance plans",
+      "Diesel truck repair",
+      "General auto repair",
+      "Brake service",
+      "Oil changes",
+      "Custom paint and bodywork",
     ],
     faqs: [
       {
-        question: "Is Russell in your service area?",
-        answer:
-          "Yes, Russell is within our service area. We serve Russell Township as part of our expanded coverage beyond SD&G.",
+        question: "Do you serve Russell?",
+        answer: "Yes, we serve Russell Township from our Chesterville facility.",
       },
       {
-        question: "Do you service rural properties around Russell?",
-        answer:
-          "Yes, we service both village homes and rural properties throughout Russell Township.",
+        question: "What's your specialty?",
+        answer: "Powerstroke diesel repair, plus full-service auto repair for all makes.",
+      },
+      {
+        question: "How do I book?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },
@@ -1859,32 +1764,28 @@ export const secondaryLocations: Record<string, SecondaryLocationData> = {
     slug: "limoges",
     name: "Limoges",
     region: "Russell",
-    nearestPrimary: "winchester",
-    metaTitle: "HVAC Services in Limoges, Ontario | Alpine Air",
+    nearestPrimary: "chesterville",
+    metaTitle: "Auto Repair in Limoges, Ontario | Evan's Performance",
     metaDescription:
-      "Limoges HVAC services. Heating, cooling & heat pump installation for Russell Township homes.",
-    h1: "HVAC Services in Limoges, Ontario",
+      "Limoges auto repair from Evan's Performance. Diesel trucks, brakes & maintenance. (613) 265-2418.",
+    h1: "Auto Repair Services in Limoges, Ontario",
     intro:
-      "Alpine Air Heating and Cooling serves Limoges with professional heating and cooling services. This growing Russell Township community needs reliable HVAC service from local professionals.",
+      "Evan's Performance serves Limoges with auto repair from our Chesterville facility. Diesel repair, brakes, and general maintenance.",
     localDescription:
-      "Limoges is a growing community in Russell Township, popular with Ottawa commuters. The area features newer residential developments alongside established properties, making it one of Eastern Ontario's expanding suburbs.",
-    services: [
-      "Furnace repair and installation",
-      "Air conditioning service",
-      "Heat pump systems",
-      "New home HVAC installation",
-      "Maintenance plans",
-    ],
+      "Limoges is a growing community in Russell Township. Our Chesterville shop provides quality auto repair for local vehicle owners.",
+    services: ["Diesel repair", "General auto repair", "Brake service", "Oil changes", "Custom paint"],
     faqs: [
       {
-        question: "Do you service Limoges?",
-        answer:
-          "Yes, Limoges is within our Russell Township service area.",
+        question: "Do you serve Limoges?",
+        answer: "Yes, we serve Russell Township from our Chesterville shop.",
       },
       {
-        question: "Can you service new construction in Limoges?",
-        answer:
-          "Yes, we install HVAC systems in new homes and work with builders throughout Russell Township.",
+        question: "Do you work on diesel?",
+        answer: "Yes, diesel is one of our specialties.",
+      },
+      {
+        question: "How do I reach you?",
+        answer: "Call (613) 265-2418 or email info@evansperformance.ca.",
       },
     ],
   },

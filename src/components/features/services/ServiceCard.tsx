@@ -17,7 +17,7 @@ interface ServiceCardProps {
   description: string;
   href: string;
   icon?: string;
-  category?: "heating" | "cooling" | "other";
+  category?: "diesel" | "repair" | "specialty";
 }
 
 export function ServiceCard({
@@ -25,7 +25,7 @@ export function ServiceCard({
   description,
   href,
   icon = "Wrench",
-  category = "other",
+  category = "repair",
 }: ServiceCardProps) {
   const IconComponent = iconMap[icon] || Wrench;
 
@@ -38,11 +38,11 @@ export function ServiceCard({
               "w-14 h-14 rounded-xl flex items-center justify-center mb-4 transition-colors",
               {
                 "bg-orange-100 text-orange-600 group-hover:bg-orange-600 group-hover:text-white":
-                  category === "heating",
+                  category === "diesel",
                 "bg-blue-100 text-blue-600 group-hover:bg-blue-600 group-hover:text-white":
-                  category === "cooling",
+                  category === "repair",
                 "bg-alpine-navy-100 text-alpine-navy-600 group-hover:bg-alpine-navy-600 group-hover:text-white":
-                  category === "other",
+                  category === "specialty",
               }
             )}
           >

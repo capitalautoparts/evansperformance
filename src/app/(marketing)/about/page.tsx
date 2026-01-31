@@ -18,7 +18,7 @@ import { siteConfig } from "@/lib/constants/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Alpine Air Heating and Cooling - your trusted local HVAC contractor serving the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario since 2020.",
+    "Learn about Evan's Performance - your trusted local auto repair specialist serving the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario since 2020.",
 };
 
 const values = [
@@ -49,7 +49,7 @@ const values = [
 ];
 
 const certifications = [
-  "Licensed HVAC Contractors",
+  "Licensed auto repair Contractors",
   "TSSA Certified Technicians",
   "HRAI Member",
   "Fully Insured & Bonded",
@@ -61,8 +61,8 @@ export default function AboutPage() {
   return (
     <>
       <Hero
-        title="About Alpine Air"
-        description="Your trusted local HVAC experts, proudly serving the United Counties of Stormont, Dundas and Glengarry (SD&G) since 2020."
+        title="About Evan's Performance"
+        description="Your trusted local auto repair experts, proudly serving the United Counties of Stormont, Dundas and Glengarry (SD&G) since 2020."
         size="md"
         showCTA={false}
       />
@@ -74,10 +74,10 @@ export default function AboutPage() {
             <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
             <div className="space-y-4 text-lg text-gray-600">
               <p>
-                Alpine Air Heating and Cooling was founded with a simple mission:
-                to provide honest, reliable HVAC services to our neighbors across
+                Evan's Performance was founded with a simple mission:
+                to provide honest, reliable auto repair services to our neighbors across
                 Stormont, Dundas and Glengarry. As a locally owned and operated business, we
-                understand the unique heating and cooling needs of homes in our
+                understand the unique auto repair needs of homes in our
                 region.
               </p>
               <p>
@@ -88,8 +88,8 @@ export default function AboutPage() {
                 installation.
               </p>
               <p>
-                We&apos;re not just another HVAC company – we&apos;re your
-                neighbors. When you call Alpine Air, you can trust that you&apos;re
+                We&apos;re not just another auto repair shop – we&apos;re your
+                neighbors. When you call Evan's Performance, you can trust that you&apos;re
                 getting the same care and attention we&apos;d give our own families.
               </p>
             </div>
@@ -124,7 +124,7 @@ export default function AboutPage() {
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Values</h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            These core values guide everything we do at Alpine Air.
+            These core values guide everything we do at Evan's Performance.
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -149,7 +149,7 @@ export default function AboutPage() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-3xl font-bold text-gray-900 mb-6">
-              Why Choose Alpine Air?
+              Why Choose Evan's Performance?
             </h2>
             <ul className="space-y-4">
               {[
@@ -208,10 +208,10 @@ export default function AboutPage() {
                   Team Member
                 </h3>
                 <p className="text-alpine-navy-900 font-medium mb-3">
-                  HVAC Technician
+                  Auto Repair Technician
                 </p>
                 <p className="text-gray-600 text-sm">
-                  [X] years of experience in residential and commercial HVAC.
+                  [X] years of experience in residential and commercial auto repair.
                 </p>
               </CardContent>
             </Card>
@@ -223,10 +223,10 @@ export default function AboutPage() {
       <Section background="primary" padding="lg">
         <div className="text-center">
           <h2 className="text-3xl font-bold mb-4">
-            Ready to Experience the Alpine Air Difference?
+            Ready to Experience the Evan's Performance Difference?
           </h2>
           <p className="text-xl text-alpine-navy-100 mb-8 max-w-2xl mx-auto">
-            Contact us today for a free quote on any of our HVAC services.
+            Contact us today for a free quote on any of our auto repair services.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="secondary" size="lg" asChild>

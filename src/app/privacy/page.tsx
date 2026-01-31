@@ -4,9 +4,9 @@ import { Section } from "@/components/layout/Section";
 import { siteConfig } from "@/lib/constants/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Alpine Air Heating & Cooling",
+  title: "Privacy Policy | Evan's Performance",
   description:
-    "Privacy policy for Alpine Air Heating and Cooling. Learn how we collect, use, and protect your personal information.",
+    "Privacy policy for Evan's Performance. Learn how we collect, use, and protect your personal information.",
 };
 
 export default function PrivacyPolicyPage() {
@@ -25,7 +25,7 @@ export default function PrivacyPolicyPage() {
       <Section background="white" padding="lg">
         <div className="max-w-3xl mx-auto prose prose-lg">
           <p className="lead text-xl text-gray-600 mb-8">
-            Alpine Air Heating and Cooling (&quot;we,&quot; &quot;us,&quot; or
+            Evan's Performance (&quot;we,&quot; &quot;us,&quot; or
             &quot;our&quot;) is committed to protecting your privacy. This
             Privacy Policy explains how we collect, use, and safeguard your
             information when you visit our website or use our services.
@@ -47,14 +47,14 @@ export default function PrivacyPolicyPage() {
             <li>Email address</li>
             <li>Phone number</li>
             <li>Service address</li>
-            <li>Details about your HVAC service needs</li>
+            <li>Details about your auto repair service needs</li>
           </ul>
 
           <h2>How We Use Your Information</h2>
           <p>We use the information we collect to:</p>
           <ul>
             <li>Respond to your inquiries and service requests</li>
-            <li>Schedule and provide HVAC services</li>
+            <li>Schedule and provide auto repair services</li>
             <li>Send appointment confirmations and reminders</li>
             <li>Follow up on completed services</li>
             <li>
@@ -160,7 +160,7 @@ export default function PrivacyPolicyPage() {
               href="/contact"
               className="text-alpine-navy-900 font-semibold hover:underline"
             >
-              Contact us for HVAC service inquiries →
+              Contact us for auto repair service inquiries →
             </Link>
           </div>
         </div>

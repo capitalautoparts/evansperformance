@@ -7,21 +7,21 @@ import { Button } from "@/components/ui/Button";
 import { serviceCategories, getServicesByCategory } from "@/data/services";
 
 export const metadata: Metadata = {
-  title: "HVAC Services in North Dundas & South Dundas | Alpine Air",
+  title: "Auto Repair Services in North Dundas & South Dundas | Evan's Performance",
   description:
-    "Professional heating and cooling services in North Dundas and South Dundas, Ontario. Furnace repair, AC installation, heat pumps, duct cleaning, and more.",
+    "Professional auto repair services in North Dundas and South Dundas, Ontario. Diesel repair, brake service, custom paint, vehicle restoration, and more.",
 };
 
 const categoryIcons = {
-  heating: { icon: Flame, color: "orange" },
-  cooling: { icon: Snowflake, color: "blue" },
-  other: { icon: Wrench, color: "alpine-navy" },
+  diesel: { icon: Flame, color: "red" },
+  repair: { icon: Wrench, color: "gray" },
+  specialty: { icon: Wrench, color: "gray" },
 };
 
 export default function ServicesPage() {
-  const heatingServices = getServicesByCategory("heating");
-  const coolingServices = getServicesByCategory("cooling");
-  const otherServices = getServicesByCategory("other");
+  const dieselServices = getServicesByCategory("diesel");
+  const repairServices = getServicesByCategory("repair");
+  const specialtyServices = getServicesByCategory("specialty");
 
   return (
     <>
@@ -30,12 +30,12 @@ export default function ServicesPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              Professional HVAC Services
+              Professional Auto Repair Services
             </h1>
             <p className="text-xl text-alpine-navy-100 leading-relaxed mb-8">
-              Comprehensive heating and cooling solutions for homes and
-              businesses in North Dundas and South Dundas, Ontario. From furnace
-              repair to AC installation, our certified technicians deliver
+              Comprehensive auto repair solutions for vehicles of all makes
+              in North Dundas and South Dundas, Ontario. From diesel repair
+              to custom paint and bodywork, our skilled technicians deliver
               quality service you can trust.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -55,7 +55,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* Heating Services */}
+      {/* Diesel & Performance */}
       <Section background="white" padding="lg">
         <div className="flex items-center gap-3 mb-8">
           <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center">
@@ -63,15 +63,15 @@ export default function ServicesPage() {
           </div>
           <div>
             <h2 className="text-3xl font-bold text-gray-900">
-              Heating Services
+              Diesel & Performance
             </h2>
             <p className="text-gray-600">
-              {serviceCategories.heating.description}
+              {serviceCategories.diesel.description}
             </p>
           </div>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {heatingServices.map((service) => (
+          {dieselServices.map((service) => (
             <Link key={service.slug} href={`/services/${service.slug}`}>
               <Card
                 variant="elevated"
@@ -97,7 +97,7 @@ export default function ServicesPage() {
         </div>
       </Section>
 
-      {/* Cooling Services */}
+      {/* Repair & Maintenance */}
       <Section background="muted" padding="lg">
         <div className="flex items-center gap-3 mb-8">
           <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center">
@@ -105,15 +105,15 @@ export default function ServicesPage() {
           </div>
           <div>
             <h2 className="text-3xl font-bold text-gray-900">
-              Cooling Services
+              Repair & Maintenance
             </h2>
             <p className="text-gray-600">
-              {serviceCategories.cooling.description}
+              {serviceCategories.repair.description}
             </p>
           </div>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {coolingServices.map((service) => (
+          {repairServices.map((service) => (
             <Link key={service.slug} href={`/services/${service.slug}`}>
               <Card
                 variant="elevated"
@@ -139,7 +139,7 @@ export default function ServicesPage() {
         </div>
       </Section>
 
-      {/* Other Services */}
+      {/* Specialty Services */}
       <Section background="white" padding="lg">
         <div className="flex items-center gap-3 mb-8">
           <div className="w-12 h-12 bg-alpine-navy-100 rounded-xl flex items-center justify-center">
@@ -150,12 +150,12 @@ export default function ServicesPage() {
               Additional Services
             </h2>
             <p className="text-gray-600">
-              {serviceCategories.other.description}
+              {serviceCategories.specialty.description}
             </p>
           </div>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {otherServices.map((service) => (
+          {specialtyServices.map((service) => (
             <Link key={service.slug} href={`/services/${service.slug}`}>
               <Card
                 variant="elevated"

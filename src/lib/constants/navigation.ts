@@ -9,31 +9,33 @@ export const mainNavigation = [
 
 export const serviceNavigation = [
   {
-    category: "Heating",
+    category: "Diesel & Performance",
     items: [
-      { name: "Furnace Installation", href: "/services/furnace-installation" },
-      { name: "Furnace Repair", href: "/services/furnace-repair" },
-      { name: "Furnace Maintenance", href: "/services/furnace-maintenance" },
-      { name: "Heat Pumps", href: "/services/heat-pumps" },
-      { name: "Boiler Services", href: "/services/boiler-services" },
+      { name: "Diesel Repair & Diagnostics", href: "/services/diesel-repair-diagnostics" },
+      { name: "Powerstroke Performance", href: "/services/powerstroke-performance" },
+      { name: "Exhaust Systems", href: "/services/exhaust-systems" },
     ],
   },
   {
-    category: "Cooling",
+    category: "Auto Repair",
     items: [
-      { name: "AC Installation", href: "/services/ac-installation" },
-      { name: "AC Repair", href: "/services/ac-repair" },
-      { name: "AC Maintenance", href: "/services/ac-maintenance" },
-      { name: "Ductless Mini-Splits", href: "/services/ductless-mini-splits" },
+      { name: "General Auto Repair", href: "/services/general-auto-repair" },
+      { name: "Brake Service & Repair", href: "/services/brake-service-repair" },
+      { name: "Suspension & Steering", href: "/services/suspension-steering" },
+      { name: "Engine Diagnostics & Repair", href: "/services/engine-diagnostics-repair" },
+      { name: "Transmission Service", href: "/services/transmission-service" },
+      { name: "Oil Change & Maintenance", href: "/services/oil-change-maintenance" },
+      { name: "Electrical & Wiring", href: "/services/electrical-wiring" },
     ],
   },
   {
-    category: "Other Services",
+    category: "Paint, Restoration & More",
     items: [
-      { name: "Indoor Air Quality", href: "/services/indoor-air-quality" },
-      { name: "Duct Cleaning", href: "/services/duct-cleaning" },
-      { name: "Thermostat Installation", href: "/services/thermostat-installation" },
-      { name: "Maintenance Plans", href: "/services/maintenance-plans" },
+      { name: "Custom Paint & Bodywork", href: "/services/custom-paint-bodywork" },
+      { name: "Vehicle Restoration", href: "/services/vehicle-restoration" },
+      { name: "Pre-Purchase Inspections", href: "/services/pre-purchase-inspections" },
+      { name: "Fleet Maintenance", href: "/services/fleet-maintenance" },
+      { name: "Welding & Fabrication", href: "/services/welding-fabrication" },
     ],
   },
 ];
@@ -42,8 +44,8 @@ export const serviceAreas = {
   // Dundas
   northDundas: [
     // Primary
-    { name: "Winchester", slug: "winchester" },
     { name: "Chesterville", slug: "chesterville" },
+    { name: "Winchester", slug: "winchester" },
     { name: "Mountain", slug: "mountain" },
     { name: "South Mountain", slug: "south-mountain" },
     // Secondary
@@ -106,19 +108,21 @@ export const serviceAreas = {
   ],
   // Prescott-Russell
   russellTownship: [
-    { name: "Embrun", slug: "embrun" },
     { name: "Russell", slug: "russell" },
+    { name: "Embrun", slug: "embrun" },
     { name: "Limoges", slug: "limoges" },
+    { name: "Vars", slug: "vars" },
+    { name: "Metcalfe", slug: "metcalfe" },
   ],
 };
 
 export const footerNavigation = {
   services: [
-    { name: "Furnace Repair", href: "/services/furnace-repair" },
-    { name: "AC Installation", href: "/services/ac-installation" },
-    { name: "Heat Pumps", href: "/services/heat-pumps" },
-    { name: "Duct Cleaning", href: "/services/duct-cleaning" },
-    { name: "Maintenance Plans", href: "/services/maintenance-plans" },
+    { name: "Diesel Repair & Diagnostics", href: "/services/diesel-repair-diagnostics" },
+    { name: "Powerstroke Performance", href: "/services/powerstroke-performance" },
+    { name: "General Auto Repair", href: "/services/general-auto-repair" },
+    { name: "Custom Paint & Bodywork", href: "/services/custom-paint-bodywork" },
+    { name: "Vehicle Restoration", href: "/services/vehicle-restoration" },
   ],
   company: [
     { name: "About Us", href: "/about" },

@@ -11,9 +11,9 @@ import {
 } from "@/data/locations";
 
 export const metadata: Metadata = {
-  title: "Service Areas | HVAC in Stormont, Dundas & Glengarry | Alpine Air",
+  title: "Service Areas | auto repair in Stormont, Dundas & Glengarry | Evan's Performance",
   description:
-    "Alpine Air serves the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario with professional HVAC services. Find heating and cooling services in Winchester, Morrisburg, Alexandria, Long Sault, Lancaster and surrounding areas.",
+    "Evan's Performance serves the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario with professional auto repair services. Find auto repair services in Winchester, Morrisburg, Alexandria, Long Sault, Lancaster and surrounding areas.",
 };
 
 export default function ServiceAreasPage() {
@@ -40,12 +40,12 @@ export default function ServiceAreasPage() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
-              HVAC Service Areas in Stormont, Dundas & Glengarry
+              auto repair Service Areas in Stormont, Dundas & Glengarry
             </h1>
             <p className="text-xl text-alpine-navy-100 leading-relaxed mb-8">
-              Alpine Air Heating and Cooling proudly serves homeowners and
+              Evan's Performance proudly serves homeowners and
               businesses throughout the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario. Our
-              local team provides fast, reliable HVAC services to communities
+              local team provides fast, reliable auto repair services to communities
               across the region.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
@@ -73,11 +73,11 @@ export default function ServiceAreasPage() {
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           <div>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Your Local HVAC Experts
+              Your Local auto repair Experts
             </h2>
             <p className="text-lg text-gray-600 mb-6">
-              As a locally-owned HVAC company, Alpine Air understands the unique
-              heating and cooling needs of SD&G homes. From heritage
+              As a locally-owned auto repair shop, Evan's Performance understands the unique
+              auto repair needs of SD&G homes. From heritage
               properties in village centres to rural farmhouses, we have the
               expertise to keep every home comfortable year-round.
             </p>
@@ -122,7 +122,7 @@ export default function ServiceAreasPage() {
                 Need Service Today?
               </h3>
               <p className="text-gray-700 mb-4">
-                Call us for fast, reliable HVAC service anywhere in SD&G.
+                Call us for fast, reliable auto repair service anywhere in SD&G.
               </p>
               <a
                 href={`tel:${siteConfig.phone}`}
@@ -144,7 +144,7 @@ export default function ServiceAreasPage() {
               allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Alpine Air service area - Stormont, Dundas & Glengarry"
+              title="Evan's Performance service area - Stormont, Dundas & Glengarry"
             />
           </div>
         </div>

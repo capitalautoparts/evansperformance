@@ -21,52 +21,52 @@ import { siteConfig } from "@/lib/constants/site";
 // Featured services for homepage
 const featuredServices = [
   {
-    title: "Furnace Repair",
+    title: "Diesel Repair",
     description:
-      "Fast, reliable furnace repair services. We fix all makes and models to keep your home warm.",
-    href: "/services/furnace-repair",
+      "Expert diesel truck repair. Powerstroke, Cummins, Duramax — diagnostics, injectors, turbos & more.",
+    href: "/services/diesel-repair",
     icon: "Flame",
-    category: "heating" as const,
+    category: "specialty" as const,
   },
   {
-    title: "AC Installation",
+    title: "Powerstroke Performance",
     description:
-      "Professional air conditioning installation with energy-efficient systems for optimal cooling.",
-    href: "/services/ac-installation",
-    icon: "Snowflake",
-    category: "cooling" as const,
-  },
-  {
-    title: "Heat Pumps",
-    description:
-      "Energy-efficient heat pump solutions for year-round comfort and lower energy bills.",
-    href: "/services/heat-pumps",
-    icon: "Thermometer",
-    category: "heating" as const,
-  },
-  {
-    title: "Ductless Mini-Splits",
-    description:
-      "Flexible heating and cooling solutions for homes without ductwork.",
-    href: "/services/ductless-mini-splits",
-    icon: "Wind",
-    category: "cooling" as const,
-  },
-  {
-    title: "Maintenance Plans",
-    description:
-      "Keep your HVAC system running efficiently with our preventive maintenance programs.",
-    href: "/services/maintenance-plans",
+      "Tuning, exhaust, intake & power upgrades for Ford Powerstroke diesel trucks.",
+    href: "/services/powerstroke-performance",
     icon: "Wrench",
-    category: "other" as const,
+    category: "specialty" as const,
   },
   {
-    title: "Indoor Air Quality",
+    title: "General Auto Repair",
     description:
-      "Breathe easier with our air quality solutions including filters, purifiers, and humidifiers.",
-    href: "/services/indoor-air-quality",
+      "Complete auto repair for all makes and models. Diagnostics, engine work, and maintenance.",
+    href: "/services/general-auto-repair",
+    icon: "Wrench",
+    category: "specialty" as const,
+  },
+  {
+    title: "Brake Service",
+    description:
+      "Complete brake service — pads, rotors, calipers, and full system diagnosis for all vehicles.",
+    href: "/services/brake-service",
+    icon: "Shield",
+    category: "specialty" as const,
+  },
+  {
+    title: "Custom Paint & Bodywork",
+    description:
+      "Professional paint booth for custom colors, collision repair, and show-quality finishes.",
+    href: "/services/custom-paint-bodywork",
     icon: "Fan",
-    category: "other" as const,
+    category: "specialty" as const,
+  },
+  {
+    title: "Vehicle Restoration",
+    description:
+      "Classic trucks, vintage cars, and project vehicles restored with care and precision.",
+    href: "/services/vehicle-restoration",
+    icon: "Wrench",
+    category: "specialty" as const,
   },
 ];
 
@@ -77,7 +77,7 @@ const testimonials = [
     location: "Winchester, ON",
     rating: 5,
     reviewText:
-      "Alpine Air responded within an hour when our furnace broke down in the middle of winter. Professional, knowledgeable, and fair pricing. Highly recommend!",
+      "Evan's Performance diagnosed my Powerstroke injector issue quickly and had my truck running perfectly within days. Professional, knowledgeable, and fair pricing. Highly recommend!",
     source: "google",
   },
   {
@@ -85,7 +85,7 @@ const testimonials = [
     location: "Morrisburg, ON",
     rating: 5,
     reviewText:
-      "Excellent service! They installed our new air conditioning system quickly and efficiently. The team was courteous and cleaned up after themselves.",
+      "Excellent service! They repainted my truck after some collision damage and the finish is flawless. The team was courteous and cleaned up after themselves.",
     source: "google",
   },
   {
@@ -93,7 +93,7 @@ const testimonials = [
     location: "Chesterville, ON",
     rating: 5,
     reviewText:
-      "We've been using Alpine Air for years. Their maintenance plan has kept our HVAC system running perfectly. Great value and trustworthy service.",
+      "We've been using Evan's Performance for years. Their maintenance plan has kept our vehicle running perfectly. Great value and trustworthy service.",
     source: "homestars",
   },
 ];
@@ -151,9 +151,9 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <Hero
-        subtitle="Your Trusted Local HVAC Experts"
-        title="Professional Heating & Cooling Services in Stormont, Dundas & Glengarry"
-        description="Proudly serving the United Counties of SD&G with expert HVAC installation, repair, and maintenance. 24/7 emergency service available."
+        subtitle="Powerstroke Specialist & Full-Service Auto Repair"
+        title="Professional Auto Repair Services in Stormont, Dundas & Glengarry"
+        description="Proudly serving the United Counties of SD&G with expert diesel repair, Powerstroke performance, custom paint, and full-service auto repair from our purpose-built Chesterville facility."
         showCTA
       />
 
@@ -203,11 +203,11 @@ export default function HomePage() {
       <Section background="muted" padding="lg">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Our HVAC Services
+            Our Auto Repair Services
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            From emergency repairs to new installations, we provide comprehensive
-            heating and cooling solutions for homes and businesses.
+            From diesel truck service to custom paint and restoration, we provide comprehensive
+            auto repair solutions for all makes and models.
           </p>
         </div>
 
@@ -228,10 +228,10 @@ export default function HomePage() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Why Choose Alpine Air?
+              Why Choose Evan's Performance?
             </h2>
             <p className="text-alpine-navy-100 text-lg mb-8">
-              We&apos;re not just another HVAC company. We&apos;re your neighbors,
+              We&apos;re not just another auto repair shop. We&apos;re your neighbors,
               committed to keeping SD&G homes comfortable year-round.
             </p>
 
@@ -261,15 +261,15 @@ export default function HomePage() {
           <div className="bg-alpine-navy-800 rounded-2xl p-8">
             <h3 className="text-2xl font-bold mb-4">Need Emergency Service?</h3>
             <p className="text-alpine-navy-100 mb-6">
-              Our team is available 24/7 for heating and cooling emergencies.
+              Our team is available 24/7 for auto repair emergencies.
               Don&apos;t suffer through extreme temperatures - call us now!
             </p>
             <a
-              href={`tel:${siteConfig.emergencyPhone}`}
+              href={`tel:${siteConfig.phone}`}
               className="inline-flex items-center gap-3 bg-white text-alpine-navy-900 px-6 py-4 rounded-xl font-bold text-xl hover:bg-alpine-navy-50 transition-colors"
             >
               <Phone className="w-6 h-6" />
-              {siteConfig.emergencyPhone}
+              {siteConfig.phone}
             </a>
           </div>
         </div>

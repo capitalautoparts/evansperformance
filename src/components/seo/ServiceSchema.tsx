@@ -24,7 +24,7 @@ export function ServiceSchema({
     url: `${siteConfig.url}${url}`,
     image: image || `${siteConfig.url}/images/services/${name.toLowerCase().replace(/\s+/g, "-")}.jpg`,
     provider: {
-      "@type": "HVACBusiness",
+      "@type": "AutoRepair",
       "@id": `${siteConfig.url}#business`,
       name: siteConfig.name,
       telephone: siteConfig.phone,
@@ -33,7 +33,7 @@ export function ServiceSchema({
       "@type": "AdministrativeArea",
       name: `${area}, Ontario, Canada`,
     })),
-    serviceType: "HVAC",
+    serviceType: "Auto Repair",
   };
 
   return <JsonLd data={schema} />;

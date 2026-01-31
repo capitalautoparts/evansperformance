@@ -19,10 +19,10 @@ export function Header() {
       <div className="bg-alpine-navy-900 text-white py-2 px-4 text-center text-sm">
         <span className="font-semibold">24/7 Emergency Service Available</span>
         <a
-          href={`tel:${siteConfig.emergencyPhone}`}
+          href={`tel:${siteConfig.phone}`}
           className="ml-2 underline hover:no-underline"
         >
-          Call Now: {siteConfig.emergencyPhone}
+          Call Now: {siteConfig.phone}
         </a>
       </div>
 
@@ -31,8 +31,8 @@ export function Header() {
           {/* Logo */}
           <Link href="/" className="flex-shrink-0">
             <Image
-              src="/images/alpineairhvaclogo.png"
-              alt="Alpine Air Heating & Cooling"
+              src="/logo.jpg"
+              alt="Evan's Performance"
               width={220}
               height={80}
               priority

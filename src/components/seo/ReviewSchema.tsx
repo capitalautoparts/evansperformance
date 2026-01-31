@@ -29,7 +29,7 @@ export function ReviewSchema({
   aggregateRating,
   itemReviewed = {
     name: siteConfig.name,
-    type: "HVACBusiness",
+    type: "AutoRepair",
   },
 }: ReviewSchemaProps) {
   const schema: Record<string, unknown> = {

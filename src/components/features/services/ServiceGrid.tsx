@@ -5,7 +5,7 @@ interface Service {
   description: string;
   href: string;
   icon?: string;
-  category?: "heating" | "cooling" | "other";
+  category?: "diesel" | "repair" | "specialty";
 }
 
 interface ServiceGridProps {

@@ -4,9 +4,9 @@ import { Section } from "@/components/layout/Section";
 import { siteConfig } from "@/lib/constants/site";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Alpine Air Heating & Cooling",
+  title: "Terms of Service | Evan's Performance",
   description:
-    "Terms of service for Alpine Air Heating and Cooling. Review our service agreement, warranty information, and policies.",
+    "Terms of service for Evan's Performance. Review our service agreement, warranty information, and policies.",
 };
 
 export default function TermsOfServicePage() {
@@ -26,14 +26,14 @@ export default function TermsOfServicePage() {
         <div className="max-w-3xl mx-auto prose prose-lg">
           <p className="lead text-xl text-gray-600 mb-8">
             These Terms of Service (&quot;Terms&quot;) govern your use of
-            Alpine Air Heating and Cooling&apos;s website and HVAC services.
+            Evan's Performance&apos;s website and auto repair services.
             By using our website or engaging our services, you agree to these
             Terms.
           </p>
 
           <h2>Service Agreement</h2>
           <p>
-            When you request HVAC services from Alpine Air Heating and Cooling,
+            When you request auto repair services from Evan's Performance,
             you enter into a service agreement with us. This agreement includes:
           </p>
           <ul>
@@ -118,7 +118,7 @@ export default function TermsOfServicePage() {
           <p>To ensure efficient service, you agree to:</p>
           <ul>
             <li>
-              Provide safe and reasonable access to HVAC equipment and work
+              Provide safe and reasonable access to vehicles and work
               areas
             </li>
             <li>
@@ -132,7 +132,7 @@ export default function TermsOfServicePage() {
 
           <h2>Emergency Services</h2>
           <p>
-            We offer emergency HVAC services for urgent heating and cooling
+            We offer emergency auto repair services for urgent auto repair
             failures. Emergency service rates may be higher than standard rates,
             particularly for after-hours, weekend, or holiday calls. Emergency
             rates will be communicated before service begins.
@@ -140,7 +140,7 @@ export default function TermsOfServicePage() {
 
           <h2>Limitation of Liability</h2>
           <p>
-            Alpine Air Heating and Cooling&apos;s liability is limited to the
+            Evan's Performance&apos;s liability is limited to the
             cost of the services provided. We are not liable for:
           </p>
           <ul>

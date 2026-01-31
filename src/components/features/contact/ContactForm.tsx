@@ -22,12 +22,17 @@ type ContactFormData = z.infer<typeof contactSchema>;
 
 const serviceOptions = [
   { value: "", label: "Select a service..." },
-  { value: "furnace-repair", label: "Furnace Repair" },
-  { value: "furnace-installation", label: "Furnace Installation" },
-  { value: "ac-repair", label: "AC Repair" },
-  { value: "ac-installation", label: "AC Installation" },
-  { value: "maintenance", label: "Maintenance Plan" },
-  { value: "emergency", label: "Emergency Service" },
+  { value: "diesel-repair", label: "Diesel Repair" },
+  { value: "general-repair", label: "General Auto Repair" },
+  { value: "brake-service", label: "Brake Service" },
+  { value: "engine-diagnostics", label: "Engine Diagnostics" },
+  { value: "custom-paint", label: "Custom Paint & Bodywork" },
+  { value: "vehicle-restoration", label: "Vehicle Restoration" },
+  { value: "oil-change", label: "Oil Change & Maintenance" },
+  { value: "exhaust", label: "Exhaust Systems" },
+  { value: "suspension", label: "Suspension & Steering" },
+  { value: "transmission", label: "Transmission Service" },
+  { value: "fleet-maintenance", label: "Fleet Maintenance" },
   { value: "other", label: "Other" },
 ];
 
@@ -177,7 +182,7 @@ export function ContactForm({
 
       <Textarea
         label="Message"
-        placeholder="Tell us about your HVAC needs..."
+        placeholder="Tell us about your vehicle repair needs..."
         rows={variant === "compact" ? 3 : 5}
         error={errors.message?.message}
         {...register("message")}

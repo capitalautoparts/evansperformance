@@ -48,8 +48,8 @@ export async function POST(request: NextRequest) {
     // Build FormData for Web3Forms (more reliable than JSON)
     const formData = new FormData();
     formData.append("access_key", web3formsKey);
-    formData.append("subject", `New Quote Request: ${service} - Alpine Air HVAC`);
-    formData.append("from_name", "Alpine Air Website");
+    formData.append("subject", `New Quote Request: ${service} - Evan's Performance`);
+    formData.append("from_name", "Evan's Performance Website");
     formData.append("name", name);
     formData.append("email", email);
     formData.append("phone", phone);

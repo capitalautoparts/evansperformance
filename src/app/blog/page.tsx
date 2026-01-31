@@ -1,36 +1,36 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen, Flame, Snowflake, Wrench, ArrowRight } from "lucide-react";
+import { BookOpen, Wrench, ArrowRight, Car, Paintbrush } from "lucide-react";
 import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/Button";
 import { Card, CardContent } from "@/components/ui/Card";
 
 export const metadata: Metadata = {
-  title: "HVAC Tips & News | Alpine Air Heating & Cooling Blog",
+  title: "Auto Repair Tips & News | Evan's Performance Blog",
   description:
-    "HVAC tips, maintenance advice, and industry news from Alpine Air Heating and Cooling. Coming soon - helpful articles for North & South Dundas homeowners.",
+    "Auto repair tips, maintenance advice, and industry news from Evan's Performance. Coming soon - helpful articles for vehicle owners in North & South Dundas.",
 };
 
 const upcomingTopics = [
   {
-    title: "Preparing Your Furnace for Winter",
+    title: "Diesel Maintenance Tips for Winter",
     description:
-      "Essential maintenance tips to ensure your furnace runs efficiently all winter long.",
-    icon: Flame,
+      "Essential maintenance tips to keep your diesel engine running reliably through harsh Ontario winters.",
+    icon: Wrench,
     color: "orange",
   },
   {
-    title: "AC Maintenance Checklist",
+    title: "When to Replace Your Brake Pads",
     description:
-      "Keep your air conditioner running smoothly with this seasonal maintenance guide.",
-    icon: Snowflake,
+      "Know the warning signs and recommended intervals for brake pad replacement to stay safe on the road.",
+    icon: Car,
     color: "blue",
   },
   {
-    title: "Heat Pump Buying Guide",
+    title: "Benefits of Custom Paint Protection",
     description:
-      "Everything you need to know about choosing the right heat pump for your Ontario home.",
-    icon: Wrench,
+      "Everything you need to know about protecting your vehicle's finish with quality paint and coatings.",
+    icon: Paintbrush,
     color: "green",
   },
 ];
@@ -45,11 +45,11 @@ export default function BlogPage() {
             <BookOpen className="w-8 h-8" />
           </div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            HVAC Tips & News
+            Auto Repair Tips & News
           </h1>
           <p className="text-xl text-alpine-navy-100 max-w-2xl mx-auto">
             Helpful articles, maintenance tips, and industry insights for
-            homeowners in North Dundas and South Dundas.
+            vehicle owners in North Dundas and South Dundas.
           </p>
         </div>
       </section>
@@ -65,9 +65,8 @@ export default function BlogPage() {
           </h2>
           <p className="text-lg text-gray-600 mb-8">
             Our team is working on articles to help you get the most out of your
-            heating and cooling systems. Check back soon for tips on
-            maintenance, energy savings, and making smart HVAC decisions for
-            your home.
+            vehicle. Check back soon for tips on maintenance, performance upgrades,
+            and making smart decisions about your car or truck.
           </p>
 
           {/* Upcoming Topics */}
@@ -110,7 +109,7 @@ export default function BlogPage() {
             In the Meantime...
           </h2>
           <p className="text-gray-600 mb-8">
-            Have questions about your HVAC system? We&apos;re here to help.
+            Have questions about your vehicle? We&apos;re here to help.
             Check out our services or get in touch directly.
           </p>
 
@@ -137,11 +136,11 @@ export default function BlogPage() {
       <Section background="primary" padding="lg">
         <div className="text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
-            Need HVAC Help Now?
+            Need Auto Repair Help Now?
           </h2>
           <p className="text-alpine-navy-100 text-lg mb-8 max-w-2xl mx-auto">
             Don&apos;t wait for our blog - contact us directly for expert advice
-            and service. We&apos;re happy to answer your HVAC questions.
+            and service. We&apos;re happy to answer your auto repair questions.
           </p>
           <Button variant="cta" size="lg" asChild>
             <Link href="/contact">Get Expert Help</Link>

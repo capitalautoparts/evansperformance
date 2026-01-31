@@ -17,13 +17,13 @@ export function Footer() {
               <Link href="/" className="inline-block">
                 <div className="text-white">
                   <span className="text-2xl font-bold tracking-tight">ALPINE AIR</span>
-                  <span className="block text-sm text-alpine-blue-400 tracking-wider mt-1">HEATING & COOLING</span>
+                  <span className="block text-sm text-alpine-blue-400 tracking-wider mt-1">AUTO REPAIR</span>
                 </div>
               </Link>
             </div>
             <p className="text-alpine-navy-300 mb-6">
-              Your trusted HVAC contractor serving the United Counties of Stormont, Dundas and Glengarry.
-              Professional heating and cooling services since 2020.
+              Your trusted auto repair specialist serving the United Counties of Stormont, Dundas and Glengarry.
+              Professional auto repair services since 2020.
             </p>
             <div className="flex gap-4">
               <a
