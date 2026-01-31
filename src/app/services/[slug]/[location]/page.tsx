@@ -96,10 +96,10 @@ export default async function LocationServicePage({
       <BreadcrumbSchema items={breadcrumbs} />
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-alpine-navy-800 to-alpine-navy-950 text-white py-16 md:py-20">
+      <section className="bg-gradient-to-br from-evans-dark-800 to-evans-dark-950 text-white py-16 md:py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
-            <nav className="text-alpine-navy-200 text-sm mb-4">
+            <nav className="text-evans-dark-200 text-sm mb-4">
               <Link href="/" className="hover:text-white">
                 Home
               </Link>
@@ -115,8 +115,8 @@ export default async function LocationServicePage({
               <span className="text-white">{locationData.name}</span>
             </nav>
             <div className="flex items-center gap-2 mb-4">
-              <MapPin className="w-5 h-5 text-alpine-blue-400" />
-              <span className="text-alpine-blue-400">
+              <MapPin className="w-5 h-5 text-evans-red-400" />
+              <span className="text-evans-red-400">
                 {locationData.name}, {locationData.region}
               </span>
             </div>
@@ -162,7 +162,7 @@ export default async function LocationServicePage({
               <div className="space-y-4">
                 {service.benefits.slice(0, 4).map((benefit, index) => (
                   <div key={index} className="flex items-start gap-3">
-                    <CheckCircle className="w-6 h-6 text-alpine-navy-600 flex-shrink-0 mt-0.5" />
+                    <CheckCircle className="w-6 h-6 text-evans-dark-600 flex-shrink-0 mt-0.5" />
                     <div>
                       <p className="font-semibold text-gray-900">
                         {benefit.title}
@@ -180,9 +180,9 @@ export default async function LocationServicePage({
           {/* Sidebar */}
           <div className="space-y-6">
             {/* Contact Card */}
-            <Card variant="elevated" className="bg-alpine-navy-50">
+            <Card variant="elevated" className="bg-evans-dark-50">
               <CardContent className="p-6">
-                <h3 className="font-bold text-alpine-navy-800 mb-4">
+                <h3 className="font-bold text-evans-dark-800 mb-4">
                   Need {service.title} in {locationData.name}?
                 </h3>
                 <p className="text-gray-700 mb-4">
@@ -190,7 +190,7 @@ export default async function LocationServicePage({
                 </p>
                 <a
                   href={`tel:${siteConfig.phone}`}
-                  className="flex items-center gap-2 text-alpine-navy-900 font-semibold text-lg hover:text-alpine-navy-800 mb-4"
+                  className="flex items-center gap-2 text-evans-dark-900 font-semibold text-lg hover:text-evans-dark-800 mb-4"
                 >
                   <Phone className="w-5 h-5" />
                   {siteConfig.phone}
@@ -214,7 +214,7 @@ export default async function LocationServicePage({
                 </p>
                 <Link
                   href={`/service-areas/${location}`}
-                  className="inline-flex items-center text-alpine-navy-900 font-medium hover:text-alpine-navy-800"
+                  className="inline-flex items-center text-evans-dark-900 font-medium hover:text-evans-dark-800"
                 >
                   Learn more about our service in {locationData.name}
                   <ArrowRight className="w-4 h-4 ml-1" />
@@ -236,7 +236,7 @@ export default async function LocationServicePage({
                         <li key={ls.locationSlug}>
                           <Link
                             href={`/services/${slug}/${ls.locationSlug}`}
-                            className="text-alpine-navy-900 hover:text-alpine-navy-800 hover:underline"
+                            className="text-evans-dark-900 hover:text-evans-dark-800 hover:underline"
                           >
                             {loc?.name || ls.locationSlug}
                           </Link>
@@ -260,7 +260,7 @@ export default async function LocationServicePage({
           <div className="space-y-6">
             {service.process.map((step) => (
               <div key={step.step} className="flex gap-4">
-                <div className="flex-shrink-0 w-10 h-10 bg-alpine-navy-600 text-white rounded-full flex items-center justify-center font-bold">
+                <div className="flex-shrink-0 w-10 h-10 bg-evans-dark-600 text-white rounded-full flex items-center justify-center font-bold">
                   {step.step}
                 </div>
                 <div>
@@ -298,10 +298,10 @@ export default async function LocationServicePage({
               <Link key={relSlug} href={`/services/${relSlug}`}>
                 <Card
                   variant="elevated"
-                  className="h-full hover:border-alpine-navy-500 transition-colors group"
+                  className="h-full hover:border-evans-dark-500 transition-colors group"
                 >
                   <CardContent className="p-6">
-                    <h3 className="font-bold text-gray-900 group-hover:text-alpine-navy-900 mb-2">
+                    <h3 className="font-bold text-gray-900 group-hover:text-evans-dark-900 mb-2">
                       {relService.title}
                     </h3>
                     <p className="text-gray-600 text-sm line-clamp-2">
@@ -321,7 +321,7 @@ export default async function LocationServicePage({
           <h2 className="text-3xl font-bold text-white mb-4">
             Ready for {service.title} in {locationData.name}?
           </h2>
-          <p className="text-xl text-alpine-navy-100 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl text-evans-dark-100 mb-8 max-w-2xl mx-auto">
             Contact Evan's Performance today for professional,
             reliable auto repair service in {locationData.name} and throughout{" "}
             {locationData.region}.

@@ -39,15 +39,15 @@ export default function BlogPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-alpine-navy-800 to-alpine-navy-950 text-white py-16">
+      <section className="bg-gradient-to-br from-evans-dark-800 to-evans-dark-950 text-white py-16">
         <div className="container mx-auto px-4 text-center">
-          <div className="w-16 h-16 bg-alpine-navy-900 rounded-full flex items-center justify-center mx-auto mb-6">
+          <div className="w-16 h-16 bg-evans-dark-900 rounded-full flex items-center justify-center mx-auto mb-6">
             <BookOpen className="w-8 h-8" />
           </div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             Auto Repair Tips & News
           </h1>
-          <p className="text-xl text-alpine-navy-100 max-w-2xl mx-auto">
+          <p className="text-xl text-evans-dark-100 max-w-2xl mx-auto">
             Helpful articles, maintenance tips, and industry insights for
             vehicle owners in North Dundas and South Dundas.
           </p>
@@ -57,7 +57,7 @@ export default function BlogPage() {
       {/* Coming Soon Section */}
       <Section background="white" padding="lg">
         <div className="max-w-3xl mx-auto text-center">
-          <div className="inline-block px-4 py-2 bg-alpine-navy-100 text-alpine-navy-900 rounded-full text-sm font-semibold mb-6">
+          <div className="inline-block px-4 py-2 bg-evans-dark-100 text-evans-dark-900 rounded-full text-sm font-semibold mb-6">
             Coming Soon
           </div>
           <h2 className="text-3xl font-bold text-gray-900 mb-4">
@@ -80,7 +80,7 @@ export default function BlogPage() {
                         ? "bg-orange-100"
                         : topic.color === "blue"
                           ? "bg-blue-100"
-                          : "bg-alpine-navy-100"
+                          : "bg-evans-dark-100"
                     }`}
                   >
                     <topic.icon
@@ -89,7 +89,7 @@ export default function BlogPage() {
                           ? "text-orange-600"
                           : topic.color === "blue"
                             ? "text-blue-600"
-                            : "text-alpine-navy-600"
+                            : "text-evans-dark-600"
                       }`}
                     />
                   </div>
@@ -116,17 +116,17 @@ export default function BlogPage() {
           <div className="grid sm:grid-cols-2 gap-4 max-w-lg mx-auto">
             <Link
               href="/services"
-              className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-alpine-navy-500 transition-colors group"
+              className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-evans-dark-500 transition-colors group"
             >
               <span className="font-semibold text-gray-900">Our Services</span>
-              <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
+              <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-evans-dark-600" />
             </Link>
             <Link
               href="/contact"
-              className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-alpine-navy-500 transition-colors group"
+              className="flex items-center justify-between p-4 bg-white rounded-lg border border-gray-200 hover:border-evans-dark-500 transition-colors group"
             >
               <span className="font-semibold text-gray-900">Contact Us</span>
-              <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
+              <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-evans-dark-600" />
             </Link>
           </div>
         </div>
@@ -138,7 +138,7 @@ export default function BlogPage() {
           <h2 className="text-3xl font-bold text-white mb-4">
             Need Auto Repair Help Now?
           </h2>
-          <p className="text-alpine-navy-100 text-lg mb-8 max-w-2xl mx-auto">
+          <p className="text-evans-dark-100 text-lg mb-8 max-w-2xl mx-auto">
             Don&apos;t wait for our blog - contact us directly for expert advice
             and service. We&apos;re happy to answer your auto repair questions.
           </p>

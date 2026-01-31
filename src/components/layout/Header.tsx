@@ -14,10 +14,10 @@ export function Header() {
   const [servicesOpen, setServicesOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm">
-      {/* Emergency Banner */}
-      <div className="bg-alpine-navy-900 text-white py-2 px-4 text-center text-sm">
-        <span className="font-semibold">24/7 Emergency Service Available</span>
+    <header className="sticky top-0 z-50 bg-evans-dark-900 border-b border-evans-dark-700">
+      {/* Red accent top bar */}
+      <div className="bg-evans-red-500 text-white py-2 px-4 text-center text-sm font-bold tracking-wide">
+        <span>24/7 EMERGENCY SERVICE</span>
         <a
           href={`tel:${siteConfig.phone}`}
           className="ml-2 underline hover:no-underline"
@@ -50,7 +50,7 @@ export function Header() {
                   onMouseEnter={() => setServicesOpen(true)}
                   onMouseLeave={() => setServicesOpen(false)}
                 >
-                  <button className="flex items-center gap-1 text-gray-700 hover:text-alpine-navy-900 font-medium transition-colors">
+                  <button className="flex items-center gap-1 text-evans-dark-200 hover:text-evans-red-400 font-medium transition-colors">
                     {item.name}
                     <ChevronDown className="w-4 h-4" />
                   </button>
@@ -58,7 +58,7 @@ export function Header() {
                   {/* Dropdown */}
                   <div
                     className={cn(
-                      "absolute top-full left-0 mt-2 w-[600px] bg-white rounded-xl shadow-xl border border-gray-100 p-6 transition-all duration-200",
+                      "absolute top-full left-0 mt-2 w-[600px] bg-evans-dark-800 rounded-xl shadow-2xl border border-evans-dark-600 p-6 transition-all duration-200",
                       servicesOpen
                         ? "opacity-100 visible translate-y-0"
                         : "opacity-0 invisible -translate-y-2"
@@ -67,7 +67,7 @@ export function Header() {
                     <div className="grid grid-cols-3 gap-6">
                       {serviceNavigation.map((category) => (
                         <div key={category.category}>
-                          <h4 className="font-bold text-alpine-navy-900 mb-3">
+                          <h4 className="font-bold text-evans-red-400 mb-3">
                             {category.category}
                           </h4>
                           <ul className="space-y-2">
@@ -75,7 +75,7 @@ export function Header() {
                               <li key={service.href}>
                                 <Link
                                   href={service.href}
-                                  className="text-sm text-gray-600 hover:text-alpine-navy-900 transition-colors"
+                                  className="text-sm text-evans-dark-300 hover:text-white transition-colors"
                                 >
                                   {service.name}
                                 </Link>
@@ -85,10 +85,10 @@ export function Header() {
                         </div>
                       ))}
                     </div>
-                    <div className="mt-6 pt-4 border-t border-gray-100">
+                    <div className="mt-6 pt-4 border-t border-evans-dark-600">
                       <Link
                         href="/services"
-                        className="text-alpine-navy-900 font-semibold hover:underline"
+                        className="text-evans-red-400 font-semibold hover:text-evans-red-300"
                       >
                         View All Services →
                       </Link>
@@ -99,7 +99,7 @@ export function Header() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className="text-gray-700 hover:text-alpine-navy-900 font-medium transition-colors"
+                  className="text-evans-dark-200 hover:text-evans-red-400 font-medium transition-colors"
                 >
                   {item.name}
                 </Link>
@@ -111,7 +111,7 @@ export function Header() {
           <div className="hidden lg:flex items-center gap-4">
             <a
               href={`tel:${siteConfig.phone}`}
-              className="flex items-center gap-2 text-alpine-navy-900 font-semibold hover:text-alpine-navy-950"
+              className="flex items-center gap-2 text-white font-semibold hover:text-evans-red-400"
             >
               <Phone className="w-5 h-5" />
               <span>{siteConfig.phone}</span>
@@ -124,7 +124,7 @@ export function Header() {
           {/* Mobile menu button */}
           <button
             type="button"
-            className="lg:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100"
+            className="lg:hidden p-2 rounded-lg text-white hover:bg-evans-dark-800"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-expanded={mobileMenuOpen}
             aria-label="Toggle navigation menu"
@@ -149,16 +149,16 @@ export function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="block py-3 px-4 text-gray-700 hover:bg-alpine-navy-50 hover:text-alpine-navy-900 rounded-lg font-medium"
+                className="block py-3 px-4 text-evans-dark-200 hover:bg-evans-dark-800 hover:text-evans-red-400 rounded-lg font-medium"
                 onClick={() => setMobileMenuOpen(false)}
               >
                 {item.name}
               </Link>
             ))}
-            <hr className="my-4" />
+            <hr className="my-4 border-evans-dark-700" />
             <a
               href={`tel:${siteConfig.phone}`}
-              className="flex items-center gap-2 py-3 px-4 text-alpine-navy-900 font-semibold"
+              className="flex items-center gap-2 py-3 px-4 text-white font-semibold"
             >
               <Phone className="w-5 h-5" />
               <span>{siteConfig.phone}</span>

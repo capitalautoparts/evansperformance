@@ -32,21 +32,19 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         ref={ref}
         disabled={disabled || isLoading}
         className={cn(
-          "inline-flex items-center justify-center font-semibold rounded-lg transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed",
-          // Variants
+          "inline-flex items-center justify-center font-bold rounded-lg transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed",
           {
-            "bg-alpine-blue-500 text-white hover:bg-alpine-blue-600 focus-visible:ring-alpine-blue-400":
+            "bg-evans-red-500 text-white hover:bg-evans-red-600 focus-visible:ring-evans-red-400":
               variant === "primary",
-            "bg-alpine-navy-100 text-alpine-navy-900 hover:bg-alpine-navy-200 focus-visible:ring-alpine-navy-400":
+            "bg-evans-dark-100 text-evans-dark-900 hover:bg-evans-dark-200 focus-visible:ring-evans-dark-400":
               variant === "secondary",
-            "border-2 border-alpine-navy-900 text-alpine-navy-900 hover:bg-alpine-navy-50 focus-visible:ring-alpine-navy-500":
+            "border-2 border-evans-dark-900 text-evans-dark-900 hover:bg-evans-dark-900 hover:text-white focus-visible:ring-evans-dark-500":
               variant === "outline",
-            "text-alpine-navy-900 hover:bg-alpine-navy-50 focus-visible:ring-alpine-navy-500":
+            "text-evans-dark-900 hover:bg-evans-dark-100 focus-visible:ring-evans-dark-500":
               variant === "ghost",
-            "bg-alpine-blue-500 text-white hover:bg-alpine-blue-600 focus-visible:ring-alpine-blue-400 shadow-lg hover:shadow-xl":
+            "bg-evans-red-500 text-white hover:bg-evans-red-600 focus-visible:ring-evans-red-400 shadow-lg shadow-evans-red-500/25 hover:shadow-xl hover:shadow-evans-red-500/30":
               variant === "cta",
           },
-          // Sizes
           {
             "text-sm px-3 py-1.5": size === "sm",
             "text-base px-5 py-2.5": size === "md",
@@ -64,19 +62,8 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
               fill="none"
               viewBox="0 0 24 24"
             >
-              <circle
-                className="opacity-25"
-                cx="12"
-                cy="12"
-                r="10"
-                stroke="currentColor"
-                strokeWidth="4"
-              />
-              <path
-                className="opacity-75"
-                fill="currentColor"
-                d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-              />
+              <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+              <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
             </svg>
             Loading...
           </>

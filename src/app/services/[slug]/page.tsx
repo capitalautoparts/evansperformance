@@ -92,10 +92,10 @@ export default async function ServicePage({
       <BreadcrumbSchema items={breadcrumbs} />
 
       {/* Hero Section with H1 */}
-      <section className="bg-gradient-to-br from-alpine-navy-800 to-alpine-navy-950 text-white py-16 md:py-20">
+      <section className="bg-gradient-to-br from-evans-dark-800 to-evans-dark-950 text-white py-16 md:py-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl">
-            <nav className="text-alpine-navy-200 text-sm mb-4">
+            <nav className="text-evans-dark-200 text-sm mb-4">
               <Link href="/" className="hover:text-white">
                 Home
               </Link>
@@ -109,7 +109,7 @@ export default async function ServicePage({
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               {service.h1}
             </h1>
-            <p className="text-xl text-alpine-navy-100 leading-relaxed">
+            <p className="text-xl text-evans-dark-100 leading-relaxed">
               {service.intro}
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4">
@@ -145,8 +145,8 @@ export default async function ServicePage({
                 {service.benefits.map((benefit, index) => (
                   <div key={index} className="flex gap-4">
                     <div className="flex-shrink-0">
-                      <div className="w-10 h-10 rounded-full bg-alpine-navy-100 flex items-center justify-center">
-                        <CheckCircle className="w-5 h-5 text-alpine-navy-900" />
+                      <div className="w-10 h-10 rounded-full bg-evans-dark-100 flex items-center justify-center">
+                        <CheckCircle className="w-5 h-5 text-evans-dark-900" />
                       </div>
                     </div>
                     <div>
@@ -174,7 +174,7 @@ export default async function ServicePage({
                     className="flex gap-4 p-4 bg-gray-50 rounded-lg"
                   >
                     <div className="flex-shrink-0">
-                      <div className="w-8 h-8 rounded-full bg-alpine-navy-900 text-white flex items-center justify-center font-bold text-sm">
+                      <div className="w-8 h-8 rounded-full bg-evans-dark-900 text-white flex items-center justify-center font-bold text-sm">
                         {step.step}
                       </div>
                     </div>
@@ -235,7 +235,7 @@ export default async function ServicePage({
                             ? `/services/${slug}/${location.slug}`
                             : `/service-areas/${location.slug}`
                           }
-                          className="inline-flex items-center gap-2 px-4 py-2 bg-alpine-navy-100 text-alpine-navy-800 rounded-full hover:bg-alpine-navy-200 transition-colors font-medium"
+                          className="inline-flex items-center gap-2 px-4 py-2 bg-evans-dark-100 text-evans-dark-800 rounded-full hover:bg-evans-dark-200 transition-colors font-medium"
                         >
                           <MapPin className="w-4 h-4" />
                           {location.name}
@@ -274,7 +274,7 @@ export default async function ServicePage({
                             ? `/services/${slug}/${location.slug}`
                             : `/service-areas/${location.slug}`
                           }
-                          className="inline-flex items-center gap-2 px-4 py-2 bg-alpine-navy-100 text-alpine-navy-800 rounded-full hover:bg-alpine-navy-200 transition-colors font-medium"
+                          className="inline-flex items-center gap-2 px-4 py-2 bg-evans-dark-100 text-evans-dark-800 rounded-full hover:bg-evans-dark-200 transition-colors font-medium"
                         >
                           <MapPin className="w-4 h-4" />
                           {location.name}
@@ -298,7 +298,7 @@ export default async function ServicePage({
               </div>
 
               <p className="text-gray-500 text-sm">
-                <Link href="/service-areas" className="text-alpine-navy-900 hover:underline">
+                <Link href="/service-areas" className="text-evans-dark-900 hover:underline">
                   View all service areas →
                 </Link>
               </p>
@@ -322,13 +322,13 @@ export default async function ServicePage({
                     <Link
                       key={related!.slug}
                       href={`/services/${related!.slug}`}
-                      className="group p-4 border border-gray-200 rounded-lg hover:border-alpine-navy-500 hover:bg-alpine-navy-50 transition-colors"
+                      className="group p-4 border border-gray-200 rounded-lg hover:border-evans-dark-500 hover:bg-evans-dark-50 transition-colors"
                     >
                       <div className="flex items-center justify-between">
-                        <h3 className="font-semibold text-gray-900 group-hover:text-alpine-navy-900">
+                        <h3 className="font-semibold text-gray-900 group-hover:text-evans-dark-900">
                           {related!.title}
                         </h3>
-                        <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-alpine-navy-600" />
+                        <ArrowRight className="w-5 h-5 text-gray-400 group-hover:text-evans-dark-600" />
                       </div>
                     </Link>
                   ))}
@@ -357,7 +357,7 @@ export default async function ServicePage({
                 </h3>
                 <a
                   href={`tel:${siteConfig.phone}`}
-                  className="flex items-center gap-3 text-alpine-navy-900 font-semibold text-lg hover:text-alpine-navy-800"
+                  className="flex items-center gap-3 text-evans-dark-900 font-semibold text-lg hover:text-evans-dark-800"
                 >
                   <Phone className="w-5 h-5" />
                   {siteConfig.phone}
@@ -372,15 +372,15 @@ export default async function ServicePage({
             <Card variant="bordered">
               <CardContent className="p-6 space-y-4">
                 <div className="flex items-center gap-3">
-                  <Shield className="w-5 h-5 text-alpine-navy-600" />
+                  <Shield className="w-5 h-5 text-evans-dark-600" />
                   <span className="text-gray-700">Licensed & Insured</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Clock className="w-5 h-5 text-alpine-navy-600" />
+                  <Clock className="w-5 h-5 text-evans-dark-600" />
                   <span className="text-gray-700">Same-Day Service</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <Award className="w-5 h-5 text-alpine-navy-600" />
+                  <Award className="w-5 h-5 text-evans-dark-600" />
                   <span className="text-gray-700">Satisfaction Guaranteed</span>
                 </div>
               </CardContent>
@@ -395,7 +395,7 @@ export default async function ServicePage({
           <h2 className="text-3xl font-bold text-white mb-4">
             Ready to Get Started?
           </h2>
-          <p className="text-alpine-navy-100 text-lg mb-8 max-w-2xl mx-auto">
+          <p className="text-evans-dark-100 text-lg mb-8 max-w-2xl mx-auto">
             Contact Evan's Performance today for professional {service.title.toLowerCase()} services
             in North Dundas and South Dundas.
           </p>

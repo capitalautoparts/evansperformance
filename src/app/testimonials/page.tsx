@@ -133,12 +133,12 @@ export default function TestimonialsPage() {
       />
 
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-alpine-navy-800 to-alpine-navy-950 text-white py-16">
+      <section className="bg-gradient-to-br from-evans-dark-800 to-evans-dark-950 text-white py-16">
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
             What Our Customers Say
           </h1>
-          <p className="text-xl text-alpine-navy-100 mb-6 max-w-2xl mx-auto">
+          <p className="text-xl text-evans-dark-100 mb-6 max-w-2xl mx-auto">
             Don&apos;t just take our word for it. Here&apos;s what vehicle owners
             throughout Stormont, Dundas & Glengarry have to say about their
             experience with Evan&apos;s Performance.
@@ -159,8 +159,8 @@ export default function TestimonialsPage() {
             <Card key={index} variant="bordered" className="h-full">
               <CardContent className="p-6">
                 <div className="flex items-start gap-4 mb-4">
-                  <div className="w-12 h-12 rounded-full bg-alpine-navy-100 flex items-center justify-center flex-shrink-0">
-                    <Quote className="w-6 h-6 text-alpine-navy-600" />
+                  <div className="w-12 h-12 rounded-full bg-evans-dark-100 flex items-center justify-center flex-shrink-0">
+                    <Quote className="w-6 h-6 text-evans-dark-600" />
                   </div>
                   <div>
                     <h3 className="font-bold text-gray-900">
@@ -169,7 +169,7 @@ export default function TestimonialsPage() {
                     <p className="text-sm text-gray-500">
                       {testimonial.location}, ON
                     </p>
-                    <p className="text-sm text-alpine-navy-600">
+                    <p className="text-sm text-evans-dark-600">
                       {testimonial.service}
                     </p>
                   </div>
@@ -222,14 +222,14 @@ export default function TestimonialsPage() {
             Call us at{" "}
             <a
               href={`tel:${siteConfig.phone}`}
-              className="text-alpine-navy-900 font-semibold hover:underline"
+              className="text-evans-dark-900 font-semibold hover:underline"
             >
               {siteConfig.phone}
             </a>{" "}
             or email{" "}
             <a
               href={`mailto:${siteConfig.email}`}
-              className="text-alpine-navy-900 font-semibold hover:underline"
+              className="text-evans-dark-900 font-semibold hover:underline"
             >
               {siteConfig.email}
             </a>{" "}

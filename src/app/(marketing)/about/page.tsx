@@ -8,6 +8,8 @@ import {
   Clock,
   CheckCircle,
   Phone,
+  Wrench,
+  Gauge,
 } from "lucide-react";
 import { Hero } from "@/components/common/Hero";
 import { Section } from "@/components/layout/Section";
@@ -18,234 +20,195 @@ import { siteConfig } from "@/lib/constants/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about Evan's Performance - your trusted local auto repair specialist serving the United Counties of Stormont, Dundas and Glengarry (SD&G), Ontario since 2020.",
+    "Learn about Evan's Performance - Powerstroke specialist and full-service auto repair serving SD&G, Ontario. Purpose-built facility. Real expertise.",
 };
-
-const values = [
-  {
-    icon: Heart,
-    title: "Customer First",
-    description:
-      "Your comfort and satisfaction are our top priorities. We treat every home like our own.",
-  },
-  {
-    icon: Shield,
-    title: "Integrity",
-    description:
-      "Honest assessments, transparent pricing, and quality work you can trust.",
-  },
-  {
-    icon: Award,
-    title: "Excellence",
-    description:
-      "We hold ourselves to the highest standards in every installation and repair.",
-  },
-  {
-    icon: Users,
-    title: "Community",
-    description:
-      "As a locally owned business, we're proud to serve our neighbors across SD&G.",
-  },
-];
-
-const certifications = [
-  "Licensed auto repair Contractors",
-  "TSSA Certified Technicians",
-  "HRAI Member",
-  "Fully Insured & Bonded",
-  "EPA 608 Certified",
-  "Factory Trained on Major Brands",
-];
 
 export default function AboutPage() {
   return (
     <>
       <Hero
-        title="About Evan's Performance"
-        description="Your trusted local auto repair experts, proudly serving the United Counties of Stormont, Dundas and Glengarry (SD&G) since 2020."
+        title="The Story Behind the Shop"
+        subtitle="About Evan's Performance"
+        description="Purpose-built. Performance-driven. Proudly local."
         size="md"
         showCTA={false}
       />
 
-      {/* Our Story */}
+      {/* Evan's Story — narrative-driven */}
       <Section background="white" padding="lg">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
-            <div className="space-y-4 text-lg text-gray-600">
-              <p>
-                Evan's Performance was founded with a simple mission:
-                to provide honest, reliable auto repair services to our neighbors across
-                Stormont, Dundas and Glengarry. As a locally owned and operated business, we
-                understand the unique auto repair needs of homes in our
-                region.
-              </p>
-              <p>
-                Over the years, we&apos;ve built our reputation on quality
-                workmanship, fair pricing, and exceptional customer service. Our
-                team of certified technicians brings years of experience to every
-                job, whether it&apos;s a simple repair or a complete system
-                installation.
-              </p>
-              <p>
-                We&apos;re not just another auto repair shop – we&apos;re your
-                neighbors. When you call Evan's Performance, you can trust that you&apos;re
-                getting the same care and attention we&apos;d give our own families.
-              </p>
-            </div>
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-black text-evans-dark-900 mb-4">
+              Built By a Diesel Guy, For Diesel Guys
+            </h2>
+            <div className="w-16 h-1 bg-evans-red-500 mx-auto" />
           </div>
-          <div className="bg-alpine-navy-100 rounded-2xl p-8 text-center">
-            <div className="text-6xl font-bold text-alpine-navy-900 mb-2">
-              [X]+
-            </div>
-            <p className="text-xl text-gray-700 mb-6">
-              Years Serving SD&G
+
+          <div className="space-y-6 text-lg text-evans-dark-600 leading-relaxed">
+            <p>
+              Evan&apos;s Performance didn&apos;t start in a boardroom. It started in a garage,
+              with a Powerstroke that needed work and a guy who wasn&apos;t satisfied with the
+              options available. Too many shops treat diesel trucks like oversized cars.
+              We knew there had to be a better way.
             </p>
-            <div className="grid grid-cols-2 gap-6">
-              <div>
-                <div className="text-3xl font-bold text-alpine-navy-900">
-                  [X]+
-                </div>
-                <p className="text-gray-600">Happy Customers</p>
-              </div>
-              <div>
-                <div className="text-3xl font-bold text-alpine-navy-900">
-                  24/7
-                </div>
-                <p className="text-gray-600">Emergency Service</p>
-              </div>
-            </div>
+            <p>
+              What began as a passion for Ford Powerstroke engines grew into a full-service
+              auto repair operation serving all of Stormont, Dundas &amp; Glengarry. Today, we
+              work on everything from daily drivers to show trucks — but diesel performance
+              is still in our DNA.
+            </p>
+            <p className="font-semibold text-evans-dark-900">
+              Every vehicle that rolls through our doors gets the same thing: honest diagnostics,
+              quality parts, and work we stand behind. No shortcuts. No BS.
+            </p>
           </div>
         </div>
       </Section>
 
-      {/* Our Values */}
+      {/* New Facility — prominent highlight */}
+      <section className="bg-evans-dark-900 py-16 md:py-24 relative overflow-hidden">
+        <div className="absolute top-0 left-0 right-0 h-1 bg-evans-red-500" />
+        <div className="absolute inset-0 opacity-5">
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+            <Gauge className="w-[500px] h-[500px]" strokeWidth={0.3} />
+          </div>
+        </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <p className="text-evans-red-400 font-bold uppercase tracking-widest mb-4">New Facility</p>
+              <h2 className="text-3xl md:text-4xl font-black text-white mb-6">
+                Purpose-Built for Performance
+              </h2>
+              <p className="text-evans-dark-300 text-lg mb-8">
+                Our new Chesterville facility was designed from the ground up for serious
+                automotive work. Professional paint booth. Full diagnostic bay. Enough space
+                to handle everything from routine maintenance to complete restorations.
+              </p>
+              <p className="text-evans-dark-300 text-lg">
+                This isn&apos;t a converted barn or a rented bay. This is a shop built to do
+                the job right.
+              </p>
+            </div>
+            <div className="grid grid-cols-2 gap-6">
+              <div className="bg-evans-dark-800 border border-evans-dark-700 rounded-xl p-6 text-center">
+                <Wrench className="w-10 h-10 text-evans-red-500 mx-auto mb-3" />
+                <p className="font-bold text-white text-lg">Full Diagnostic Bay</p>
+              </div>
+              <div className="bg-evans-dark-800 border border-evans-dark-700 rounded-xl p-6 text-center">
+                <div className="w-10 h-10 bg-evans-red-500 rounded-full flex items-center justify-center mx-auto mb-3">
+                  <span className="text-white font-black text-sm">PAINT</span>
+                </div>
+                <p className="font-bold text-white text-lg">Professional Paint Booth</p>
+              </div>
+              <div className="bg-evans-dark-800 border border-evans-dark-700 rounded-xl p-6 text-center">
+                <Shield className="w-10 h-10 text-evans-red-500 mx-auto mb-3" />
+                <p className="font-bold text-white text-lg">Licensed &amp; Insured</p>
+              </div>
+              <div className="bg-evans-dark-800 border border-evans-dark-700 rounded-xl p-6 text-center">
+                <Clock className="w-10 h-10 text-evans-red-500 mx-auto mb-3" />
+                <p className="font-bold text-white text-lg">24/7 Emergency</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Values — horizontal cards */}
       <Section background="muted" padding="lg">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Values</h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            These core values guide everything we do at Evan's Performance.
-          </p>
+          <h2 className="text-3xl font-black text-evans-dark-900 mb-4">How We Work</h2>
+          <div className="w-16 h-1 bg-evans-red-500 mx-auto" />
         </div>
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {values.map((value) => (
-            <Card key={value.title} variant="elevated" className="text-center">
-              <CardContent className="p-6">
-                <div className="w-14 h-14 bg-alpine-navy-100 rounded-xl flex items-center justify-center mx-auto mb-4">
-                  <value.icon className="w-7 h-7 text-alpine-navy-900" />
-                </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">
-                  {value.title}
-                </h3>
-                <p className="text-gray-600">{value.description}</p>
-              </CardContent>
-            </Card>
+        <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          {[
+            { icon: Heart, title: "Straight Talk", desc: "We tell you what's wrong, what it costs, and how long it takes. No surprises." },
+            { icon: Shield, title: "Quality First", desc: "We use quality parts and stand behind every job. Your truck deserves better than shortcuts." },
+            { icon: Award, title: "Real Expertise", desc: "Diesel isn't a side gig for us. It's what we do. Powerstroke certified and factory trained." },
+            { icon: Users, title: "Local Roots", desc: "We live here. We work here. Your truck is our neighbor's truck. We treat it that way." },
+          ].map((value) => (
+            <div key={value.title} className="flex gap-4 p-6 bg-white rounded-xl border-l-4 border-evans-red-500">
+              <value.icon className="w-8 h-8 text-evans-red-500 flex-shrink-0" />
+              <div>
+                <h3 className="text-xl font-bold text-evans-dark-900 mb-2">{value.title}</h3>
+                <p className="text-evans-dark-500">{value.desc}</p>
+              </div>
+            </div>
           ))}
         </div>
       </Section>
 
-      {/* Why Choose Us */}
+      {/* What We Handle */}
       <Section background="white" padding="lg">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <h2 className="text-3xl font-bold text-gray-900 mb-6">
-              Why Choose Evan's Performance?
+            <h2 className="text-3xl font-black text-evans-dark-900 mb-6">
+              What Sets Us Apart
             </h2>
+            <div className="w-16 h-1 bg-evans-red-500 mb-6" />
             <ul className="space-y-4">
               {[
-                "Locally owned and operated",
-                "Licensed, certified, and insured",
-                "24/7 emergency service available",
-                "Upfront, transparent pricing",
+                "Locally owned and operated in Chesterville",
+                "Powerstroke specialists — factory trained",
+                "Full-service: diesel, gas, paint, restoration",
+                "Purpose-built new facility",
+                "Transparent, upfront pricing",
+                "24/7 emergency service",
                 "Satisfaction guaranteed",
                 "All major brands serviced",
-                "Flexible financing options",
-                "Comprehensive maintenance plans",
               ].map((item) => (
                 <li key={item} className="flex items-center gap-3">
-                  <CheckCircle className="w-6 h-6 text-alpine-navy-600 flex-shrink-0" />
-                  <span className="text-lg text-gray-700">{item}</span>
+                  <CheckCircle className="w-6 h-6 text-evans-red-500 flex-shrink-0" />
+                  <span className="text-lg text-evans-dark-700">{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          <Card variant="bordered">
-            <CardContent className="p-8">
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                Certifications & Credentials
-              </h3>
-              <div className="space-y-3">
-                {certifications.map((cert) => (
-                  <div key={cert} className="flex items-center gap-3">
-                    <Shield className="w-5 h-5 text-alpine-navy-600" />
-                    <span className="text-gray-700">{cert}</span>
-                  </div>
-                ))}
+          <div className="bg-evans-dark-900 rounded-2xl p-8 text-center text-white">
+            <div className="text-6xl font-black text-evans-red-500 mb-2">
+              500+
+            </div>
+            <p className="text-xl text-evans-dark-300 mb-8">
+              Vehicles Serviced
+            </p>
+            <div className="grid grid-cols-2 gap-6">
+              <div>
+                <div className="text-3xl font-black text-evans-red-400">5★</div>
+                <p className="text-evans-dark-400">Google Rating</p>
               </div>
-            </CardContent>
-          </Card>
-        </div>
-      </Section>
-
-      {/* Team Section Placeholder */}
-      <Section background="cream" padding="lg">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Team</h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Meet the experienced professionals who keep SD&G comfortable.
-          </p>
-        </div>
-        <div className="grid md:grid-cols-3 gap-8">
-          {/* Placeholder team members - would come from Sanity */}
-          {[1, 2, 3].map((i) => (
-            <Card key={i} variant="elevated" className="text-center">
-              <CardContent className="p-6">
-                <div className="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center">
-                  <Users className="w-12 h-12 text-gray-400" />
-                </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-1">
-                  Team Member
-                </h3>
-                <p className="text-alpine-navy-900 font-medium mb-3">
-                  Auto Repair Technician
-                </p>
-                <p className="text-gray-600 text-sm">
-                  [X] years of experience in residential and commercial auto repair.
-                </p>
-              </CardContent>
-            </Card>
-          ))}
+              <div>
+                <div className="text-3xl font-black text-evans-red-400">24/7</div>
+                <p className="text-evans-dark-400">Emergency Service</p>
+              </div>
+            </div>
+          </div>
         </div>
       </Section>
 
       {/* CTA */}
-      <Section background="primary" padding="lg">
-        <div className="text-center">
-          <h2 className="text-3xl font-bold mb-4">
-            Ready to Experience the Evan's Performance Difference?
+      <section className="bg-evans-red-500 py-16">
+        <div className="max-w-4xl mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-black text-white mb-4">
+            Ready to See the Difference?
           </h2>
-          <p className="text-xl text-alpine-navy-100 mb-8 max-w-2xl mx-auto">
-            Contact us today for a free quote on any of our auto repair services.
+          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+            Bring your truck to the shop that was built for it.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="secondary" size="lg" asChild>
               <Link href="/contact">Get a Free Quote</Link>
             </Button>
-            <Button
-              variant="outline"
-              size="lg"
-              className="border-white text-white hover:bg-white hover:text-alpine-navy-900"
-              asChild
+            <a
+              href={`tel:${siteConfig.phone}`}
+              className="inline-flex items-center justify-center gap-2 bg-white/10 border-2 border-white text-white px-7 py-3.5 rounded-lg font-bold text-lg hover:bg-white hover:text-evans-dark-900 transition-colors"
             >
-              <a href={`tel:${siteConfig.phone}`}>
-                <Phone className="w-5 h-5 mr-2" />
-                {siteConfig.phone}
-              </a>
-            </Button>
+              <Phone className="w-5 h-5" />
+              {siteConfig.phone}
+            </a>
           </div>
         </div>
-      </Section>
+      </section>
     </>
   );
 }

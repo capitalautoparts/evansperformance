@@ -1,43 +1,43 @@
 @import "tailwindcss";
 
-/* Alpine Air Brand Colors */
+/* Evan's Performance Brand Colors */
 @theme inline {
-  /* Primary - Navy (Brand color #1B202A) */
-  --color-alpine-navy-50: #F8FAFC;
-  --color-alpine-navy-100: #F1F5F9;
-  --color-alpine-navy-200: #E2E8F0;
-  --color-alpine-navy-300: #CBD5E1;
-  --color-alpine-navy-400: #94A3B8;
-  --color-alpine-navy-500: #64748B;
-  --color-alpine-navy-600: #475569;
-  --color-alpine-navy-700: #334155;
-  --color-alpine-navy-800: #1E293B;
-  --color-alpine-navy-900: #1B202A;
-  --color-alpine-navy-950: #0F172A;
+  /* Primary - Dark (Black/Charcoal scale) */
+  --color-evans-dark-50: #f5f5f5;
+  --color-evans-dark-100: #e5e5e5;
+  --color-evans-dark-200: #d4d4d4;
+  --color-evans-dark-300: #a3a3a3;
+  --color-evans-dark-400: #737373;
+  --color-evans-dark-500: #525252;
+  --color-evans-dark-600: #404040;
+  --color-evans-dark-700: #303030;
+  --color-evans-dark-800: #1a1a1a;
+  --color-evans-dark-900: #0a0a0a;
+  --color-evans-dark-950: #050505;
 
-  /* Accent - Sky Blue */
-  --color-alpine-blue-50: #EFF6FF;
-  --color-alpine-blue-100: #DBEAFE;
-  --color-alpine-blue-200: #BFDBFE;
-  --color-alpine-blue-300: #93C5FD;
-  --color-alpine-blue-400: #60A5FA;
-  --color-alpine-blue-500: #3B82F6;
-  --color-alpine-blue-600: #2563EB;
-  --color-alpine-blue-700: #1D4ED8;
+  /* Accent - Performance Red */
+  --color-evans-red-50: #fef2f2;
+  --color-evans-red-100: #fee2e2;
+  --color-evans-red-200: #fecaca;
+  --color-evans-red-300: #fca5a5;
+  --color-evans-red-400: #f87171;
+  --color-evans-red-500: #DC2626;
+  --color-evans-red-600: #b91c1c;
+  --color-evans-red-700: #991b1b;
 
   /* Semantic Colors */
-  --color-primary: var(--color-alpine-navy-900);
-  --color-primary-dark: var(--color-alpine-navy-950);
-  --color-primary-light: var(--color-alpine-navy-800);
-  --color-accent: var(--color-alpine-blue-500);
-  --color-accent-dark: var(--color-alpine-blue-600);
-  --color-accent-light: var(--color-alpine-blue-400);
+  --color-primary: var(--color-evans-dark-900);
+  --color-primary-dark: var(--color-evans-dark-950);
+  --color-primary-light: var(--color-evans-dark-800);
+  --color-accent: var(--color-evans-red-500);
+  --color-accent-dark: var(--color-evans-red-600);
+  --color-accent-light: var(--color-evans-red-400);
 
   /* Background & Text */
   --color-background: #ffffff;
-  --color-foreground: #1B202A;
-  --color-muted: #F1F5F9;
-  --color-muted-foreground: #64748B;
+  --color-foreground: #0a0a0a;
+  --color-muted: #f5f5f5;
+  --color-muted-foreground: #525252;
 
   /* Fonts */
   --font-sans: var(--font-inter), system-ui, sans-serif;
@@ -61,7 +61,7 @@ html {
 
 /* Focus styles for accessibility */
 *:focus-visible {
-  outline: 2px solid var(--color-primary);
+  outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }
 
@@ -71,14 +71,14 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--color-muted);
+  background: var(--color-evans-dark-900);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--color-alpine-navy-400);
+  background: var(--color-evans-red-500);
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-alpine-navy-500);
+  background: var(--color-evans-red-600);
 }
